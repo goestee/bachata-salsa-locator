@@ -1,26 +1,14 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-11-28 02:49 PM CST**
+> Auto-generated. Last update: **2026-11-29 02:23 AM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 63 upcoming events tracked. **9 new** since last run.
+> 55 upcoming events tracked. **8 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
-   Merkado · Frisco  
-   Thu, Dec 3, 2026 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Thu, Dec 3, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
-   Hangout · Irving  
-   Thu, Dec 3, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
 - **[Salsa & bachata Thursdays advanced beginner/intermediate](https://www.meetup.com/salsa-with-jo/events/317423921/)** **_Varies_**  
    Green Space Arts Collective · Denton  
    Thu, Dec 3, 2026 • 7:30 PM  
@@ -37,10 +25,18 @@
    You Can Dance Dallas · Addison  
    Fri, Dec 4, 2026 • 7:30 PM  
    `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
+- **[SALSA NIGHTS @ LA Reserva in Euless ● WEEKLY GUESTS ● LIVE MUSIC● FOOD ETC](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317625037/)** **_Varies_**  
+   The Reserve · Euless  
+   Fri, Dec 4, 2026 • 9:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Beginner Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243722/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Sat, Dec 5, 2026 • 4:00 PM  
    `social` `lesson` `bachata` _via meetup_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243770/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sat, Dec 5, 2026 • 5:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 - **[SALSA NIGHTS @ LA Reserva in Euless ● WEEKLY GUESTS ● LIVE MUSIC● FOOD ETC](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317533776/)** **_Varies_**  
    The Reserve · Euless  
    Fri, Dec 11, 2026 • 9:30 PM  
@@ -50,49 +46,6 @@
 
 ## Upcoming
 
-
-### Saturday, November 28, 2026
-
-- **[Sábados con la Rumba – A Otro Nivel at Luna Azul](https://www.salsavida.com/event/texas/dallas-fort-worth/sabados-con-la-rumba-a-otro-nivel-at-luna-azul/)** **_Free_**  
-   Fort Worth  
-   Sat, Nov 28, 2026 • all day  
-   `social` `salsa` _via salsavida_
-- **[Gloria’s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
-   Addison  
-   Sat, Nov 28, 2026 • all day  
-   `social` _via salsavida_
-- **[Every Saturday night, the Secret Latin Dance Night is calling.](https://www.instagram.com/p/DexJAJDKqvd/)** **_$10–$150_**  
-   Mexbars  
-   Sat, Nov 28, 2026 • all day  
-   `lesson` `social` `salsa` `bachata` _via instagram_
-- **[SALSA DEL BARRIO](https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990853049)** **_Varies_**  
-   Coco’s · Dallas  
-   Sat, Nov 28, 2026 • all day  
-   `social` `lesson` `salsa` _via eventbrite_
-- **[Beginner Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243718/)** **_Varies_**  
-   DFW Young & Social · Farmers Branch  
-   Sat, Nov 28, 2026 • 4:00 PM  
-   `social` `lesson` `bachata` _via meetup_
-- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/316798854/)** **_Varies_**  
-   DFW Young & Social · Farmers Branch  
-   Sat, Nov 28, 2026 • 5:00 PM  
-   `social` `lesson` `salsa` _via meetup_
-- **[Latin Saturday at Mexican Bar Company](https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2026-11-28/)** **_Free_**  
-   Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States  
-   Sat, Nov 28, 2026 • 10:00 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Sabados de Gazadera at Al-Amir Arlington](https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2026-11-28/)** **_$10_**  
-   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
-   Sat, Nov 28, 2026 • 10:00 PM – 2:00 AM  
-   `social` `salsa` `bachata` _via golatindance_
-- **[Rumba Tropical en Reys's Sports Bar](https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2026-11-28/)** **_Free_**  
-   Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States  
-   Sat, Nov 28, 2026 • 10:00 PM – 2:00 AM  
-   `salsa` `bachata` `merengue` _via golatindance_
-- **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
-   Gloria's Latin Cuisine · Addison  
-   Sat, Nov 28, 2026 • 11:00 PM – 2:00 AM  
-   `social` _via salsavida_
 
 ### Sunday, November 29, 2026
 
@@ -248,6 +201,10 @@
    You Can Dance Dallas · Addison  
    Fri, Dec 4, 2026 • 7:30 PM  
    `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
+- **[SALSA NIGHTS @ LA Reserva in Euless ● WEEKLY GUESTS ● LIVE MUSIC● FOOD ETC](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317625037/)** **_Varies_**  
+   The Reserve · Euless  
+   Fri, Dec 4, 2026 • 9:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Latin Night](https://www.meetup.com/salsa-with-jo/events/317436369/)** **_Varies_**  
    El Taco H · Denton  
    Fri, Dec 4, 2026 • 10:00 PM  
@@ -259,6 +216,10 @@
    DFW Young & Social · Farmers Branch  
    Sat, Dec 5, 2026 • 4:00 PM  
    `social` `lesson` `bachata` _via meetup_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243770/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sat, Dec 5, 2026 • 5:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 - **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
    Gloria's Latin Cuisine · Addison  
    Sat, Dec 5, 2026 • 11:00 PM – 2:00 AM  
