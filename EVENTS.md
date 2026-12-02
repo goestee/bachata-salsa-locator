@@ -1,38 +1,22 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-02 05:39 AM CST**
+> Auto-generated. Last update: **2026-12-02 04:27 PM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 82 upcoming events tracked. **7 new** since last run.
+> 82 upcoming events tracked. **3 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[Level 1.5 Salsa Group Class | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658325/)** **_Varies_**  
-   4801 Spring Valley Rd suite 118 · Farmers Branch  
-   Fri, Dec 4, 2026 • 7:00 PM  
-   `social` `workshop` `lesson` `salsa` _via meetup_
-- **[Student Social | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658344/)** **_Varies_**  
-   4801 Spring Valley Rd suite 118 · Farmers Branch  
-   Mon, Dec 7, 2026 • 9:00 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
 - **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242851/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Tue, Dec 8, 2026 • 8:00 PM  
    `social` `lesson` `salsa` _via meetup_
-- **[FREE Beginner Salsa & Bachata | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658073/)** **_Varies_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 10, 2026 • 7:00 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
 - **[Sabados de Gazadera at Al-Amir Arlington](https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2026-12-12/)** **_$10_**  
    Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
    Sat, Dec 12, 2026 • 10:00 PM – 2:00 AM  
    `social` `salsa` `bachata` _via golatindance_
-- **[FREE Beginner Salsa & Bachata | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658063/)** **_Varies_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Mon, Dec 14, 2026 • 7:00 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
 - **[FREE Beginner Salsa & Bachata | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658079/)** **_Varies_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Dec 20, 2026 • 7:00 PM  
