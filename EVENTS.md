@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-06 02:37 AM CST**
+> Auto-generated. Last update: **2026-12-06 03:09 PM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 91 upcoming events tracked. **16 new** since last run.
+> 96 upcoming events tracked. **19 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -13,14 +13,6 @@
    Al-Amir Arlington  
    Fri, Dec 11, 2026 • all day  
    `social` `salsa` `bachata` `merengue` _via danceus_
-- **[7:30-9:00 Social Salsa & Bachata Class](https://www.meetup.com/you-can-dance-dallas/events/317532782/)** **_Varies_**  
-   You Can Dance Dallas · Addison  
-   Fri, Dec 11, 2026 • 7:30 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
-- **[25 % off FRIDAY salsa & bachata class in Addison, We go eat & dance after](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317532778/)** **_Varies_**  
-   You Can Dance Dallas · Addison  
-   Fri, Dec 11, 2026 • 7:30 PM  
-   `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
 - **[Beginner Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243723/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Sat, Dec 12, 2026 • 4:00 PM  
@@ -73,6 +65,26 @@
    Arlington  
    Fri, Dec 18, 2026 • 9:30 PM – 3:00 AM  
    `social` `lesson` `salsa` `bachata` _via salsavida_
+- **[Dallas Salsa Vybez Social: Red Holiday Glam](https://www.salsavida.com/event/texas/dallas-fort-worth/dallas-salsa-vybez-red-holiday-glam/)** **_$25_**  
+   Tropik Vybe Studio · Richardson  
+   Sat, Dec 19, 2026 • 7:00 PM – 12:00 AM  
+   `social` `salsa` _via salsavida_
+- **[Dallas Salsa Vybez Social: Red Holiday Glam](https://www.salsavida.com/event/texas/dallas-fort-worth/dallas-salsa-vybez-red-holiday-glam/)** **_$25_**  
+   Richardson  
+   Sat, Dec 19, 2026 • 7:00 PM – 12:00 AM  
+   `social` `lesson` `salsa` _via salsavida_
+- **[Sábados con la Rumba – A Otro Nivel at Luna Azul](https://www.salsavida.com/event/texas/dallas-fort-worth/sabados-con-la-rumba-a-otro-nivel-at-luna-azul/)** **_Free_**  
+   Fort Worth  
+   Sat, Dec 19, 2026 • 9:00 PM – 1:00 AM  
+   `social` `salsa` _via salsavida_
+- **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Gloria's Latin Cuisine · Addison  
+   Sat, Dec 19, 2026 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
+- **[Gloria’s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Addison  
+   Sat, Dec 19, 2026 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
 
 ---
 
@@ -464,6 +476,26 @@
    The Crown Venue · Dallas  
    Sat, Dec 19, 2026 • all day  
    `social` `salsa` _via eventbrite_
+- **[Dallas Salsa Vybez Social: Red Holiday Glam](https://www.salsavida.com/event/texas/dallas-fort-worth/dallas-salsa-vybez-red-holiday-glam/)** **_$25_**  
+   Tropik Vybe Studio · Richardson  
+   Sat, Dec 19, 2026 • 7:00 PM – 12:00 AM  
+   `social` `salsa` _via salsavida_
+- **[Dallas Salsa Vybez Social: Red Holiday Glam](https://www.salsavida.com/event/texas/dallas-fort-worth/dallas-salsa-vybez-red-holiday-glam/)** **_$25_**  
+   Richardson  
+   Sat, Dec 19, 2026 • 7:00 PM – 12:00 AM  
+   `social` `lesson` `salsa` _via salsavida_
+- **[Sábados con la Rumba – A Otro Nivel at Luna Azul](https://www.salsavida.com/event/texas/dallas-fort-worth/sabados-con-la-rumba-a-otro-nivel-at-luna-azul/)** **_Free_**  
+   Fort Worth  
+   Sat, Dec 19, 2026 • 9:00 PM – 1:00 AM  
+   `social` `salsa` _via salsavida_
+- **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Gloria's Latin Cuisine · Addison  
+   Sat, Dec 19, 2026 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
+- **[Gloria’s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Addison  
+   Sat, Dec 19, 2026 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
 
 ### Sunday, December 20, 2026
 
