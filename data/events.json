@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T21:09:22.362915+00:00",
-  "count": 161,
+  "updated_at": "2026-12-07T09:32:00.799482+00:00",
+  "count": 152,
   "events": [
     {
       "title": "SALSA & BACHATA SUNDAYS",
@@ -1188,7 +1188,7 @@
       "price": null,
       "id": "f5acc86d76b7bc1d",
       "first_seen_at": "2026-11-14T18:43:08.739088+00:00",
-      "last_seen_at": "2026-12-05T21:12:58.605668+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799147+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1211,7 +1211,7 @@
       "price": null,
       "id": "b0bf83b413018907",
       "first_seen_at": "2026-11-15T07:38:22.501991+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362553+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799196+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1304,50 +1304,6 @@
       "submitted_to_supabase": null
     },
     {
-      "title": "Gloria&#8217;s Nightlife",
-      "start": "2026-12-05T23:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/",
-      "end": "2026-12-06T02:00:00",
-      "venue": "Gloria's Latin Cuisine",
-      "address": "5100 Belt Line Rd, Suite #864, Addison, TX 75254, United States, Addison",
-      "city": "Addison",
-      "description": "Gloria&#8217;s Nightlife in Addison, Texas, transforms the dining experience into a vibrant Latin dance party ...",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2026/06/glorias-nightlife-22055-01.webp",
-      "tags": [
-        "social"
-      ],
-      "price": "Free",
-      "id": "ec13f52a18aca6db",
-      "first_seen_at": "2026-11-22T20:13:21.337695+00:00",
-      "last_seen_at": "2026-12-06T08:37:32.858513+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Latin Night",
-      "start": "2026-12-05T04:00:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/salsa-with-jo/events/317436369/",
-      "end": null,
-      "venue": "El Taco H",
-      "address": "213 E Hickory St, Denton, TX 76201, Denton, TX, Denton, TX",
-      "city": "Denton",
-      "description": "Mi gente, Get ready to dance the night away at our Latin night every 1st and 3rd Friday of the month now at El Taco H! 🎉🎶💃🕺\n\nJoin us for a night of Latin rhythms, amazing drinks, and delicious food. Our experienced dance instructors will guide you through basic steps and moves, so even if you've never danced before, you'll be able to keep up with the rhythm. 🔥🔥🔥\n\nBe ready for a fun night of dancing, learn new dance moves & meet new people.\nShare! Share! Share! feel free to tag your friends! 🤩🤩🤩\n\n*FREE Salsa and Bachata class by Jo at 10PM*\n*Salsa, Bachata, Merengue, Cumbia, Reggaeton, and more Latin music by our very own DJ Jojo*\n*Kitchen open until 2 AM*\n*NO COVER*\n*FREE parking*",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/513302121/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": null,
-      "id": "52c26877cd162f62",
-      "first_seen_at": "2026-11-23T08:40:05.707740+00:00",
-      "last_seen_at": "2026-12-01T03:38:46.726092+00:00",
-      "submitted_to_supabase": null
-    },
-    {
       "title": "Sabroso Sundays at Al-Amir Addison",
       "start": "2026-12-06T22:00:00",
       "source": "salsavida",
@@ -1364,7 +1320,7 @@
       "price": "$10",
       "id": "71edb9b0a1be3c0f",
       "first_seen_at": "2026-11-24T00:40:13.840079+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362679+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799243+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1384,7 +1340,7 @@
       "price": "Free",
       "id": "839f7032e0ccf302",
       "first_seen_at": "2026-11-24T00:40:13.840081+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362681+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799245+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1452,7 +1408,7 @@
       "price": null,
       "id": "f9a6a325f7b3b102",
       "first_seen_at": "2026-11-24T22:59:09.656199+00:00",
-      "last_seen_at": "2026-12-05T08:51:13.809881+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799144+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1472,7 +1428,7 @@
       "price": null,
       "id": "1344d159a3bfb937",
       "first_seen_at": "2026-11-24T22:59:09.656206+00:00",
-      "last_seen_at": "2026-12-05T08:51:13.809888+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799152+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1493,7 +1449,7 @@
       "price": "Free",
       "id": "219ec2b9582cadd0",
       "first_seen_at": "2026-11-26T22:11:43.520026+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362683+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799247+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1513,30 +1469,7 @@
       "price": "Free",
       "id": "6e8c7063c38edb17",
       "first_seen_at": "2026-11-26T22:11:43.520028+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362684+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "7:30-9:00 Social Salsa & Bachata Class",
-      "start": "2026-12-05T01:30:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/you-can-dance-dallas/events/317435281/",
-      "end": null,
-      "venue": "You Can Dance Dallas",
-      "address": "14833 Inwood Road, Addison, TX, Addison, TX",
-      "city": "Addison",
-      "description": "Join David Herrera as he takes you thru the basics and some cool moves for the hottest social dances in town - salsa & bachata. Classes are fun and friendly in a gorgeous, large studio, You Can Dance Dallas.\n\nClass is from 7:30-9:00 and then join us to go eat and dance the night away!",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535840259/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata"
-      ],
-      "price": null,
-      "id": "e216f36ada4882cd",
-      "first_seen_at": "2026-11-28T08:44:49.681706+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053140+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799248+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1560,100 +1493,7 @@
       "price": null,
       "id": "d21ea2f424d2bca6",
       "first_seen_at": "2026-11-28T08:44:49.681710+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362538+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "25 % off FRIDAY salsa & bachata class in Addison, We go eat & dance after",
-      "start": "2026-12-05T01:30:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317435277/",
-      "end": null,
-      "venue": "You Can Dance Dallas",
-      "address": "14833 Inwood Rd #600, Addison, TX, Addison, TX",
-      "city": "Addison",
-      "description": "25 % off FRIDAYS SALSA LA STYLE & BACHATA (all styles) Dance Class\n7:30pm to 9pm\n\n\" A weekly tradition of years \"\n@ YOU CAN DANCE STUDIO\n\\*\\*\\*\n14833 Inwood Rd. Suite 600 Addison, TX 75001\nSPECIAL ENDS after SUMMER\n\\*\\*\\*\n(CASH preferred. Credit / debit cards , venmo , cashapp , paypal , zelle )\nOnly $20 a person or $60 for the month for 4 classes .\n\\*\\*\\*\nNO PARTNER NEEDED....\nSome of the longest running latin group classes of years in dfw ..\nClass starts with 15 minutes of salsa styling and footwork / solo dancing for men and women\n\nThen 30 minutes of salsa partner work with combinations etc\nThen the last 45 minutes of class is bachata Everything is taught for 2 weeks .\n\nThen we move on to something new . A old fashioned / salsa congress / WORKSHOP style of teaching .\nSee results in as little as 1 month.\n\\*\\*\\*\nClass has a good weekly turnout. With new faces every week.\nLadies wear comfortable non rubber sole shoes and no street heels .\nUntil you get latin dance shoes. Men wear non rubber sole shoes .\nTill you are ready for dance shoes\n\\*\\*\\*\nFor more info\n-(TEXT/CALL) 214-434-3560\n\\*\\*\\*\nAfter class we go eat & dance\n\\*\\*\\*\n-26 years of dance experience teaching,performing & competing\n\n* The original and first LA style salsa dance teacher in Dallas & Fort worth\n\n\"As seen on nationwide spanish & american TV \"\n\\*\\*\\*\nCome learn some styling,footwork,new combinations & have fun.\n\\*\\*\\*\n(LOS ANGELES STYLE SALSA) \" Is a combination of everything from tango,swing and ballroom infused into salsa dancing .\nIt is known to be a flashy,clean,show /entertaining cabaret style,with great musicality,tricks ,footwork and styling \"\n\\*\\*\\*\nIt is one of the two most popular styles in the world,now almost 30 years old.\n\\*\\*\\*\nAs far as Davids bachata it is a FUSION OF AMERICAN & ARGENTINE STYLES OF TANGO INTO BACHATA WITH ALSO THE FOOTWORK AND BODY MOVEMENT OF THE DOMINICAN STYLE.\nWhile not leaving out the modern , urban and romantic styles of bachata .\n\\*\\*\\*\nMy goal,vision and purpose is to impact ,instruct,influence and educate individuals & community in a positive way culturally through the art of dance,media,events,classes and competitions\n\\*\\*\\*\n” Always hosting the best latin nights in DFW for years “\n\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nDance lessons are also an excellent way to relieve stress, meet new friends, and achieve (and maintain!) fitness goals.\nOr goals to become a good social or competitive dancer.\n\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nDANCING IS A \"ART\" ,LEARNING HOW TO CONTROL YOUR BODY AND INTERPRET / EXPRESS THE MUSIC. ANYONE CAN DANCE IT JUST DEPENDS HOW BAD YOU WANT TO AND HOW MUCH YOU\nPRACTICE\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\n[http://www.davidherrera-ent.com](http://www.davidherrera-ent.com/)\n[www.youtube.com/HerreraDance](http://www.youtube.com/HerreraDance)\n[www.youtube.com/danceteacher30](http://www.youtube.com/danceteacher30)\n[www.youtube.com/DavidHerreraEnt](http://www.youtube.com/DavidHerreraEnt)\n[https://www.facebook.com/Mr.David.Herrera](https://www.facebook.com/Mr.David.Herrera)",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536832096/original.jpg",
-      "tags": [
-        "social",
-        "workshop",
-        "lesson",
-        "festival",
-        "salsa",
-        "bachata"
-      ],
-      "price": null,
-      "id": "ca17d7cc5946fd7e",
-      "first_seen_at": "2026-11-28T08:44:49.681717+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053149+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Beginner Bachata Dance Class",
-      "start": "2026-12-05T22:00:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/dfwyoungsocial/events/317243722/",
-      "end": null,
-      "venue": "DFW Young & Social",
-      "address": "2309 Springlake Rd, Suite 600, Farmers Branch, tx, Farmers Branch, tx",
-      "city": "Farmers Branch",
-      "description": "Discover Bachata, a sensual and rhythmic partner dance with rich Dominican roots.\n\nThis beginner class covers the essential steps, timing, and lead and follow basics so you can start moving and connecting with others right away. No experience needed, just show up ready to dance.\n\n**[Book or pay ahead on our website](https://www.dfwyas.com/all-events/beginner-bachata-dance-class-12-05-26)**\n\n- Price: $15 per class or 4 credits\n- Saturdays at 4:00 PM\n- Credit Packs: $52 for 4 classes (16 credits) | $88 for 8 classes (32 credits) | $120 for 12 classes (48 credits) | 6-month expiration\n- Unlimited Dance Classes: $199 per month\n\nBrought to you by DFW Social Dance Studio, the dedicated dance arm of DFW Young & Social.\n\n**Good to know**\n\n- **Adults 18 and over.** Every DFW Young & Social event is 18+. There are no exceptions, including for guests you bring.\n- **Join our Discord.** Our entire community communicates on our [Discord server](https://discord.gg/7Egum6UvMe). That includes day of event chats, updates, and general camaraderie. We recommend you join and be part of the conversation, and ask any urgent questions there.\n- **Fees.** All transactions incur a 9% fee that covers processing costs, community growth, and assistance programs.\n- **Cancellations and refunds.** Full refund details are in our [terms and conditions](https://www.dfwyas.com/terms-and-conditions/).",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535787265/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "bachata"
-      ],
-      "price": null,
-      "id": "44dc4d55485076d4",
-      "first_seen_at": "2026-11-28T20:49:12.711851+00:00",
-      "last_seen_at": "2026-12-05T21:12:58.605723+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Beginner Salsa Dance Class",
-      "start": "2026-12-05T23:00:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/dfwyoungsocial/events/317243770/",
-      "end": null,
-      "venue": "DFW Young & Social",
-      "address": "2309 Springlake Rd, Suite 600, Farmers Branch, tx, Farmers Branch, tx",
-      "city": "Farmers Branch",
-      "description": "Fast-paced, flirty, and danceable to hundreds of Latin pop hits, Salsa is one of the most fun dances you can learn and you do not need a partner to get started.\n\nThis beginner class covers the essential footwork, timing, and lead and follow basics to get you moving and connecting with others right away. We rotate partners throughout, so everyone gets plenty of opportunities to dance and meet new people.\n\n**[Book or pay ahead on our website](https://www.dfwyas.com/all-events/beginner-salsa-dance-class-12-05-26)**\n\n- Price: $15 per class or 4 credits\n- Saturdays at 5:00 PM | Tuesdays at 8:00 PM\n- Credit Packs: $52 for 4 classes (16 credits) | $88 for 8 classes (32 credits) | $120 for 12 classes (48 credits) | 6-month expiration\n- Unlimited Dance Classes: $199 per month\n\nBrought to you by DFW Social Dance Studio, the dedicated dance arm of DFW Young & Social.\n\n**Good to know**\n\n- **Adults 18 and over.** Every DFW Young & Social event is 18+. There are no exceptions, including for guests you bring.\n- **Join our Discord.** Our entire community communicates on our [Discord server](https://discord.gg/7Egum6UvMe). That includes day of event chats, updates, and general camaraderie. We recommend you join and be part of the conversation, and ask any urgent questions there.\n- **Fees.** All transactions incur a 9% fee that covers processing costs, community growth, and assistance programs.\n- **Cancellations and refunds.** Full refund details are in our [terms and conditions](https://www.dfwyas.com/terms-and-conditions/).",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535787273/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "salsa"
-      ],
-      "price": null,
-      "id": "c7bbc98188eb9989",
-      "first_seen_at": "2026-11-29T08:23:15.347644+00:00",
-      "last_seen_at": "2026-12-05T21:12:58.605676+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "SALSA NIGHTS @ LA Reserva in Euless ● WEEKLY GUESTS ● LIVE MUSIC● FOOD ETC",
-      "start": "2026-12-05T03:30:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317625037/",
-      "end": null,
-      "venue": "The Reserve",
-      "address": "1310 Chisholm Trail #100, Euless, TX 76039, USA, Euless, TX, Euless, TX",
-      "city": "Euless",
-      "description": "FRIDAYS SALSA PARTY\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\n@ [The Reserve](https://www.facebook.com/lareservadetaxco?__cft__%5B0%5D=AZi-7hgoNvRJGy2t_6oy1uce7CkA_9jZ5wNlfyN7peF9a4AA6djmHNGQxDzLoM2bQNdbhxWKg6hI5ow7Fww-Zb-g0Wr-eRviaLJ8xY3FDnW0jUFy2HhJcYfaYv6fy7r97qoNCRnE-9htHPip-aOZFeici9fMev208Yuu8c5MS9U-k5f9Q6dnr1isrFrim9xjweqrpkPim0VKH5kPwcS2VlrQ-hxKmjztHTvLU5z_XONFhSeD22BG1MyB&__tn__=-%5DK-R) , La Reserva de Taxco\n1310 Chisholm Trail #100, Euless, TX 76039\n\nRight off of 121 & near the airport.\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\n\" Some of the best latin food in dfw\n& one of the nicest restaurants in dfw \"\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\n9:30pm to 2am\n\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nIdania of CUBA LIVE\n& Top DJ DOMINICAN SENSACION\n\nWith salsa , bachata , merengue , cumbia & reggaeton .\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nWEEKLY GUESTS\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nFREE short salsa & bachata dance class @ 10:15pm .\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nFREE ADMISSION\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\n\" RSVP \"\nHIGHLY RECOMMENDED\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nText / call 214-434-3560\n[www.davidherrera-ent.com](https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.davidherrera-ent.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFwM3BIUHlGa2pwcXJ5TEFwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHz-ZIYt79U3omMwYlxdNkIEhvEv8M_HpQDHAia9LmFrpEMXwUF3k58SEhN3x_aem_wLONIzcK1klEnXzVFK6xoQ&h=AUBjg6gzhD6--uN62BlDpIxW28JDEgzc8IdhnGFGimyhPNLw7ZYt_knSQ-MegQi9cc_j67pS3Aea48Hb3FAbi8NEIgbBn6cBEK80YHw9uB9v_vwKtg8YJQKhvIzKiOQL2TyoiMwzTEF5sg5w&__tn__=-UK-R&c%5B0%5D=AUAJCtM-YcJv0KTFl4e5t4dx2NOypd3wyjjpeRGuD9ijPKwFCvADOS29Gmp5tAj9uEUkQwHh_dSMu9roReMSOJBXorxrIY3qVP8mmYgZWYwSXPTc9j3FBbkBs7FTKwmAz9wNXmkD6QhJ7VUWs9m6zRjSr7INxFjFdKuYajC-DW3s6qdDu3o10UQrKEkvDvbVDku7S9eaSTrI51lPgAc3PpxdMQ3tYs9M8Bk87v-n70nKHnkiaxsf12dnD6faCz-JxnFU5XT32SM01O05kpSIzNI)",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537181646/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": null,
-      "id": "3dc315b85ba2253e",
-      "first_seen_at": "2026-11-29T08:23:15.347722+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053137+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799187+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1673,7 +1513,7 @@
       "price": "Free",
       "id": "ab7e740d3cade1df",
       "first_seen_at": "2026-11-29T21:13:18.536897+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362686+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799250+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1694,7 +1534,7 @@
       "price": "Free",
       "id": "9b096806fed4f5b1",
       "first_seen_at": "2026-11-29T21:13:18.536899+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362688+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799252+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1809,118 +1649,6 @@
       "id": "591662b9ae37fb8a",
       "first_seen_at": "2026-11-30T09:32:00.943481+00:00",
       "last_seen_at": "2026-12-06T21:09:22.362571+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salsa on the sand at The Strand",
-      "start": "2026-12-05T19:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/salsa-on-the-sand-at-the-strand/2026-12-05/",
-      "end": "2026-12-06T00:00:00-06:00",
-      "venue": "The Strand, 150 Continental Dr, Lewisville, TX, 75067, United States",
-      "address": "The Strand, 150 Continental Dr, Lewisville, TX, 75067, United States",
-      "city": null,
-      "description": "Salsa on the sand at The Strand. See event flyer for details.",
-      "image_url": null,
-      "tags": [
-        "salsa"
-      ],
-      "price": null,
-      "id": "e6014261103b3740",
-      "first_seen_at": "2026-11-30T09:32:00.943541+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053212+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Dallas Can Dance Saturday Social",
-      "start": "2026-12-05T21:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/dcd-mas-bachata-every-1st-saturday-of-the-month-90-bachata/2026-12-05/",
-      "end": "2026-12-06T03:00:00-06:00",
-      "venue": "Dallas Can Dance – The Academy, 2650 Midway Rd #130, Carrollton, TX, 75006, United States",
-      "address": "Dallas Can Dance – The Academy, 2650 Midway Rd #130, Carrollton, TX, 75006, United States",
-      "city": null,
-      "description": "Our socials are held on the 1st and 3rd Saturday of each month from 10:00 PM to 2:00 AM. We also offer a Bachata class before the social at 9:00 PM, which is included with entry. \nPresale entry is $20, and at the door it is $25. Presale ends at 7:00 PM on the day of the event; after that, general admission is $25. \nWe also host a social on the 2nd Wednesday of each month from 9:00 PM to midnight. \nOur parties are mainly Bachata, with a little Salsa played throughout the night. \n* We offer Bachata classes Monday–Thursday and Kizomba classes on Sundays. \nFor more information, they can visit our website: www.dcdtheacademy.com or for any questions, they can email us at dallascandance.info@gmail.com. \nThank you so much!",
-      "image_url": null,
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata",
-        "kizomba"
-      ],
-      "price": "$20–$25",
-      "id": "9a10b2fc80b7ff54",
-      "first_seen_at": "2026-11-30T09:32:00.943546+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053216+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Latin Saturday at Mexican Bar Company",
-      "start": "2026-12-05T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2026-12-05/",
-      "end": "2026-12-06T02:00:00-06:00",
-      "venue": "Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States",
-      "address": "Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States",
-      "city": null,
-      "description": "Tonight…Esta Noche..The best Salsa & Latin party in DFW.\nFree Salsa & Bachata lessons. Free parking.\nTop DJs playing the best Salsa, Bachata, Merengue, Cumbia and more!!!\nGreat Dance Floor & Patio.\nSee you tonight!!!",
-      "image_url": null,
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "Free",
-      "id": "4b727bce369b705f",
-      "first_seen_at": "2026-11-30T09:32:00.943550+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053219+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Sabados de Gazadera at Al-Amir Arlington",
-      "start": "2026-12-05T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2026-12-05/",
-      "end": "2026-12-06T02:00:00-06:00",
-      "venue": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
-      "address": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
-      "city": null,
-      "description": "Con la música de Dj Christian Remix and  Dj Boriplayer\nCover: $10 starts at 10:00 pm for men\nNo cover for women\nDress code: Casual\nDine in: 6:00 pm to 1:00 am\nNight Club until 2:00 am\nPatio with Hookah Bar\n701 106th St, Arlington, TX 76011\n(817)649-2647\n#Reggaeton #Salsa #Cumbias #Bachata",
-      "image_url": null,
-      "tags": [
-        "social",
-        "salsa",
-        "bachata"
-      ],
-      "price": "$10",
-      "id": "cc88d8ea3285814d",
-      "first_seen_at": "2026-11-30T09:32:00.943554+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053223+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Rumba Tropical en Reys's Sports Bar",
-      "start": "2026-12-05T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2026-12-05/",
-      "end": "2026-12-06T02:00:00-06:00",
-      "venue": "Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States",
-      "address": "Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States",
-      "city": null,
-      "description": "Venue: Rey’s Restaurant Sports Bar \nEvent: Mambole Latin Band Presents Tropical Rumba \nWhen: 10 PM, Every Saturday \nMusic Genres: Salsa | Bachata | Merengue | Cumbia \nAdmission: Free Entry / No Cover \nParking: Free Parking \nLocation: Address: 2836 N O’Connor Rd, Irving, TX 75062 \n***************************************************** \nCada Sábado la Rumba se prende en Rey’s Restaurant Sports Bar \nMambole Banda Latina en vivo \nHora: 10 PM\nLugar: 2836 N O’Connor Rd, Irving, TX 75062\nEntrada y Estacionamiento GRATIS \nNo cover toda la Noche \nSalsa • Bachata • Merengue • Cumbia \nVen con tus amigos y vive la Rumba Tropical todos los Sábados!",
-      "image_url": null,
-      "tags": [
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "Free",
-      "id": "86b25d2b45b65e57",
-      "first_seen_at": "2026-11-30T09:32:00.943557+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053226+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2283,7 +2011,7 @@
       "price": null,
       "id": "0f5a4094ac9131f2",
       "first_seen_at": "2026-12-01T03:38:46.726118+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362587+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799226+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2303,7 +2031,7 @@
       "price": "$10",
       "id": "6103cb4b5c993ab6",
       "first_seen_at": "2026-12-01T03:38:46.726236+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362691+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799253+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2323,7 +2051,7 @@
       "price": "Free",
       "id": "a0dcd8c24f50bec2",
       "first_seen_at": "2026-12-01T03:38:46.726239+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362693+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799255+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2346,7 +2074,7 @@
       "price": null,
       "id": "99475421b65523b7",
       "first_seen_at": "2026-12-01T17:05:14.191037+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362557+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799202+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2369,30 +2097,7 @@
       "price": null,
       "id": "b792ae166e3f9fe5",
       "first_seen_at": "2026-12-01T17:05:14.191041+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362578+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Level 1.5 Salsa Group Class | Kumbala Dance Studio",
-      "start": "2026-12-05T01:00:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/dallas-latin-dance-studio/events/317658325/",
-      "end": null,
-      "venue": "4801 Spring Valley Rd suite 118",
-      "address": "4801 Spring Valley Rd suite 118, Farmers Branch, TX, Farmers Branch, TX",
-      "city": "Farmers Branch",
-      "description": "Take your Salsa to the next level with our level 1.5 Workshop designed to refine your technique and expression.\n\nThis workshop is all about helping you level up your moves with confidence, and personal flair. We’ll focus on technique, connection, and the little details that make a big difference on the dance floor.\n\nWhether you want to feel more fluid, more powerful, or simply more comfortable expressing yourself, this workshop will give you practical tools you can immediately add to your social dancing.\nBoth women and men are invited to join this class.\n\n**DATE:**\nFriday, December 4th\n7:00 PM - 8:30 PM\n\n**COVER:**\n$25 Drop-in\nFREE w/ Membership\n\nSign up online **[HERE](https://kumbaladancestudio.com/schedule/)**!",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537383430/original.jpg",
-      "tags": [
-        "social",
-        "workshop",
-        "lesson",
-        "salsa"
-      ],
-      "price": null,
-      "id": "48b19ef0430b7c44",
-      "first_seen_at": "2026-12-01T17:05:14.191050+00:00",
-      "last_seen_at": "2026-12-04T21:26:23.053129+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799221+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2437,7 +2142,7 @@
       "price": null,
       "id": "eb922f1567aa0ab6",
       "first_seen_at": "2026-12-02T11:39:12.552397+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362525+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799178+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2460,7 +2165,7 @@
       "price": null,
       "id": "21ef7fe0abbb6a77",
       "first_seen_at": "2026-12-02T11:39:12.552456+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362581+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799224+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2486,28 +2191,6 @@
       "submitted_to_supabase": null
     },
     {
-      "title": "SALSA DEL BARRIO",
-      "start": "2026-12-05",
-      "source": "eventbrite",
-      "source_url": "https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990854052",
-      "end": "2026-12-06",
-      "venue": "Coco’s",
-      "address": "410 North Bishop Avenue, Dallas, TX, 75208",
-      "city": "Dallas",
-      "description": "Salsa del Barrio  - Free salsa class at 9:30PM - RSVP required.\n Dance night 9PM–2AM. \nFull Dinner & Cocktails  Available all Night",
-      "image_url": null,
-      "tags": [
-        "social",
-        "lesson",
-        "salsa"
-      ],
-      "price": null,
-      "id": "eaa75422c394ed7f",
-      "first_seen_at": "2026-12-03T15:41:03.266307+00:00",
-      "last_seen_at": "2026-12-05T08:51:13.809849+00:00",
-      "submitted_to_supabase": null
-    },
-    {
       "title": "Rumba & Cha-Cha for Beginners | AscenDance Studio Dallas",
       "start": "2026-12-09",
       "source": "eventbrite",
@@ -2524,7 +2207,7 @@
       "price": null,
       "id": "580701fe241d6405",
       "first_seen_at": "2026-12-03T15:41:03.266346+00:00",
-      "last_seen_at": "2026-12-05T08:51:13.809910+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799172+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2548,7 +2231,7 @@
       "price": null,
       "id": "d6be8ddd35d308ab",
       "first_seen_at": "2026-12-03T15:41:03.266357+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362533+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799183+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2570,7 +2253,7 @@
       "price": null,
       "id": "705f2996f3a45772",
       "first_seen_at": "2026-12-03T15:41:03.266409+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362589+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799228+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2590,7 +2273,7 @@
       "price": null,
       "id": "75efe5de27ff8f8e",
       "first_seen_at": "2026-12-03T15:41:03.266411+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362590+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799230+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2612,7 +2295,7 @@
       "price": null,
       "id": "b20d7f5d0bd85d13",
       "first_seen_at": "2026-12-03T15:41:03.266412+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362592+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799232+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2633,7 +2316,7 @@
       "price": null,
       "id": "731cc7932a37f153",
       "first_seen_at": "2026-12-03T15:41:03.266414+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362594+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799234+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2676,7 +2359,7 @@
       "price": "Free",
       "id": "e6751d86d3db2185",
       "first_seen_at": "2026-12-03T15:41:03.266492+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362695+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799256+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2696,48 +2379,7 @@
       "price": "Free",
       "id": "86256963b0091aae",
       "first_seen_at": "2026-12-03T15:41:03.266493+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362697+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Sábados con la Rumba – A Otro Nivel at Luna Azul",
-      "start": "2026-12-05T21:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/sabados-con-la-rumba-a-otro-nivel-at-luna-azul/",
-      "end": "2026-12-06T01:00:00",
-      "venue": "Fort Worth",
-      "address": "Luna Azul Night Club 2528 Jacksboro Hwy Fort Worth TX 76114 USA",
-      "city": null,
-      "description": "Sábados con la Rumba – A Otro Nivel at Luna Azul is a Saturday Latin nightclub social held Saturday nights at Luna Azul Night Club in Fort Worth.\n\nThe night focuses on salsa and Latin nightclub music for dancers looking for a weekend rumba. Use the public lot at Luna Azul for parking.",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2026/06/sabados-con-la-rumba-a-otro-nivel-at-luna-azul-24251-01-240x240.webp",
-      "tags": [
-        "social",
-        "salsa"
-      ],
-      "price": "Free",
-      "id": "48a76930572235ae",
-      "first_seen_at": "2026-12-03T15:41:03.266495+00:00",
-      "last_seen_at": "2026-12-06T08:37:32.858544+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Gloria’s Nightlife",
-      "start": "2026-12-05T23:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/",
-      "end": "2026-12-06T02:00:00",
-      "venue": "Addison",
-      "address": "Gloria's Latin Cuisine 5100 Belt Line Rd, Suite #864 Addison, TX 75254 United States",
-      "city": null,
-      "description": "Gloria's Nightlife in Addison, Texas, transforms the dining experience into a vibrant Latin dance party every Saturday night. Starting at 11:00 PM, guests can enjoy live Latin music from Havana NRG and dynamic DJ sets by DJ Insanity, keeping the energy high until 2:00 AM. The venue enforces a smart, upscale dress code, ensuring an elegant atmosphere for all attendees. \n\nWith no cover charge, it's an accessible and exciting opportunity for both novice and experienced dancers to immerse themselves in Latin rhythms and culture. For those seeking an elevated experience, VIP Table & Bottle Service is available, with a special offer of $100 off for a limited time. Whether you're celebrating a special occasion or simply looking for a lively night out, Gloria's Nightlife offers an unforgettable evening of music, dancing, and Latin flair.",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2026/06/glorias-nightlife-22055-01-240x240.webp",
-      "tags": [
-        "social"
-      ],
-      "price": "Free",
-      "id": "c7646a18919f9e8f",
-      "first_seen_at": "2026-12-03T15:41:03.266496+00:00",
-      "last_seen_at": "2026-12-06T08:37:32.858547+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799258+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2761,7 +2403,7 @@
       "price": "Free",
       "id": "57580fe92c8b15ce",
       "first_seen_at": "2026-12-03T15:41:03.266497+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362706+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799267+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2784,7 +2426,7 @@
       "price": "$10",
       "id": "c5bbb62692ae923f",
       "first_seen_at": "2026-12-03T15:41:03.266498+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362708+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799268+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2807,7 +2449,7 @@
       "price": "Free",
       "id": "cfa7b6c5979dfe8b",
       "first_seen_at": "2026-12-03T15:41:03.266499+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362710+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799270+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2831,7 +2473,7 @@
       "price": "Free",
       "id": "6e8d80ab8ff49125",
       "first_seen_at": "2026-12-03T15:41:03.266501+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362712+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799272+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2854,7 +2496,7 @@
       "price": "Free",
       "id": "db3f95f3a90b2edc",
       "first_seen_at": "2026-12-03T15:41:03.266502+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362714+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799273+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2875,7 +2517,7 @@
       "price": "Free",
       "id": "53db72a87cffec76",
       "first_seen_at": "2026-12-03T15:41:03.266503+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362716+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799275+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2895,7 +2537,7 @@
       "price": "Free",
       "id": "dac72df307f6f143",
       "first_seen_at": "2026-12-03T15:41:03.266504+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362718+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799277+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2919,7 +2561,7 @@
       "price": "Free",
       "id": "5fa9aeffc09ccca8",
       "first_seen_at": "2026-12-03T15:41:03.266505+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362720+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799278+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2942,7 +2584,7 @@
       "price": "$10",
       "id": "caa4f01da4305dd8",
       "first_seen_at": "2026-12-03T15:41:03.266507+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362721+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799280+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2965,7 +2607,7 @@
       "price": "Free",
       "id": "f525f3c61bfce43d",
       "first_seen_at": "2026-12-03T15:41:03.266508+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362723+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799281+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2989,7 +2631,7 @@
       "price": "Free",
       "id": "a8913ec075b51441",
       "first_seen_at": "2026-12-03T15:41:03.266509+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362725+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799283+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3011,7 +2653,7 @@
       "price": null,
       "id": "13be1c707c551ad2",
       "first_seen_at": "2026-12-04T21:26:23.053102+00:00",
-      "last_seen_at": "2026-12-05T21:12:58.605663+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799159+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3031,7 +2673,7 @@
       "price": null,
       "id": "fa8abc1bf5a4f37f",
       "first_seen_at": "2026-12-04T21:26:23.053106+00:00",
-      "last_seen_at": "2026-12-05T08:51:13.809896+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799162+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3054,7 +2696,7 @@
       "price": null,
       "id": "792e4fcf204e3f74",
       "first_seen_at": "2026-12-04T21:26:23.053109+00:00",
-      "last_seen_at": "2026-12-05T21:12:58.605641+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799155+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3076,7 +2718,7 @@
       "price": null,
       "id": "a299e66e21f12bfe",
       "first_seen_at": "2026-12-04T21:26:23.053115+00:00",
-      "last_seen_at": "2026-12-05T21:12:58.605672+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799169+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3097,7 +2739,7 @@
       "price": null,
       "id": "3db96ccd01319135",
       "first_seen_at": "2026-12-04T21:26:23.053196+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362596+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799236+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3120,7 +2762,7 @@
       "price": null,
       "id": "57bd0f3633a89255",
       "first_seen_at": "2026-12-04T21:26:23.053197+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362598+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799237+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3143,7 +2785,7 @@
       "price": null,
       "id": "4a0de21fc9d8d071",
       "first_seen_at": "2026-12-04T21:26:23.053199+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362600+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799239+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3188,7 +2830,7 @@
       "price": null,
       "id": "b195d6ea4365ccaf",
       "first_seen_at": "2026-12-05T08:51:13.809929+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362545+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799192+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3213,7 +2855,7 @@
       "price": null,
       "id": "86e9a0e209c9d353",
       "first_seen_at": "2026-12-05T08:51:13.809939+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362561+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799198+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3235,7 +2877,7 @@
       "price": null,
       "id": "2bb9e2f44751b976",
       "first_seen_at": "2026-12-05T21:12:58.605732+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362574+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799218+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3258,7 +2900,7 @@
       "price": null,
       "id": "06a7e2822e27aa26",
       "first_seen_at": "2026-12-05T21:12:58.605751+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362602+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799241+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3279,7 +2921,7 @@
       "price": "$15",
       "id": "3d74d54e0581c555",
       "first_seen_at": "2026-12-05T21:12:58.605770+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362699+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799260+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3301,7 +2943,7 @@
       "price": "$5",
       "id": "c7e1a9f5aa4ea34b",
       "first_seen_at": "2026-12-05T21:12:58.605771+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362701+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799261+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3324,7 +2966,7 @@
       "price": "$5",
       "id": "da1ef63c7c0541fe",
       "first_seen_at": "2026-12-05T21:12:58.605792+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362727+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799284+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3348,7 +2990,7 @@
       "price": "$15",
       "id": "fb590be2c5e8741c",
       "first_seen_at": "2026-12-05T21:12:58.605793+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362728+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799286+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3370,7 +3012,7 @@
       "price": null,
       "id": "858dbe69364faf91",
       "first_seen_at": "2026-12-06T08:37:32.858290+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362507+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799175+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3552,7 +3194,7 @@
       "price": "$25",
       "id": "f76c3026fd4415ad",
       "first_seen_at": "2026-12-06T21:09:22.362702+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362702+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799263+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3572,7 +3214,7 @@
       "price": "Free",
       "id": "058e41abd77dbdff",
       "first_seen_at": "2026-12-06T21:09:22.362704+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362704+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799265+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3594,7 +3236,7 @@
       "price": "$25",
       "id": "d6825326f9aa9be0",
       "first_seen_at": "2026-12-06T21:09:22.362730+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362730+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799287+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3615,7 +3257,7 @@
       "price": "Free",
       "id": "d3c606f95239774d",
       "first_seen_at": "2026-12-06T21:09:22.362732+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362732+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799289+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3635,7 +3277,165 @@
       "price": "Free",
       "id": "1b7de0512c2623c0",
       "first_seen_at": "2026-12-06T21:09:22.362734+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362734+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799290+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "SALSA DEL BARRIO",
+      "start": "2026-12-12",
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990855055",
+      "end": "2026-12-13",
+      "venue": "Coco’s",
+      "address": "410 North Bishop Avenue, Dallas, TX, 75208",
+      "city": "Dallas",
+      "description": "Salsa del Barrio  - Free salsa class at 9:30PM - RSVP required.\n Dance night 9PM–2AM. \nFull Dinner & Cocktails  Available all Night",
+      "image_url": null,
+      "tags": [
+        "social",
+        "lesson",
+        "salsa"
+      ],
+      "price": null,
+      "id": "e67b5e88ce392026",
+      "first_seen_at": "2026-12-07T09:32:00.799118+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799118+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Beginner Salsa Dance Class",
+      "start": "2026-12-08",
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/beginner-salsa-dance-class-tickets-2001990403188",
+      "end": "2026-12-08",
+      "venue": "DFW Young & Social",
+      "address": "2309 Springlake Rd, Farmers Branch, TX, 75234",
+      "city": "Farmers Branch",
+      "description": "Experience the thrill of Salsa dancing with our vibrant and exciting Salsa Dance Class for Young Adults.",
+      "image_url": "https://cdn.evbuc.com/images/1192147861/2956879419001/1/original.20260828-203333",
+      "tags": [
+        "social",
+        "lesson",
+        "salsa"
+      ],
+      "price": null,
+      "id": "74f10ea9ee25d8f9",
+      "first_seen_at": "2026-12-07T09:32:00.799139+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799139+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "6:30-8:00 Social Salsa & Bachata Class",
+      "start": "2026-12-14T00:30:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/you-can-dance-dallas/events/317560284/",
+      "end": null,
+      "venue": "You Can Dance Dallas",
+      "address": "14833 Inwood Road, Addison, TX, Addison, TX",
+      "city": "Addison",
+      "description": "Join David Herrera as he takes you thru the basics and some cool moves for the hottest social dances in town - salsa & bachata. Classes are fun and friendly in a gorgeous, large studio, You Can Dance Dallas.\n\nClass is from 6:30-8:00 and then join us to go eat and dance the night away!",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536835471/original.jpg",
+      "tags": [
+        "social",
+        "lesson",
+        "salsa",
+        "bachata"
+      ],
+      "price": null,
+      "id": "17ab471dcad4419e",
+      "first_seen_at": "2026-12-07T09:32:00.799189+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799189+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "50 % off SUNDAY Salsa & BACHATA class in addison • we go eat & dance after",
+      "start": "2026-12-14T00:30:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317560289/",
+      "end": null,
+      "venue": "You Can Dance Dallas",
+      "address": "14833 Inwood Rd #600, Addison, TX, Addison, TX",
+      "city": "Addison",
+      "description": "50 % off SUNDAYS SALSA LA STYLE & BACHATA (all styles) Dance Class\n\n6:30pm to 8pm\n\n\" A weekly tradition of years \"\n\n@ YOU CAN DANCE STUDIO\n\n***\n\n14833 Inwood Rd. Suite 600 Addison, TX 75001\n\nSPECIAL ENDS after SUMMER\n\n***\n\n(CASH preferred. Credit / debit cards , venmo , cashapp , paypal , zelle )\n\nOnly $15 a person or $45 for the month for 4 classes .\n\n***\n\nNO PARTNER NEEDED....\n\nSome of the longest running latin group classes of years in dfw ..\n\nClass starts with 15 minutes of salsa styling and footwork / solo dancing for men and women\n\nThen 30 minutes of salsa partner work with combinations etc\n\nThen the last 45 minutes of class is bachata Everything is taught for 2 weeks .\n\nThen we move on to something new . A old fashioned / salsa congress / WORKSHOP style of teaching .\n\nSee results in as little as 1 month.\n\n***\n\nClass has a good weekly turnout. With new faces every week.\n\nLadies wear comfortable non rubber sole shoes and no street heels .\n\nUntil you get latin dance shoes. Men wear non rubber sole shoes .\n\nTill you are ready for dance shoes\n\n***\n\nFor more info\n\n-(TEXT/CALL) 214-434-3560\n\n***\n\nAfter class we go eat & dance\n\n***\n\n-26 years of dance experience teaching,performing & competing\n\n* The original and first LA style salsa dance teacher in Dallas & Fort worth\n\n\"As seen on nationwide spanish & american TV \"\n\n***\n\nCome learn some styling,footwork,new combinations & have fun.\n\n***\n\n(LOS ANGELES STYLE SALSA) \" Is a combination of everything from tango,swing and ballroom infused into salsa dancing .\n\nIt is known to be a flashy,clean,show /entertaining cabaret style,with great musicality,tricks ,footwork and styling \"\n\n***\n\nIt is one of the two most popular styles in the world,now almost 30 years old.\n\n***\n\nAs far as Davids bachata it is a FUSION OF AMERICAN & ARGENTINE STYLES OF TANGO INTO BACHATA WITH ALSO THE FOOTWORK AND BODY MOVEMENT OF THE DOMINICAN STYLE.\n\nWhile not leaving out the modern , urban and romantic styles of bachata .\n\n***\n\nMy goal,vision and purpose is to impact ,instruct,influence and educate individuals & community in a positive way culturally through the art of dance,media,events,classes and competitions\n\n***\n\n” Always hosting the best latin nights in DFW for years “\n\n\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nDance lessons are also an excellent way to relieve stress, meet new friends, and achieve (and maintain!) fitness goals.\n\nOr goals to become a good social or competitive dancer.\n\n\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nDANCING IS A \"ART\" ,LEARNING HOW TO CONTROL YOUR BODY AND INTERPRET / EXPRESS THE MUSIC. ANYONE CAN DANCE IT JUST DEPENDS HOW BAD YOU WANT TO AND HOW MUCH YOU\n\nPRACTICE\n\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* \\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nhttp://www.davidherrera-ent.com\n\nwww.youtube.com/HerreraDance\n\nwww.youtube.com/danceteacher30\n\nwww.youtube.com/DavidHerreraEnt\n\nhttps://www.facebook.com/Mr.David.Herrera",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536832115/original.jpg",
+      "tags": [
+        "social",
+        "workshop",
+        "lesson",
+        "festival",
+        "salsa",
+        "bachata"
+      ],
+      "price": null,
+      "id": "8dac7da8c416939c",
+      "first_seen_at": "2026-12-07T09:32:00.799205+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799205+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "30 % OFF CHA CHA CHA & mambo in addison",
+      "start": "2026-12-13T22:45:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317558985/",
+      "end": null,
+      "venue": "You Can Dance Dallas",
+      "address": "14540 E Beltwood Pkwy Ste 600-A, Dallas, TX, Dallas, TX",
+      "city": "Dallas",
+      "description": "Learn 2 of the most popular latin dances . Cha cha cha & mambo .\n\nGet confidence .\n\nWe work on styling , foot work , technique etc .\n\nAnyone can dance .\n\n@ You can dance studio in Addison .\n14833 Inwood Rd., 600 Addison, TX\n\n30 % OFF . ONLY $15 or $50 for the month\n\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nGet 27 yrs experience making award winning dancers .\nTrained by dance champions.\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nNo partner needed\n![👍](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f44d/72.png)Meet new friends easily , relieve stress , get a low impact workout\n\nwww.davidherrera-ent.com\n\nText / Call 214-434-3560",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535074181/original.jpg",
+      "tags": [
+        "cha-cha"
+      ],
+      "price": null,
+      "id": "c9eb60f02b8ec514",
+      "first_seen_at": "2026-12-07T09:32:00.799209+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799209+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "David Herrera Amateur Latin / Ballroom dance team summer tryouts",
+      "start": "2026-12-14T01:45:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317561352/",
+      "end": null,
+      "venue": "You Can Dance Dallas",
+      "address": "14540 E Beltwood Pkwy Ste 600-A, Dallas, TX, Dallas, TX",
+      "city": "Dallas",
+      "description": "SPREAD the word ! !\n\nDAVID HERRERA amateur Latin / ballroom DANCE TEAM FALL SEASON tryouts\n\n@ YOU CAN DANCE DALLAS STUDIO in addison,TX\n\nSEE DATES\n******************************************\n$8 tryout fee includes technique , fitness drills , choreography etc\n\n-- Some dance experience is required-- No partner needed --\n\n- Learn technique , musicality , showmanship , tricks , take your dancing to the next level , perform locally and travel , a family atmosphere etc .\n\n- Learn how to dance cha cha cha on 2 , tango , paso doble , salsa LA style , ballroom rumba , afro cuban , swing , modern / romantic / urban bachata , bachata tango and dominican style bachata .\n\nBecoming a well rounded and educated dancer.\n\n********************************************\n\n--Team does a minimum 2 routines per year\n\n--It is a affordable monthly fee and team members have 2 to 3 weekly practices and some VIP treatment like\n\nSome FREE weekly GROUP CLASSES and some FREE admission to some events etc\n\nPerform at annual Dallas salsa congress in September , Dallas bachata festival in October, bachateando festival in miami September 2022 etc\n\n*******************************************\n\nDavid Herrera -20 yrs performance experience ,\n\n\" As seen on spanish and american TV \"\n\nHaving been trained by bachata , salsa , mambo and ballroom world champions\n\nwww.davidherrera-ent.com\n\nText / Call 214-434-3560\n\n\" WATCH VIDEOS on website",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/485641292/original.jpg",
+      "tags": [
+        "lesson",
+        "festival",
+        "salsa",
+        "bachata",
+        "cha-cha"
+      ],
+      "price": null,
+      "id": "7f2d979e957fe593",
+      "first_seen_at": "2026-12-07T09:32:00.799212+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799212+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "4:45-5:15 Cha Cha & Mambo Class",
+      "start": "2026-12-13T22:45:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/you-can-dance-dallas/events/317559252/",
+      "end": null,
+      "venue": "You Can Dance Dallas",
+      "address": "14833 Inwood Road, Addison, TX, Addison, TX",
+      "city": "Addison",
+      "description": "Join David Herrera as he takes you thru the basics and some cool moves for the hottest social dances in town - Cha Cha & Mambo. Classes are fun and friendly in a gorgeous, large studio, You Can Dance Dallas.\n\nClass is from 4:45-6:15",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536835414/original.jpg",
+      "tags": [
+        "social",
+        "lesson",
+        "cha-cha"
+      ],
+      "price": null,
+      "id": "2423ebb3a3a650f2",
+      "first_seen_at": "2026-12-07T09:32:00.799215+00:00",
+      "last_seen_at": "2026-12-07T09:32:00.799215+00:00",
       "submitted_to_supabase": null
     }
   ]
