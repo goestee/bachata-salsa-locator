@@ -1,6 +1,6 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-08 05:43 AM CST**
+> Auto-generated. Last update: **2026-12-08 05:59 PM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
 > 96 upcoming events tracked. **13 new** since last run.
 > All times shown in **Central** (DFW local).
