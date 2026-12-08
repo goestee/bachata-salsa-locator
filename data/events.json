@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T09:32:00.799482+00:00",
-  "count": 152,
+  "updated_at": "2026-12-08T02:51:23.881470+00:00",
+  "count": 151,
   "events": [
     {
       "title": "SALSA & BACHATA SUNDAYS",
@@ -1211,29 +1211,7 @@
       "price": null,
       "id": "b0bf83b413018907",
       "first_seen_at": "2026-11-15T07:38:22.501991+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799196+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Kizomba Sundays",
-      "start": "2026-12-06",
-      "source": "eventbrite",
-      "source_url": "https://www.eventbrite.com/e/kizomba-sundays-tickets-1985855843285",
-      "end": "2026-12-06",
-      "venue": "Alpha Midway Dance Studio",
-      "address": "13740 Midway Road, Dallas, TX, 75244",
-      "city": "Dallas",
-      "description": "Join us Sundays for class at 6 PM, followed by a party from 7 - 8:30 PM at Alpha Midway Dance Studio",
-      "image_url": "https://cdn.evbuc.com/images/1180799505/341058684083/1/original.20260326-224227",
-      "tags": [
-        "social",
-        "lesson",
-        "kizomba"
-      ],
-      "price": null,
-      "id": "4c9ebad0bd8cf3fb",
-      "first_seen_at": "2026-11-16T07:43:50.626936+00:00",
-      "last_seen_at": "2026-11-17T08:53:35.212664+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881005+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1301,46 +1279,6 @@
       "id": "bfd720af59c26360",
       "first_seen_at": "2026-11-20T21:00:22.426465+00:00",
       "last_seen_at": "2026-11-22T07:50:00.169908+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Sabroso Sundays at Al-Amir Addison",
-      "start": "2026-12-06T22:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/",
-      "end": "2026-12-07T02:00:00",
-      "venue": "Al-Amir Addison",
-      "address": "3885 Belt Line Road, Addison, TX 75001, United States, Addison",
-      "city": "Addison",
-      "description": "Sabroso Sundays is a vibrant weekly Latin dance night held every Sunday at Al-Amir Addison ...",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/06/salsa-vida-default-og.jpg",
-      "tags": [
-        "social"
-      ],
-      "price": "$10",
-      "id": "71edb9b0a1be3c0f",
-      "first_seen_at": "2026-11-24T00:40:13.840079+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799243+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salsa Sunday at Lola&#8217;s Cuban Food",
-      "start": "2026-12-06T15:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/",
-      "end": "2026-12-06T18:00:00",
-      "venue": "Lola's Cuban Food",
-      "address": "4608 Bryant Irvin Rd Suite 440, Fort Worth, TX 76132, United States, Dallas-Fort Worth",
-      "city": "Dallas-Fort Worth",
-      "description": "Salsa Sunday at Lola’s Cuban Food is a welcoming weekly Latin dance afternoon in Fort ...",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/06/salsa-vida-default-og.jpg",
-      "tags": [
-        "salsa"
-      ],
-      "price": "Free",
-      "id": "839f7032e0ccf302",
-      "first_seen_at": "2026-11-24T00:40:13.840081+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799245+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1449,7 +1387,7 @@
       "price": "Free",
       "id": "219ec2b9582cadd0",
       "first_seen_at": "2026-11-26T22:11:43.520026+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799247+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881167+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1469,7 +1407,7 @@
       "price": "Free",
       "id": "6e8c7063c38edb17",
       "first_seen_at": "2026-11-26T22:11:43.520028+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799248+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881169+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1493,7 +1431,7 @@
       "price": null,
       "id": "d21ea2f424d2bca6",
       "first_seen_at": "2026-11-28T08:44:49.681710+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799187+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.880984+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1513,7 +1451,7 @@
       "price": "Free",
       "id": "ab7e740d3cade1df",
       "first_seen_at": "2026-11-29T21:13:18.536897+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799250+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881171+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1534,7 +1472,7 @@
       "price": "Free",
       "id": "9b096806fed4f5b1",
       "first_seen_at": "2026-11-29T21:13:18.536899+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799252+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881174+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1610,138 +1548,6 @@
       "submitted_to_supabase": null
     },
     {
-      "title": "30 % OFF CHA CHA CHA & mambo in addison",
-      "start": "2026-12-06T22:45:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317462381/",
-      "end": null,
-      "venue": "You Can Dance Dallas",
-      "address": "14540 E Beltwood Pkwy Ste 600-A, Dallas, TX, Dallas, TX",
-      "city": "Dallas",
-      "description": "Learn 2 of the most popular latin dances . Cha cha cha & mambo .\n\nGet confidence .\n\nWe work on styling , foot work , technique etc .\n\nAnyone can dance .\n\n@ You can dance studio in Addison .\n14833 Inwood Rd., 600 Addison, TX\n\n30 % OFF . ONLY $15 or $50 for the month\n\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nGet 27 yrs experience making award winning dancers .\nTrained by dance champions.\n\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\nNo partner needed\n![👍](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f44d/72.png)Meet new friends easily , relieve stress , get a low impact workout\n\nwww.davidherrera-ent.com\n\nText / Call 214-434-3560",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535074181/original.jpg",
-      "tags": [
-        "cha-cha"
-      ],
-      "price": null,
-      "id": "4577d62b998187f8",
-      "first_seen_at": "2026-11-30T09:32:00.943478+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362564+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "4:45-5:15 Cha Cha & Mambo Class",
-      "start": "2026-12-06T22:45:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/you-can-dance-dallas/events/317462391/",
-      "end": null,
-      "venue": "You Can Dance Dallas",
-      "address": "14833 Inwood Road, Addison, TX, Addison, TX",
-      "city": "Addison",
-      "description": "Join David Herrera as he takes you thru the basics and some cool moves for the hottest social dances in town - Cha Cha & Mambo. Classes are fun and friendly in a gorgeous, large studio, You Can Dance Dallas.\n\nClass is from 4:45-6:15",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536835414/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "cha-cha"
-      ],
-      "price": null,
-      "id": "591662b9ae37fb8a",
-      "first_seen_at": "2026-11-30T09:32:00.943481+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362571+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salsa Sunday at La Chingona",
-      "start": "2026-12-06T15:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/salsa-sunday-at-la-chingona/2026-12-06/",
-      "end": "2026-12-06T18:00:00-06:00",
-      "venue": "La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States",
-      "address": "La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States",
-      "city": null,
-      "description": "Join us for Salsa Sunday at La Chingona in Fort Worth and enjoy an afternoon of Latin dancing! The event will take place from 3 PM to 6 PM and feature salsa and bachata rhythms. Whether you’re a seasoned dancer or just starting out, this event is perfect for anyone looking to have a great time. You don’t need to bring a partner to join the fun. Dance lessons begin at 3 PM. You will be among some of the most talented individuals in the dance community, ensuring an amazing experience. This is a FREE EVENT, giving you the chance to meet new people and enjoy yourself. See you there!\nFree parking at the Farrington Field parking lot (1.5 blocks south of La Chingona).",
-      "image_url": null,
-      "tags": [
-        "lesson",
-        "salsa",
-        "bachata"
-      ],
-      "price": "Free",
-      "id": "98bdfa009b9865c3",
-      "first_seen_at": "2026-11-30T09:32:00.943560+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362606+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salsa Sunday Night at Hearsay Arlington",
-      "start": "2026-12-06T19:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2026-12-06/",
-      "end": "2026-12-06T23:00:00-06:00",
-      "venue": "Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States",
-      "address": "Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States",
-      "city": null,
-      "description": "Salsa Sunday Night at Hearsay Arlington\n📍Choctaw Stadium, 1711 E Randol Mill Rd, Arlington, TX 76011\n🎟 FREE EVENT and Parking\n📅 Every Sunday\n⏰ 7 PM to 11 PM\nExperience Hearsay Arlington, where elegance meets energy at DFW’s premier entertainment destination.\n✨ Free Dance Lessons at 7 PM\n✨ DJAYO spinning the Latin Hits\n✨ Food & Drink Specials\nDon’t miss this opportunity to celebrate Latin culture, music, and dance in a stunning venue in the heart of Arlington Entertainment District.\n🔥 Let’s dance, DFW — see you on the dance floor!",
-      "image_url": null,
-      "tags": [
-        "social",
-        "lesson",
-        "salsa"
-      ],
-      "price": "Free",
-      "id": "00cf699dccbb4069",
-      "first_seen_at": "2026-11-30T09:32:00.943564+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362609+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Calentura Sundays @ Fuego Dance Co.",
-      "start": "2026-12-06T21:00:00-07:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/calentura-sundays-fuego-dance-co/2026-12-06/",
-      "end": "2026-12-07T01:00:00-07:00",
-      "venue": "Fuego Dance Company, 813 Main Street, Garland, TX, 75040, United States",
-      "address": "Fuego Dance Company, 813 Main Street, Garland, TX, 75040, United States",
-      "city": null,
-      "description": "🔥 Sundays are for dancing! 🔥 \nEnd your weekend the Fuego way at our Calentura Social! Whether you’re brand new or you’ve been dancing for years, this is the perfect place to learn, connect, and dance the night away. \n💃🏽Complimentary Intro Class: 6:00–7:00 PM\n🕺🏽Salsa & Bachata Social: 7:00–10:00 PM\n📅 Every Sunday\n🎟️ $10 Entry\n📍813 Main St., Garland, TX \nCome meet new people, practice your moves, and experience the energy that makes Fuego Dance Company feel like family. ❤️‍🔥 \nTag your dance partner and we’ll see you on the dance floor! 🔥 \n#FuegoDanceCompany #CalenturaSocial #Salsa #Bachata #GarlandTX #DallasLatinDance #DFWDancing #SundaySocial #DanceLife #LearnToDance #SalsaSocial #BachataSocial #DanceCommunity",
-      "image_url": null,
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata"
-      ],
-      "price": "$10",
-      "id": "a8cb6c7d532e999a",
-      "first_seen_at": "2026-11-30T09:32:00.943568+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362612+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Sabroso Sundays at Al-Amir",
-      "start": "2026-12-06T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/sabroso-sundays-at-al-amir/2026-12-06/",
-      "end": "2026-12-07T02:00:00-06:00",
-      "venue": "Al-Amir Addison, 3885 Belt Line Road, Addison, TX, 75001, United States",
-      "address": "Al-Amir Addison, 3885 Belt Line Road, Addison, TX, 75001, United States",
-      "city": null,
-      "description": "Dj Christian Remix + Dj Guest\nEVERY SUNDAY NIGHT, THE LATIN TROPICAL PARTY #1 IN DFW.\nSABROSO SUNDAY…. LADIES 21&UP NO COVER ALL NIGHT, FREE PARKING, DRESS TO IMPRESS. \n<< SALSA >> << BACHATA >> << MERENGUE >> LATIN HITS >> \n~~~ GREAT DANCE FLOOR & PATIO ~~~~",
-      "image_url": null,
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "Free",
-      "id": "a9d11bc2bb7c6428",
-      "first_seen_at": "2026-11-30T09:32:00.943571+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362616+00:00",
-      "submitted_to_supabase": null
-    },
-    {
       "title": "Caliente Night at Rotate Social",
       "start": "2026-12-08T19:30:00-06:00",
       "source": "golatindance",
@@ -1762,7 +1568,7 @@
       "price": "Free",
       "id": "7cafad1f9d8c3d84",
       "first_seen_at": "2026-11-30T09:32:00.943575+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362619+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881074+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1784,7 +1590,7 @@
       "price": "Free",
       "id": "e8b6728cde70a698",
       "first_seen_at": "2026-11-30T09:32:00.943579+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362624+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881079+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1808,7 +1614,7 @@
       "price": "Free",
       "id": "d6ad9ed194cf73b1",
       "first_seen_at": "2026-11-30T09:32:00.943582+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362627+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881083+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1830,7 +1636,7 @@
       "price": "Free",
       "id": "a1563658887af650",
       "first_seen_at": "2026-11-30T09:32:00.943586+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362631+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881088+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1853,7 +1659,7 @@
       "price": "$15–$18",
       "id": "6d97a9906d20af8c",
       "first_seen_at": "2026-11-30T09:32:00.943589+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362634+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881091+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1876,7 +1682,7 @@
       "price": null,
       "id": "e2849129076c404c",
       "first_seen_at": "2026-11-30T09:32:00.943592+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362637+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881095+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1899,7 +1705,7 @@
       "price": "$5–$15",
       "id": "2aa32eed38a5d69e",
       "first_seen_at": "2026-11-30T09:32:00.943596+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362640+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881100+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1922,7 +1728,7 @@
       "price": "Free",
       "id": "62797f8374e4768f",
       "first_seen_at": "2026-11-30T09:32:00.943599+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362643+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881103+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1946,72 +1752,7 @@
       "price": "Free",
       "id": "06609a4555e15233",
       "first_seen_at": "2026-11-30T09:32:00.943603+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362646+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Son y Sabor – Salsa and Bachata at Victoria’s Restaurant",
-      "start": "2026-12-06",
-      "source": "danceus",
-      "source_url": "https://www.danceus.org/event/16552421309308/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-farmers-branch-tx/",
-      "end": "2026-12-06",
-      "venue": "Victoria’s Restaurant",
-      "address": "13435 Bee St, Dallas, TX 75234, Farmers Branch, TX",
-      "city": "Farmers Branch",
-      "description": "Salseros and Bachateros!! In collaboration with Los Comales, team Mambin and Dallas Can Dance. Son y Sabor SalsaBachata @Victorias Restaurant! We promise to bring you the same flavor to our new",
-      "image_url": "https://www.danceus.org/events/images/16552421299990/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-cover.jpg",
-      "tags": [
-        "salsa",
-        "bachata"
-      ],
-      "price": null,
-      "id": "fa6b0314a016a351",
-      "first_seen_at": "2026-12-01T03:38:46.726113+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362583+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salsa Sundays at The Statler",
-      "start": "2026-12-06",
-      "source": "danceus",
-      "source_url": "https://www.danceus.org/event/16552421262550/salsa-sundays-at-the-statler-dallas-tx/",
-      "end": "2026-12-06",
-      "venue": "The Statler",
-      "address": "1914 Commerce St, Dallas, TX 75201, Dallas, TX",
-      "city": "Dallas",
-      "description": "Salsa Sundays at Scout inside The Statler hotel. Free early class by Wander Rosario Best music, amazing drinks and food. Lets go! Event Video Preview (Facebook).",
-      "image_url": "https://www.danceus.org/events/images/165524212529232/salsa-sundays-at-the-statler-cover.jpg",
-      "tags": [
-        "lesson",
-        "salsa"
-      ],
-      "price": null,
-      "id": "17cbaff4a2fb3a20",
-      "first_seen_at": "2026-12-01T03:38:46.726116+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362585+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Sabroso Sunday at Al-Amir Addison",
-      "start": "2026-12-06",
-      "source": "danceus",
-      "source_url": "https://www.danceus.org/event/16552421219990/sabroso-sunday-at-al-amir-addison-addison-tx/",
-      "end": "2026-12-07",
-      "venue": "Al-Amir Addison",
-      "address": "3885 Belt Line Road, Addison, TX 75001, Addison, TX",
-      "city": "Addison",
-      "description": "Rumba every Sunday night featuring Salsa, Bachata, Merengue, Dembow, Reggaeton, Cubaton and more. No cover for ladies 21+. Free parking. Hookah. Event Video Preview (Facebook).",
-      "image_url": "https://www.danceus.org/events/images/165524212106116/sabroso-sunday-at-al-amir-addison-cover.jpg",
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": null,
-      "id": "0f5a4094ac9131f2",
-      "first_seen_at": "2026-12-01T03:38:46.726118+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799226+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881107+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2031,7 +1772,7 @@
       "price": "$10",
       "id": "6103cb4b5c993ab6",
       "first_seen_at": "2026-12-01T03:38:46.726236+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799253+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881176+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2051,7 +1792,7 @@
       "price": "Free",
       "id": "a0dcd8c24f50bec2",
       "first_seen_at": "2026-12-01T03:38:46.726239+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799255+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881179+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2074,7 +1815,7 @@
       "price": null,
       "id": "99475421b65523b7",
       "first_seen_at": "2026-12-01T17:05:14.191037+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799202+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881009+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2097,7 +1838,7 @@
       "price": null,
       "id": "b792ae166e3f9fe5",
       "first_seen_at": "2026-12-01T17:05:14.191041+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799221+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881036+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2142,7 +1883,7 @@
       "price": null,
       "id": "eb922f1567aa0ab6",
       "first_seen_at": "2026-12-02T11:39:12.552397+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799178+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.880969+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2165,7 +1906,7 @@
       "price": null,
       "id": "21ef7fe0abbb6a77",
       "first_seen_at": "2026-12-02T11:39:12.552456+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799224+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881039+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2187,7 +1928,7 @@
       "price": "$10",
       "id": "22505f2269df9535",
       "first_seen_at": "2026-12-02T11:39:12.552552+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362649+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881112+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2231,7 +1972,7 @@
       "price": null,
       "id": "d6be8ddd35d308ab",
       "first_seen_at": "2026-12-03T15:41:03.266357+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799183+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.880978+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2253,7 +1994,7 @@
       "price": null,
       "id": "705f2996f3a45772",
       "first_seen_at": "2026-12-03T15:41:03.266409+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799228+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881046+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2273,7 +2014,7 @@
       "price": null,
       "id": "75efe5de27ff8f8e",
       "first_seen_at": "2026-12-03T15:41:03.266411+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799230+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881048+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2295,7 +2036,7 @@
       "price": null,
       "id": "b20d7f5d0bd85d13",
       "first_seen_at": "2026-12-03T15:41:03.266412+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799232+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881051+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2316,7 +2057,7 @@
       "price": null,
       "id": "731cc7932a37f153",
       "first_seen_at": "2026-12-03T15:41:03.266414+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799234+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881053+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2338,7 +2079,7 @@
       "price": "Free",
       "id": "a1da4ee645fe5766",
       "first_seen_at": "2026-12-03T15:41:03.266477+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362653+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881115+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2359,7 +2100,7 @@
       "price": "Free",
       "id": "e6751d86d3db2185",
       "first_seen_at": "2026-12-03T15:41:03.266492+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799256+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881181+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2379,54 +2120,7 @@
       "price": "Free",
       "id": "86256963b0091aae",
       "first_seen_at": "2026-12-03T15:41:03.266493+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799258+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salsa Sunday at Lola’s Cuban Food",
-      "start": "2026-12-06T15:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/",
-      "end": "2026-12-06T18:00:00",
-      "venue": "Dallas-Fort Worth",
-      "address": "Lola's Cuban Food 4608 Bryant Irvin Rd Suite 440 Fort Worth, TX 76132 United States",
-      "city": null,
-      "description": "Salsa Sunday at Lola’s Cuban Food is a welcoming weekly Latin dance afternoon in Fort Worth. Each Sunday starts with a free, beginner-friendly salsa class at 3:00 PM, inviting new dancers while giving regulars a chance to polish fundamentals. After the lesson, the floor opens for social dancing with a lively mix of salsa and other Caribbean rhythms in a relaxed, family-friendly setting.\n\nOn the last Sunday of the month, the energy steps up with live music from Javaos Band, bringing salsa, timba, merengue, bachata, cumbia, and more right after the class. When the band wraps, the evening rolls into open mic and karaoke, keeping the community vibe going until the end of the night. Hosted by Salsa Squad – Salsa at the Gardens, this weekly gathering offers an easy, low-pressure way to connect through music and dance.\n\nSchedule: Free salsa class at 3:00 PM; social dancing until 6:00 PM. Live band on the last Sunday, followed by open mic and karaoke.\n\nCost: Free admission.\n\nVenue: Lola’s Cuban Food, Fort Worth.",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/04/salsa-social-icon.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "Free",
-      "id": "57580fe92c8b15ce",
-      "first_seen_at": "2026-12-03T15:41:03.266497+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799267+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Sabroso Sundays at Al-Amir Addison",
-      "start": "2026-12-06T22:00:00",
-      "source": "salsavida",
-      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/",
-      "end": "2026-12-07T02:00:00",
-      "venue": "Addison",
-      "address": "Al-Amir Addison 3885 Belt Line Road Addison, TX 75001 United States",
-      "city": null,
-      "description": "Sabroso Sundays is a vibrant weekly Latin dance night held every Sunday at Al-Amir Addison in Texas. The event features a lively mix of Salsa, Bachata, Merengue, Reggaeton, and Latin hits, creating an energetic atmosphere for dance enthusiasts. Ladies aged 21 and over enjoy free admission all night, and free parking is available for all guests. \n\nThe venue boasts a great dance floor and patio, enhancing the overall experience. DJ Christian Remix, along with guest DJs, provides the music that keeps the energy high throughout the night. The dress code is enforced from 5 PM to 2 AM, encouraging guests to dress to impress. \n\nHappy Hour specials are available all night, adding to the festive ambiance. \n\nWhether you're a seasoned dancer or a newcomer, Sabroso Sundays offers an exciting opportunity to immerse yourself in Latin rhythms and dance culture.",
-      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/04/salsa-social-icon.jpg",
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "$10",
-      "id": "c5bbb62692ae923f",
-      "first_seen_at": "2026-12-03T15:41:03.266498+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799268+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881184+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2449,7 +2143,7 @@
       "price": "Free",
       "id": "cfa7b6c5979dfe8b",
       "first_seen_at": "2026-12-03T15:41:03.266499+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799270+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881199+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2473,7 +2167,7 @@
       "price": "Free",
       "id": "6e8d80ab8ff49125",
       "first_seen_at": "2026-12-03T15:41:03.266501+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799272+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881201+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2496,7 +2190,7 @@
       "price": "Free",
       "id": "db3f95f3a90b2edc",
       "first_seen_at": "2026-12-03T15:41:03.266502+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799273+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881204+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2517,7 +2211,7 @@
       "price": "Free",
       "id": "53db72a87cffec76",
       "first_seen_at": "2026-12-03T15:41:03.266503+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799275+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881206+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2537,7 +2231,7 @@
       "price": "Free",
       "id": "dac72df307f6f143",
       "first_seen_at": "2026-12-03T15:41:03.266504+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799277+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881208+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2561,7 +2255,7 @@
       "price": "Free",
       "id": "5fa9aeffc09ccca8",
       "first_seen_at": "2026-12-03T15:41:03.266505+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799278+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881211+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2584,7 +2278,7 @@
       "price": "$10",
       "id": "caa4f01da4305dd8",
       "first_seen_at": "2026-12-03T15:41:03.266507+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799280+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881213+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2607,7 +2301,7 @@
       "price": "Free",
       "id": "f525f3c61bfce43d",
       "first_seen_at": "2026-12-03T15:41:03.266508+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799281+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881216+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2631,7 +2325,7 @@
       "price": "Free",
       "id": "a8913ec075b51441",
       "first_seen_at": "2026-12-03T15:41:03.266509+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799283+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881218+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2739,7 +2433,7 @@
       "price": null,
       "id": "3db96ccd01319135",
       "first_seen_at": "2026-12-04T21:26:23.053196+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799236+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881056+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2762,7 +2456,7 @@
       "price": null,
       "id": "57bd0f3633a89255",
       "first_seen_at": "2026-12-04T21:26:23.053197+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799237+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881058+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2785,7 +2479,7 @@
       "price": null,
       "id": "4a0de21fc9d8d071",
       "first_seen_at": "2026-12-04T21:26:23.053199+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799239+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881060+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2807,7 +2501,7 @@
       "price": "Free",
       "id": "bce41aa73e7868be",
       "first_seen_at": "2026-12-04T21:26:23.053273+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362655+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881119+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2830,7 +2524,7 @@
       "price": null,
       "id": "b195d6ea4365ccaf",
       "first_seen_at": "2026-12-05T08:51:13.809929+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799192+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.880994+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2855,7 +2549,7 @@
       "price": null,
       "id": "86e9a0e209c9d353",
       "first_seen_at": "2026-12-05T08:51:13.809939+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799198+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881014+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2877,7 +2571,7 @@
       "price": null,
       "id": "2bb9e2f44751b976",
       "first_seen_at": "2026-12-05T21:12:58.605732+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799218+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881031+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2900,7 +2594,7 @@
       "price": null,
       "id": "06a7e2822e27aa26",
       "first_seen_at": "2026-12-05T21:12:58.605751+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799241+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881063+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2921,7 +2615,7 @@
       "price": "$15",
       "id": "3d74d54e0581c555",
       "first_seen_at": "2026-12-05T21:12:58.605770+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799260+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881186+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2943,7 +2637,7 @@
       "price": "$5",
       "id": "c7e1a9f5aa4ea34b",
       "first_seen_at": "2026-12-05T21:12:58.605771+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799261+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881188+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2966,7 +2660,7 @@
       "price": "$5",
       "id": "da1ef63c7c0541fe",
       "first_seen_at": "2026-12-05T21:12:58.605792+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799284+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881220+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2990,7 +2684,7 @@
       "price": "$15",
       "id": "fb590be2c5e8741c",
       "first_seen_at": "2026-12-05T21:12:58.605793+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799286+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881223+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3012,7 +2706,7 @@
       "price": null,
       "id": "858dbe69364faf91",
       "first_seen_at": "2026-12-06T08:37:32.858290+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799175+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.880951+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3034,7 +2728,7 @@
       "price": "Free",
       "id": "ed0eeb6d9a1018e0",
       "first_seen_at": "2026-12-06T08:37:32.858490+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362658+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881123+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3057,7 +2751,7 @@
       "price": "$10",
       "id": "51ca3f0e573e3e22",
       "first_seen_at": "2026-12-06T08:37:32.858494+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362661+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881126+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3080,7 +2774,7 @@
       "price": "Free",
       "id": "4bb5a8a47b530375",
       "first_seen_at": "2026-12-06T08:37:32.858497+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362665+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881130+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3104,7 +2798,7 @@
       "price": "Free",
       "id": "d9293b741fe94d6b",
       "first_seen_at": "2026-12-06T08:37:32.858501+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362668+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881134+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3128,7 +2822,7 @@
       "price": "Free",
       "id": "814d96a8880da514",
       "first_seen_at": "2026-12-06T08:37:32.858504+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362670+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881138+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3150,7 +2844,7 @@
       "price": "Free",
       "id": "a50f99818c7b4b3c",
       "first_seen_at": "2026-12-06T08:37:32.858508+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362674+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881142+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3173,7 +2867,7 @@
       "price": "$15–$18",
       "id": "cf86b0f14a148135",
       "first_seen_at": "2026-12-06T08:37:32.858511+00:00",
-      "last_seen_at": "2026-12-06T21:09:22.362677+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881146+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3194,7 +2888,7 @@
       "price": "$25",
       "id": "f76c3026fd4415ad",
       "first_seen_at": "2026-12-06T21:09:22.362702+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799263+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881191+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3214,7 +2908,7 @@
       "price": "Free",
       "id": "058e41abd77dbdff",
       "first_seen_at": "2026-12-06T21:09:22.362704+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799265+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881193+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3236,7 +2930,7 @@
       "price": "$25",
       "id": "d6825326f9aa9be0",
       "first_seen_at": "2026-12-06T21:09:22.362730+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799287+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881225+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3257,7 +2951,7 @@
       "price": "Free",
       "id": "d3c606f95239774d",
       "first_seen_at": "2026-12-06T21:09:22.362732+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799289+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881228+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3277,7 +2971,7 @@
       "price": "Free",
       "id": "1b7de0512c2623c0",
       "first_seen_at": "2026-12-06T21:09:22.362734+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799290+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881230+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3344,7 +3038,7 @@
       "price": null,
       "id": "17ab471dcad4419e",
       "first_seen_at": "2026-12-07T09:32:00.799189+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799189+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.880989+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3369,7 +3063,7 @@
       "price": null,
       "id": "8dac7da8c416939c",
       "first_seen_at": "2026-12-07T09:32:00.799205+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799205+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881000+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3389,7 +3083,7 @@
       "price": null,
       "id": "c9eb60f02b8ec514",
       "first_seen_at": "2026-12-07T09:32:00.799209+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799209+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881018+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3413,7 +3107,7 @@
       "price": null,
       "id": "7f2d979e957fe593",
       "first_seen_at": "2026-12-07T09:32:00.799212+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799212+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881023+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3435,7 +3129,295 @@
       "price": null,
       "id": "2423ebb3a3a650f2",
       "first_seen_at": "2026-12-07T09:32:00.799215+00:00",
-      "last_seen_at": "2026-12-07T09:32:00.799215+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881027+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "December Birthdays @ El Ranchito in Arlington!",
+      "start": "2026-12-11T00:00:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/dfw-karaoke/events/317742994/",
+      "end": null,
+      "venue": "El Ranchito",
+      "address": "3517 South Cooper Street,, Arlington, TX, Arlington, TX",
+      "city": "Arlington",
+      "description": "*Here come more fun Birthdays @ El Ranchito! Look for our regular Meetup tables, right near the stage area, and back end of the concert area side. As now our Meetups will have great Birthday Cake, 6-8 Happy Hour Drafts and Margaritas, plus Free Chips and Salsa.*\n\n*While DJs Juan and Lain should make it all a great night. Complete with great Northern Mexico cuisine and bar. RSVP, so that we can save you the best seats. We’ll surely hope to see you soon!*\n\n*3517 S Cooper St,*\n*Arlington, Texas 76015*\n*817-987-4560*\n\n[El Ranchito website](https://arlington.elranchito-dallas.com/)\n[El Ranchito on Facebook](https://www.facebook.com/ElRanchitoArlington/)\n[El Ranchito on Instagram](https://www.instagram.com/elranchito214)\n[El Ranchito on Twitter](https://x.com/i/flow/login?redirect_after_login=%2Felranchito214)\n[El Ranchito on Yelp](https://www.yelp.com/biz/el-ranchito-arlington-6)",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/492268672/original.jpg",
+      "tags": [
+        "social",
+        "salsa"
+      ],
+      "price": null,
+      "id": "8057331aa02182da",
+      "first_seen_at": "2026-12-08T02:51:23.881043+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881043+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Son y Sabor – Salsa and Bachata at Victoria’s Restaurant",
+      "start": "2026-12-13",
+      "source": "danceus",
+      "source_url": "https://www.danceus.org/event/16552421309308/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-farmers-branch-tx/",
+      "end": "2026-12-13",
+      "venue": "Victoria’s Restaurant",
+      "address": "13435 Bee St, Dallas, TX 75234, Farmers Branch, TX",
+      "city": "Farmers Branch",
+      "description": "Salseros and Bachateros!! In collaboration with Los Comales, team Mambin and Dallas Can Dance. Son y Sabor SalsaBachata @Victorias Restaurant! We promise to bring you the same flavor to our new",
+      "image_url": "https://www.danceus.org/events/images/16552421299990/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-cover.jpg",
+      "tags": [
+        "salsa",
+        "bachata"
+      ],
+      "price": null,
+      "id": "28799c98346b09d7",
+      "first_seen_at": "2026-12-08T02:51:23.881065+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881065+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Salsa Sundays at The Statler",
+      "start": "2026-12-13",
+      "source": "danceus",
+      "source_url": "https://www.danceus.org/event/16552421262550/salsa-sundays-at-the-statler-dallas-tx/",
+      "end": "2026-12-13",
+      "venue": "The Statler",
+      "address": "1914 Commerce St, Dallas, TX 75201, Dallas, TX",
+      "city": "Dallas",
+      "description": "Salsa Sundays at Scout inside The Statler hotel. Free early class by Wander Rosario Best music, amazing drinks and food. Lets go! Event Video Preview (Facebook).",
+      "image_url": "https://www.danceus.org/events/images/165524212529232/salsa-sundays-at-the-statler-cover.jpg",
+      "tags": [
+        "lesson",
+        "salsa"
+      ],
+      "price": null,
+      "id": "73bed7e81fd0248b",
+      "first_seen_at": "2026-12-08T02:51:23.881068+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881068+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Sabroso Sunday at Al-Amir Addison",
+      "start": "2026-12-13",
+      "source": "danceus",
+      "source_url": "https://www.danceus.org/event/16552421219990/sabroso-sunday-at-al-amir-addison-addison-tx/",
+      "end": "2026-12-14",
+      "venue": "Al-Amir Addison",
+      "address": "3885 Belt Line Road, Addison, TX 75001, Addison, TX",
+      "city": "Addison",
+      "description": "Rumba every Sunday night featuring Salsa, Bachata, Merengue, Dembow, Reggaeton, Cubaton and more. No cover for ladies 21+. Free parking. Hookah. Event Video Preview (Facebook).",
+      "image_url": "https://www.danceus.org/events/images/165524212106116/sabroso-sunday-at-al-amir-addison-cover.jpg",
+      "tags": [
+        "social",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": null,
+      "id": "a6291ebfac845d21",
+      "first_seen_at": "2026-12-08T02:51:23.881070+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881070+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Pura Ft Worth Salsa and Bachata Social",
+      "start": "2026-12-18T21:30:00-05:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/pura-ft-worth-salsa-and-bachata-social/2026-12-18/",
+      "end": "2026-12-19T02:00:00-05:00",
+      "venue": "Dance Makers of Texas, 6125 SW Loop 820 Ste 140, Fort Worth, TX, 76132, United States",
+      "address": "Dance Makers of Texas, 6125 SW Loop 820 Ste 140, Fort Worth, TX, 76132, United States",
+      "city": null,
+      "description": "Pura Ft. Worth Salsa & Bachata\nCover – $17 for Social with a free lesson\nFor Dancers, By Dancers\nPura Fort Worth Salsa & Bachata Social every 3rd Friday of the month – The Fort Worth Salsa and Bachata Experience\nFor invites to future socials, please send a friend request to\nAmanda Brown @ https://facebook.com/amanda.brown.505\n*******\nCome join us Friday for Pura Fort Worth Salsa & Bachata Social\nLocation‼️\nDance Makers of Texas\n6125 SW Loop 820 Ste 140\nFt. Worth Tx\n76132\nThere will be performances by:\n– [ ] TBA\n*******\nSalsa class by: TBA\nStarting at 9:30pm\n*******\nCelebrating birthdays\n*******\nSalsa and Bachata Social dancing starts at 10:30. Musical selections will focus on beginner dancing for the first 30 minutes of the social.\n*******\nMusical Selections provided by Deejay Colombiano & Dj Alberto\n*******\nSponsored by: Salvador Carrillo\n*** PLEASE NOTE – DANCE SHOE POLICY***\nNo metal on shoes to protect the wood dance floor.\n*******\nPura Fort Worth is a BYOB event and Instruments are always Welcome & Encouraged.\n*****************",
+      "image_url": null,
+      "tags": [
+        "social",
+        "lesson",
+        "salsa",
+        "bachata"
+      ],
+      "price": "$17",
+      "id": "e6083ffa2a81d39c",
+      "first_seen_at": "2026-12-08T02:51:23.881150+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881150+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Friday Latin at Al-Amir Arlington",
+      "start": "2026-12-18T22:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2026-12-18/",
+      "end": "2026-12-19T02:00:00-06:00",
+      "venue": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
+      "address": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
+      "city": null,
+      "description": "Party all night with different styles of music like Salsa, Bachata, Merengue, Reggaeton, Dance, Cumbia and more. \n*Drink specials all night.\n*Bottle of champagne for the birthday parties.\n*Bottle service specials.",
+      "image_url": null,
+      "tags": [
+        "social",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": null,
+      "id": "16261d91d4388002",
+      "first_seen_at": "2026-12-08T02:51:23.881154+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881154+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Rumba Fridays @ Taboo Lounge Dallas",
+      "start": "2026-12-18T22:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2026-12-18/",
+      "end": "2026-12-19T02:00:00-06:00",
+      "venue": "Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States",
+      "address": "Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States",
+      "city": null,
+      "description": "Rumba Fridays at Taboo Lounge Dallas\n🎶 The Best Friday Latin Night in Dallas \n📍 Taboo Lounge\n1418 N Riverfront Blvd, Dallas, TX 75201 \n🎺 LIVE Music by Latin Swing Band\n🎧 Guest DJs Every Week\n🔥 2 Rooms to Dance & Party \n💃 TABOO ROOM\nSalsa • Bachata • Merengue • Cumbia \n🎉 LA SANTA ROOM\nReggaeton • Top 40 Latin Hits \n🎟 NO COVER before 10 PM\n👠 Ladies: $5 after 10 PM\n🕺 Men: $15 after 10 PM \n🍽 KITCHEN OPEN ALL NIGHT \nExperience the energy, music, and nonstop vibes that make Rumba Fridays one of the hottest Latin dance nights in DFW. \nHosted by Salsa at the Gardens 💃🕺",
+      "image_url": null,
+      "tags": [
+        "social",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": "$5–$15",
+      "id": "ab9148db7ef1805c",
+      "first_seen_at": "2026-12-08T02:51:23.881158+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881158+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Latin Saturday at Mexican Bar Company",
+      "start": "2026-12-19T22:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2026-12-19/",
+      "end": "2026-12-20T02:00:00-06:00",
+      "venue": "Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States",
+      "address": "Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States",
+      "city": null,
+      "description": "Tonight…Esta Noche..The best Salsa & Latin party in DFW.\nFree Salsa & Bachata lessons. Free parking.\nTop DJs playing the best Salsa, Bachata, Merengue, Cumbia and more!!!\nGreat Dance Floor & Patio.\nSee you tonight!!!",
+      "image_url": null,
+      "tags": [
+        "social",
+        "lesson",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": "Free",
+      "id": "66301e98f440a0fc",
+      "first_seen_at": "2026-12-08T02:51:23.881161+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881161+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Sabados de Gazadera at Al-Amir Arlington",
+      "start": "2026-12-19T22:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2026-12-19/",
+      "end": "2026-12-20T02:00:00-06:00",
+      "venue": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
+      "address": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
+      "city": null,
+      "description": "Con la música de Dj Christian Remix and  Dj Boriplayer\nCover: $10 starts at 10:00 pm for men\nNo cover for women\nDress code: Casual\nDine in: 6:00 pm to 1:00 am\nNight Club until 2:00 am\nPatio with Hookah Bar\n701 106th St, Arlington, TX 76011\n(817)649-2647\n#Reggaeton #Salsa #Cumbias #Bachata",
+      "image_url": null,
+      "tags": [
+        "social",
+        "salsa",
+        "bachata"
+      ],
+      "price": "$10",
+      "id": "9a1f9d00c9e315a6",
+      "first_seen_at": "2026-12-08T02:51:23.881165+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881165+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Sabroso Sundays at Al-Amir Addison",
+      "start": "2026-12-20T22:00:00",
+      "source": "salsavida",
+      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/",
+      "end": "2026-12-21T02:00:00",
+      "venue": "Al-Amir Addison",
+      "address": "3885 Belt Line Road, Addison, TX 75001, United States, Addison",
+      "city": "Addison",
+      "description": "Sabroso Sundays is a vibrant weekly Latin dance night held every Sunday at Al-Amir Addison ...",
+      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/06/salsa-vida-default-og.jpg",
+      "tags": [
+        "social"
+      ],
+      "price": "$10",
+      "id": "4d96151e0402314a",
+      "first_seen_at": "2026-12-08T02:51:23.881195+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881195+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Salsa Sunday at Lola&#8217;s Cuban Food",
+      "start": "2026-12-20T15:00:00",
+      "source": "salsavida",
+      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/",
+      "end": "2026-12-20T18:00:00",
+      "venue": "Lola's Cuban Food",
+      "address": "4608 Bryant Irvin Rd Suite 440, Fort Worth, TX 76132, United States, Dallas-Fort Worth",
+      "city": "Dallas-Fort Worth",
+      "description": "Salsa Sunday at Lola’s Cuban Food is a welcoming weekly Latin dance afternoon in Fort ...",
+      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/06/salsa-vida-default-og.jpg",
+      "tags": [
+        "salsa"
+      ],
+      "price": "Free",
+      "id": "11a0b1f4ceb2d765",
+      "first_seen_at": "2026-12-08T02:51:23.881197+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881197+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Salsa Sunday at Lola’s Cuban Food",
+      "start": "2026-12-20T15:00:00",
+      "source": "salsavida",
+      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/",
+      "end": "2026-12-20T18:00:00",
+      "venue": "Dallas-Fort Worth",
+      "address": "Lola's Cuban Food 4608 Bryant Irvin Rd Suite 440 Fort Worth, TX 76132 United States",
+      "city": null,
+      "description": "Salsa Sunday at Lola’s Cuban Food is a welcoming weekly Latin dance afternoon in Fort Worth. Each Sunday starts with a free, beginner-friendly salsa class at 3:00 PM, inviting new dancers while giving regulars a chance to polish fundamentals. After the lesson, the floor opens for social dancing with a lively mix of salsa and other Caribbean rhythms in a relaxed, family-friendly setting.\n\nOn the last Sunday of the month, the energy steps up with live music from Javaos Band, bringing salsa, timba, merengue, bachata, cumbia, and more right after the class. When the band wraps, the evening rolls into open mic and karaoke, keeping the community vibe going until the end of the night. Hosted by Salsa Squad – Salsa at the Gardens, this weekly gathering offers an easy, low-pressure way to connect through music and dance.\n\nSchedule: Free salsa class at 3:00 PM; social dancing until 6:00 PM. Live band on the last Sunday, followed by open mic and karaoke.\n\nCost: Free admission.\n\nVenue: Lola’s Cuban Food, Fort Worth.",
+      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/04/salsa-social-icon.jpg",
+      "tags": [
+        "social",
+        "lesson",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": "Free",
+      "id": "e0a9e66c7c932649",
+      "first_seen_at": "2026-12-08T02:51:23.881233+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881233+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Sabroso Sundays at Al-Amir Addison",
+      "start": "2026-12-20T22:00:00",
+      "source": "salsavida",
+      "source_url": "https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/",
+      "end": "2026-12-21T02:00:00",
+      "venue": "Addison",
+      "address": "Al-Amir Addison 3885 Belt Line Road Addison, TX 75001 United States",
+      "city": null,
+      "description": "Sabroso Sundays is a vibrant weekly Latin dance night held every Sunday at Al-Amir Addison in Texas. The event features a lively mix of Salsa, Bachata, Merengue, Reggaeton, and Latin hits, creating an energetic atmosphere for dance enthusiasts. Ladies aged 21 and over enjoy free admission all night, and free parking is available for all guests. \n\nThe venue boasts a great dance floor and patio, enhancing the overall experience. DJ Christian Remix, along with guest DJs, provides the music that keeps the energy high throughout the night. The dress code is enforced from 5 PM to 2 AM, encouraging guests to dress to impress. \n\nHappy Hour specials are available all night, adding to the festive ambiance. \n\nWhether you're a seasoned dancer or a newcomer, Sabroso Sundays offers an exciting opportunity to immerse yourself in Latin rhythms and dance culture.",
+      "image_url": "https://www.salsavida.com/wp-content/uploads/2025/04/salsa-social-icon.jpg",
+      "tags": [
+        "social",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": "$10",
+      "id": "5e1dfa18b2eda88e",
+      "first_seen_at": "2026-12-08T02:51:23.881235+00:00",
+      "last_seen_at": "2026-12-08T02:51:23.881235+00:00",
       "submitted_to_supabase": null
     }
   ]
