@@ -1,22 +1,14 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-09 10:00 PM CST**
+> Auto-generated. Last update: **2026-12-10 09:07 AM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 133 upcoming events tracked. **41 new** since last run.
+> 128 upcoming events tracked. **48 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Wed, Dec 9, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Wed, Dec 9, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Thu, Dec 10, 2026 • 6:00 PM  
@@ -57,6 +49,10 @@
    Dallas  
    Sat, Dec 12, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Little Groovers: Baby & Me Dance at Halperin Park](https://www.eventbrite.com/e/little-groovers-baby-me-dance-at-halperin-park-tickets-2006041531221)** **_Varies_**  
+   Halperin Park · Dallas  
+   Sun, Dec 13, 2026 • all day  
+   _via eventbrite_
 - **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Dec 13, 2026 • 7:00 PM – 9:00 PM  
@@ -105,82 +101,19 @@
    Farmers Branch  
    Tue, Dec 15, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
-- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242853/)** **_Varies_**  
-   DFW Young & Social · Farmers Branch  
-   Tue, Dec 15, 2026 • 8:00 PM  
-   `social` `lesson` `salsa` _via meetup_
+- **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
+   Vidorra Dallas  
+   Wed, Dec 16, 2026 • all day  
+   `social` `lesson` `salsa` _via danceus_
+- **[Live Latin Night With Havana NRG at Sambuca360](https://www.danceus.org/event/165524211650016/live-latin-night-with-havana-nrg-at-sambuca-plano-tx/)** **_Varies_**  
+   Sambuca360 · Plano  
+   Wed, Dec 16, 2026 • all day  
+   `social` _via danceus_
 
 ---
 
 ## Upcoming
 
-
-### Wednesday, December 9, 2026
-
-- **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302099507)** **_Varies_**  
-   Rockler Woodworking and Hardware - Garland  
-   Wed, Dec 9, 2026 • all day  
-   `salsa` _via eventbrite_
-- **[Rumba & Cha-Cha for Beginners | AscenDance Studio Dallas](https://www.eventbrite.com/e/rumba-cha-cha-for-beginners-ascendance-studio-dallas-tickets-2003238415025)** **_Varies_**  
-   18484 Preston Rd · Dallas  
-   Wed, Dec 9, 2026 • all day  
-   `lesson` _via eventbrite_
-- **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
-   Vidorra Dallas  
-   Wed, Dec 9, 2026 • all day  
-   `social` `lesson` `salsa` _via danceus_
-- **[Live Latin Night With Havana NRG at Sambuca360](https://www.danceus.org/event/165524211650016/live-latin-night-with-havana-nrg-at-sambuca-plano-tx/)** **_Varies_**  
-   Sambuca360 · Plano  
-   Wed, Dec 9, 2026 • all day  
-   `social` _via danceus_
-- **[Salseando and Bachateando Nights at El Botanero](https://www.danceus.org/event/16552421287400/salseando-and-bachateando-nights-at-el-botanero-dallas-tx/)** **_Varies_**  
-   El Botanero Bar · Dallas  
-   Wed, Dec 9, 2026 • all day  
-   `social` `salsa` `bachata` _via danceus_
-- **[Wednesday Salsa Social at Stratos](https://www.danceus.org/event/16552421361930/wednesday-salsa-social-at-stratos-dallas-tx/)** **_Varies_**  
-   Stratos Greek Taverna · Dallas  
-   Wed, Dec 9, 2026 • all day  
-   `social` `salsa` _via danceus_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Wed, Dec 9, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Wed, Dec 9, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Vidorra Cocina · Dallas-Fort Worth  
-   Wed, Dec 9, 2026 • 7:00 PM – 11:00 PM  
-   `salsa` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Dallas-Fort Worth  
-   Wed, Dec 9, 2026 • 7:00 PM – 11:00 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
-- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367535/)** **_Varies_**  
-   Stratos · Dallas  
-   Wed, Dec 9, 2026 • 8:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
-- **[Dallas Can Dance Wednesday Social](https://golatindance.com/event/dcd-free-bachata-every-4th-wednesday-2/2026-12-09/)** **_Free_**  
-   Dallas Can Dance – The Academy, 2650 Midway Rd #130, Carrollton, TX, 75006, United States  
-   Wed, Dec 9, 2026 • 9:00 PM – 12:00 AM  
-   `social` `lesson` `bachata` _via golatindance_
-- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-09/)** **_Free_**  
-   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
-   Wed, Dec 9, 2026 • 9:00 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Every Wednesday Night at Gigi’s!](https://www.instagram.com/p/DfWOgvsMQ_9/)** **_Varies_**  
-   Gigi  
-   Wed, Dec 9, 2026 • 9:30 PM – 10:30 PM  
-   `salsa` `bachata` `lesson` `social` _via instagram_
-- **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Dec 9, 2026 • 9:30 PM – 2:00 AM  
-   `salsa` `bachata` _via salsavida_
-- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Dallas  
-   Wed, Dec 9, 2026 • 9:30 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
 
 ### Thursday, December 10, 2026
 
@@ -353,6 +286,10 @@
    Al-Amir Addison  
    Sun, Dec 13, 2026 • all day  
    `social` `salsa` `bachata` `merengue` _via danceus_
+- **[Little Groovers: Baby & Me Dance at Halperin Park](https://www.eventbrite.com/e/little-groovers-baby-me-dance-at-halperin-park-tickets-2006041531221)** **_Varies_**  
+   Halperin Park · Dallas  
+   Sun, Dec 13, 2026 • all day  
+   _via eventbrite_
 - **[Salsa Sunday at Lola&#8217;s Cuban Food](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/)** **_Free_**  
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Dec 13, 2026 • 3:00 PM – 6:00 PM  
@@ -474,6 +411,22 @@
 
 ### Wednesday, December 16, 2026
 
+- **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
+   Vidorra Dallas  
+   Wed, Dec 16, 2026 • all day  
+   `social` `lesson` `salsa` _via danceus_
+- **[Live Latin Night With Havana NRG at Sambuca360](https://www.danceus.org/event/165524211650016/live-latin-night-with-havana-nrg-at-sambuca-plano-tx/)** **_Varies_**  
+   Sambuca360 · Plano  
+   Wed, Dec 16, 2026 • all day  
+   `social` _via danceus_
+- **[Salseando and Bachateando Nights at El Botanero](https://www.danceus.org/event/16552421287400/salseando-and-bachateando-nights-at-el-botanero-dallas-tx/)** **_Varies_**  
+   El Botanero Bar · Dallas  
+   Wed, Dec 16, 2026 • all day  
+   `social` `salsa` `bachata` _via danceus_
+- **[Wednesday Salsa Social at Stratos](https://www.danceus.org/event/16552421361930/wednesday-salsa-social-at-stratos-dallas-tx/)** **_Varies_**  
+   Stratos Greek Taverna · Dallas  
+   Wed, Dec 16, 2026 • all day  
+   `social` `salsa` _via danceus_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Wed, Dec 16, 2026 • 6:00 PM  
@@ -517,6 +470,10 @@
    Carrollton  
    Thu, Dec 17, 2026 • 6:00 PM  
    `lesson` `bachata` _via salsavida_
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Thu, Dec 17, 2026 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
 - **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
    Alpha Midway Dance Studio · Dallas  
    Thu, Dec 17, 2026 • 7:00 PM – 9:00 PM  
@@ -529,6 +486,10 @@
    Farmers Branch  
    Thu, Dec 17, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Thu, Dec 17, 2026 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
 - **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-17/)** **_Free_**  
    Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
    Thu, Dec 17, 2026 • 9:00 PM – 1:00 AM  
@@ -536,6 +497,10 @@
 
 ### Friday, December 18, 2026
 
+- **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302110540)** **_Varies_**  
+   Rockler Woodworking and Hardware - Garland  
+   Fri, Dec 18, 2026 • all day  
+   `salsa` _via eventbrite_
 - **[Una Aventura Salsa Social at Studio 22 Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/una-aventura-salsa-social-at-studio-22-dallas/)** **_$15_**  
    Studio 22 Dallas · Dallas-Fort Worth  
    Fri, Dec 18, 2026 • 8:00 PM – 12:00 AM  
@@ -672,6 +637,21 @@
    Farmers Branch  
    Tue, Dec 22, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+
+### Wednesday, December 23, 2026
+
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   Carrollton  
+   Wed, Dec 23, 2026 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
+   Dallas-Fort Worth  
+   Wed, Dec 23, 2026 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
+- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
+   Dallas  
+   Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via salsavida_
 
 ### Thursday, December 31, 2026
 
