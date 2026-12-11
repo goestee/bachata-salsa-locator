@@ -1,106 +1,18 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-10 09:07 AM CST**
+> Auto-generated. Last update: **2026-12-11 12:28 AM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 128 upcoming events tracked. **48 new** since last run.
+> 119 upcoming events tracked. **14 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Thu, Dec 10, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Thu, Dec 10, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Dallas  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[DFW Young and Social Saturday Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dfw-young-and-social-saturday-bachata-classes/)** **_$15_**  
-   DFW Young and Social Club · Farmers Branch  
-   Sat, Dec 12, 2026 • 3:00 PM – 5:00 PM  
-   `social` `lesson` `bachata` _via salsavida_
-- **[DFW Young and Social Saturday Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dfw-young-and-social-saturday-bachata-classes/)** **_$15_**  
-   Farmers Branch  
-   Sat, Dec 12, 2026 • 3:00 PM – 5:00 PM  
-   `social` `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Sat, Dec 12, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Dallas  
-   Sat, Dec 12, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
 - **[Little Groovers: Baby & Me Dance at Halperin Park](https://www.eventbrite.com/e/little-groovers-baby-me-dance-at-halperin-park-tickets-2006041531221)** **_Varies_**  
    Halperin Park · Dallas  
    Sun, Dec 13, 2026 • all day  
    _via eventbrite_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Sun, Dec 13, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Sun, Dec 13, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Mon, Dec 14, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Mon, Dec 14, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Mon, Dec 14, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Mon, Dec 14, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Tue, Dec 15, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Tue, Dec 15, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Tue, Dec 15, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Tue, Dec 15, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Dallas  
-   Tue, Dec 15, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Tue, Dec 15, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
 - **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
    Vidorra Dallas  
    Wed, Dec 16, 2026 • all day  
@@ -109,62 +21,55 @@
    Sambuca360 · Plano  
    Wed, Dec 16, 2026 • all day  
    `social` _via danceus_
+- **[Salseando and Bachateando Nights at El Botanero](https://www.danceus.org/event/16552421287400/salseando-and-bachateando-nights-at-el-botanero-dallas-tx/)** **_Varies_**  
+   El Botanero Bar · Dallas  
+   Wed, Dec 16, 2026 • all day  
+   `social` `salsa` `bachata` _via danceus_
+- **[Wednesday Salsa Social at Stratos](https://www.danceus.org/event/16552421361930/wednesday-salsa-social-at-stratos-dallas-tx/)** **_Varies_**  
+   Stratos Greek Taverna · Dallas  
+   Wed, Dec 16, 2026 • all day  
+   `social` `salsa` _via danceus_
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Thu, Dec 17, 2026 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Thu, Dec 17, 2026 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302110540)** **_Varies_**  
+   Rockler Woodworking and Hardware - Garland  
+   Fri, Dec 18, 2026 • all day  
+   `salsa` _via eventbrite_
+- **[Rumba Tropical en Reys's Sports Bar](https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2026-12-19/)** **_Free_**  
+   Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States  
+   Sat, Dec 19, 2026 • 10:00 PM – 2:00 AM  
+   `salsa` `bachata` `merengue` _via golatindance_
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2026-12-20/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Dec 20, 2026 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
+- **[Salsa Sunday Night at Hearsay Arlington](https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2026-12-20/)** **_Free_**  
+   Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States  
+   Sun, Dec 20, 2026 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` _via golatindance_
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   Carrollton  
+   Wed, Dec 23, 2026 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
+   Dallas-Fort Worth  
+   Wed, Dec 23, 2026 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
+- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
+   Dallas  
+   Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via salsavida_
 
 ---
 
 ## Upcoming
 
-
-### Thursday, December 10, 2026
-
-- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
-   Merkado · Frisco  
-   Thu, Dec 10, 2026 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Thu, Dec 10, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
-   Hangout · Irving  
-   Thu, Dec 10, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[December Birthdays @ El Ranchito in Arlington!](https://www.meetup.com/dfw-karaoke/events/317742994/)** **_Varies_**  
-   El Ranchito · Arlington  
-   Thu, Dec 10, 2026 • 6:00 PM  
-   `social` `salsa` _via meetup_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Thu, Dec 10, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Thu, Dec 10, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[FREE Beginner Salsa & Bachata | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658073/)** **_Varies_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 10, 2026 • 7:00 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Dallas  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Thu, Dec 10, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-10/)** **_Free_**  
-   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
-   Thu, Dec 10, 2026 • 9:00 PM – 1:00 AM  
-   `social` `lesson` `salsa` _via golatindance_
 
 ### Friday, December 11, 2026
 
@@ -576,6 +481,10 @@
    Dallas Can Dance – The Academy, 2650 Midway Rd #130, Carrollton, TX, 75006, United States  
    Sat, Dec 19, 2026 • 10:00 PM – 2:00 AM  
    `social` `lesson` `salsa` `bachata` `kizomba` _via golatindance_
+- **[Rumba Tropical en Reys's Sports Bar](https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2026-12-19/)** **_Free_**  
+   Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States  
+   Sat, Dec 19, 2026 • 10:00 PM – 2:00 AM  
+   `salsa` `bachata` `merengue` _via golatindance_
 - **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
    Gloria's Latin Cuisine · Addison  
    Sat, Dec 19, 2026 • 11:00 PM – 2:00 AM  
@@ -595,6 +504,10 @@
    Dallas-Fort Worth  
    Sun, Dec 20, 2026 • 3:00 PM – 6:00 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2026-12-20/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Dec 20, 2026 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
 - **[FREE Beginner Salsa & Bachata | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658079/)** **_Varies_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Dec 20, 2026 • 7:00 PM  
@@ -603,6 +516,10 @@
    Farmers Branch  
    Sun, Dec 20, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Salsa Sunday Night at Hearsay Arlington](https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2026-12-20/)** **_Free_**  
+   Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States  
+   Sun, Dec 20, 2026 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` _via golatindance_
 - **[Sabroso Sundays at Al-Amir Addison](https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/)** **_$10_**  
    Al-Amir Addison  
    Sun, Dec 20, 2026 • 10:00 PM – 2:00 AM  
