@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T15:25:22.937426+00:00",
-  "count": 204,
+  "updated_at": "2026-12-13T05:07:42.522776+00:00",
+  "count": 202,
   "events": [
     {
       "title": "SALSA & BACHATA SUNDAYS",
@@ -1367,7 +1367,7 @@
       "price": "Free",
       "id": "ab7e740d3cade1df",
       "first_seen_at": "2026-11-29T21:13:18.536897+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937190+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522510+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1388,99 +1388,7 @@
       "price": "Free",
       "id": "9b096806fed4f5b1",
       "first_seen_at": "2026-11-29T21:13:18.536899+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937188+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Salson Social",
-      "start": "2026-12-11T21:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/salson-social/2026-12-11/",
-      "end": "2026-12-12T02:00:00-06:00",
-      "venue": "Kumbala Dance Studio, 4340 Spring Valley Road, Suite 4340, Farmers Branch, TX, 75244, United States",
-      "address": "Kumbala Dance Studio, 4340 Spring Valley Road, Suite 4340, Farmers Branch, TX, 75244, United States",
-      "city": null,
-      "description": "Salsa With Jo and Team Mambin would like to invite you all to SalSon social every 2nd Friday of the month.\nCome enjoy a fun night of Salsa and Bachata dancing, dance shows, birthday celebrations, and much more! 💃🕺🔥\n*Introductory Salsa dance class at 9:30 PM\n*Dance performance at midnight\n*Celebrate your birthday with us and enter for FREE! 🎉🎉🎉\nComplimentary table and champagne for you and your guests! 🙌🙌🙌\nDoors open at 9 PM\nBYOB | $18 cover (cash or card accepted at the door)\n***$15 Presale (ends Friday, week before the event at 7 PM)***",
-      "image_url": null,
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata"
-      ],
-      "price": "$15–$18",
-      "id": "6d97a9906d20af8c",
-      "first_seen_at": "2026-11-30T09:32:00.943589+00:00",
-      "last_seen_at": "2026-12-11T06:28:16.034802+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Friday Latin at Al-Amir Arlington",
-      "start": "2026-12-11T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2026-12-11/",
-      "end": "2026-12-12T02:00:00-06:00",
-      "venue": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
-      "address": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
-      "city": null,
-      "description": "Party all night with different styles of music like Salsa, Bachata, Merengue, Reggaeton, Dance, Cumbia and more. \n*Drink specials all night.\n*Bottle of champagne for the birthday parties.\n*Bottle service specials.",
-      "image_url": null,
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": null,
-      "id": "e2849129076c404c",
-      "first_seen_at": "2026-11-30T09:32:00.943592+00:00",
-      "last_seen_at": "2026-12-11T06:28:16.034805+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Rumba Fridays @ Taboo Lounge Dallas",
-      "start": "2026-12-11T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2026-12-11/",
-      "end": "2026-12-12T02:00:00-06:00",
-      "venue": "Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States",
-      "address": "Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States",
-      "city": null,
-      "description": "Rumba Fridays at Taboo Lounge Dallas\n🎶 The Best Friday Latin Night in Dallas \n📍 Taboo Lounge\n1418 N Riverfront Blvd, Dallas, TX 75201 \n🎺 LIVE Music by Latin Swing Band\n🎧 Guest DJs Every Week\n🔥 2 Rooms to Dance & Party \n💃 TABOO ROOM\nSalsa • Bachata • Merengue • Cumbia \n🎉 LA SANTA ROOM\nReggaeton • Top 40 Latin Hits \n🎟 NO COVER before 10 PM\n👠 Ladies: $5 after 10 PM\n🕺 Men: $15 after 10 PM \n🍽 KITCHEN OPEN ALL NIGHT \nExperience the energy, music, and nonstop vibes that make Rumba Fridays one of the hottest Latin dance nights in DFW. \nHosted by Salsa at the Gardens 💃🕺",
-      "image_url": null,
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "$5–$15",
-      "id": "2aa32eed38a5d69e",
-      "first_seen_at": "2026-11-30T09:32:00.943596+00:00",
-      "last_seen_at": "2026-12-11T06:28:16.034808+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "Latin Night",
-      "start": "2026-12-11T22:00:00-06:00",
-      "source": "golatindance",
-      "source_url": "https://golatindance.com/event/latin-night-2/2026-12-11/",
-      "end": "2026-12-12T02:00:00-06:00",
-      "venue": "El TACO H, 213 E Hickory St, Denton, TX, 76201, US",
-      "address": "El TACO H, 213 E Hickory St, Denton, TX, 76201, US",
-      "city": null,
-      "description": "Latin night every 1st and 3rd Friday of the month❗❗❗\nSalsa + Cumbia + Bachata + Merengue + Reggaeton 🎶🎵 \nLet’s dance! 💃🕺 \nNo cover • FREE parking • 10PM-2AM\nEl Taco H • 213 E Hickory St, Denton, TX 76201📍",
-      "image_url": null,
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": "Free",
-      "id": "62797f8374e4768f",
-      "first_seen_at": "2026-11-30T09:32:00.943599+00:00",
-      "last_seen_at": "2026-12-11T06:28:16.034811+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522508+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1524,7 +1432,7 @@
       "price": "$10",
       "id": "6103cb4b5c993ab6",
       "first_seen_at": "2026-12-01T03:38:46.726236+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937194+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522515+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1544,30 +1452,7 @@
       "price": "Free",
       "id": "a0dcd8c24f50bec2",
       "first_seen_at": "2026-12-01T03:38:46.726239+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937193+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "FREE Beginner Salsa & Bachata | Kumbala Dance Studio",
-      "start": "2026-12-11T01:00:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/dallas-latin-dance-studio/events/317658073/",
-      "end": null,
-      "venue": "Kumbala Dance Studio",
-      "address": "4801 Spring Valley Rd Suite 118, Farmers Branch, TX, Farmers Branch, TX",
-      "city": "Farmers Branch",
-      "description": "Join us at Kumbala Dance Studio in the DFW area for an exciting night of salsa and bachata lessons!\nWhether you're a seasoned dancer or a beginner, everyone is welcome to come join us and learn some salsa, bachata and cumbia dance moves.\n\nOur experienced instructors will guide you through the steps, making sure you have a blast while also getting a great workout. Practice with the instructors and get one on one feedback to improve your technique.\nThis event is perfect to meet new people and make amazing friendships.\n\nCome and experience the best of Dallas nightlife with us!\n\n**Mondays, Thursdays and Sundays**\nSalsa 7pm - 8pm\nBachata 8pm - 9pm\n\n**To receive your FREE class, sign up online [HERE](http://kumbaladancestudio.com/pricing/).**",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/530262168/original.jpg",
-      "tags": [
-        "social",
-        "lesson",
-        "salsa",
-        "bachata"
-      ],
-      "price": null,
-      "id": "99475421b65523b7",
-      "first_seen_at": "2026-12-01T17:05:14.191037+00:00",
-      "last_seen_at": "2026-12-10T15:07:25.727791+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522513+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1590,7 +1475,7 @@
       "price": null,
       "id": "b792ae166e3f9fe5",
       "first_seen_at": "2026-12-01T17:05:14.191041+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937100+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522397+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1613,7 +1498,7 @@
       "price": null,
       "id": "21ef7fe0abbb6a77",
       "first_seen_at": "2026-12-02T11:39:12.552456+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937113+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522413+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1678,7 +1563,7 @@
       "price": "Free",
       "id": "e6751d86d3db2185",
       "first_seen_at": "2026-12-03T15:41:03.266492+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937204+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522529+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1698,7 +1583,7 @@
       "price": "Free",
       "id": "86256963b0091aae",
       "first_seen_at": "2026-12-03T15:41:03.266493+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937205+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522530+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1945,7 +1830,7 @@
       "price": "Free",
       "id": "bce41aa73e7868be",
       "first_seen_at": "2026-12-04T21:26:23.053273+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937140+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522439+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2019,29 +1904,6 @@
       "submitted_to_supabase": null
     },
     {
-      "title": "Friday Latin at Al-Amir Arlington",
-      "start": "2026-12-11",
-      "source": "danceus",
-      "source_url": "https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/",
-      "end": "2026-12-12",
-      "venue": "Al-Amir Arlington",
-      "address": "701 106th St, Arlington, TX 76011, Arlington, TX",
-      "city": "Arlington",
-      "description": "Party all night with different styles of music like Salsa, Bachata, Merengue, Reggaeton, Dance, Cumbia and more. Drink specials all night. Bottle of champagne for the birthday parties. Bottle service specials.",
-      "image_url": "https://www.danceus.org/events/images/16552421375170/friday-latin-at-al-amir-arlington-cover.jpg",
-      "tags": [
-        "social",
-        "salsa",
-        "bachata",
-        "merengue"
-      ],
-      "price": null,
-      "id": "06a7e2822e27aa26",
-      "first_seen_at": "2026-12-05T21:12:58.605751+00:00",
-      "last_seen_at": "2026-12-11T16:08:27.710705+00:00",
-      "submitted_to_supabase": null
-    },
-    {
       "title": "Una Aventura Salsa Social at Studio 22 Dallas",
       "start": "2026-12-18T20:00:00",
       "source": "salsavida",
@@ -2059,7 +1921,7 @@
       "price": "$15",
       "id": "3d74d54e0581c555",
       "first_seen_at": "2026-12-05T21:12:58.605770+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937211+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522538+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2081,7 +1943,7 @@
       "price": "$5",
       "id": "c7e1a9f5aa4ea34b",
       "first_seen_at": "2026-12-05T21:12:58.605771+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937213+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522539+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2150,7 +2012,7 @@
       "price": null,
       "id": "858dbe69364faf91",
       "first_seen_at": "2026-12-06T08:37:32.858290+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937060+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522416+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2172,7 +2034,7 @@
       "price": "Free",
       "id": "ed0eeb6d9a1018e0",
       "first_seen_at": "2026-12-06T08:37:32.858490+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937143+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522442+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2195,7 +2057,7 @@
       "price": "$10",
       "id": "51ca3f0e573e3e22",
       "first_seen_at": "2026-12-06T08:37:32.858494+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937145+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522445+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2218,7 +2080,7 @@
       "price": "Free",
       "id": "4bb5a8a47b530375",
       "first_seen_at": "2026-12-06T08:37:32.858497+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937147+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522448+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2242,7 +2104,7 @@
       "price": "Free",
       "id": "d9293b741fe94d6b",
       "first_seen_at": "2026-12-06T08:37:32.858501+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937149+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522451+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2266,7 +2128,7 @@
       "price": "Free",
       "id": "814d96a8880da514",
       "first_seen_at": "2026-12-06T08:37:32.858504+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937151+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522454+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2288,7 +2150,7 @@
       "price": "Free",
       "id": "a50f99818c7b4b3c",
       "first_seen_at": "2026-12-06T08:37:32.858508+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937153+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522457+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2311,7 +2173,7 @@
       "price": "$15–$18",
       "id": "cf86b0f14a148135",
       "first_seen_at": "2026-12-06T08:37:32.858511+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937156+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522460+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2332,7 +2194,7 @@
       "price": "$25",
       "id": "f76c3026fd4415ad",
       "first_seen_at": "2026-12-06T21:09:22.362702+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937214+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522541+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2460,7 +2322,7 @@
       "price": null,
       "id": "17ab471dcad4419e",
       "first_seen_at": "2026-12-07T09:32:00.799189+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937095+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522385+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2485,7 +2347,7 @@
       "price": null,
       "id": "8dac7da8c416939c",
       "first_seen_at": "2026-12-07T09:32:00.799205+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937098+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522393+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2529,7 +2391,7 @@
       "price": null,
       "id": "7f2d979e957fe593",
       "first_seen_at": "2026-12-07T09:32:00.799212+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937106+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522403+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2551,28 +2413,7 @@
       "price": null,
       "id": "2423ebb3a3a650f2",
       "first_seen_at": "2026-12-07T09:32:00.799215+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937108+00:00",
-      "submitted_to_supabase": null
-    },
-    {
-      "title": "December Birthdays @ El Ranchito in Arlington!",
-      "start": "2026-12-11T00:00:00.000Z",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/dfw-karaoke/events/317742994/",
-      "end": null,
-      "venue": "El Ranchito",
-      "address": "3517 South Cooper Street,, Arlington, TX, Arlington, TX",
-      "city": "Arlington",
-      "description": "*Here come more fun Birthdays @ El Ranchito! Look for our regular Meetup tables, right near the stage area, and back end of the concert area side. As now our Meetups will have great Birthday Cake, 6-8 Happy Hour Drafts and Margaritas, plus Free Chips and Salsa.*\n\n*While DJs Juan and Lain should make it all a great night. Complete with great Northern Mexico cuisine and bar. RSVP, so that we can save you the best seats. We’ll surely hope to see you soon!*\n\n*3517 S Cooper St,*\n*Arlington, Texas 76015*\n*817-987-4560*\n\n[El Ranchito website](https://arlington.elranchito-dallas.com/)\n[El Ranchito on Facebook](https://www.facebook.com/ElRanchitoArlington/)\n[El Ranchito on Instagram](https://www.instagram.com/elranchito214)\n[El Ranchito on Twitter](https://x.com/i/flow/login?redirect_after_login=%2Felranchito214)\n[El Ranchito on Yelp](https://www.yelp.com/biz/el-ranchito-arlington-6)",
-      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/492268672/original.jpg",
-      "tags": [
-        "social",
-        "salsa"
-      ],
-      "price": null,
-      "id": "8057331aa02182da",
-      "first_seen_at": "2026-12-08T02:51:23.881043+00:00",
-      "last_seen_at": "2026-12-10T15:07:25.727813+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522407+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2593,7 +2434,7 @@
       "price": null,
       "id": "28799c98346b09d7",
       "first_seen_at": "2026-12-08T02:51:23.881065+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937115+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522418+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2614,7 +2455,7 @@
       "price": null,
       "id": "73bed7e81fd0248b",
       "first_seen_at": "2026-12-08T02:51:23.881068+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937116+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522420+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2637,7 +2478,7 @@
       "price": null,
       "id": "a6291ebfac845d21",
       "first_seen_at": "2026-12-08T02:51:23.881070+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937118+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522422+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2660,7 +2501,7 @@
       "price": "$17",
       "id": "e6083ffa2a81d39c",
       "first_seen_at": "2026-12-08T02:51:23.881150+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937158+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522463+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2683,7 +2524,7 @@
       "price": null,
       "id": "16261d91d4388002",
       "first_seen_at": "2026-12-08T02:51:23.881154+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937160+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522465+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2706,7 +2547,7 @@
       "price": "$5–$15",
       "id": "ab9148db7ef1805c",
       "first_seen_at": "2026-12-08T02:51:23.881158+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937163+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522468+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2730,7 +2571,7 @@
       "price": "Free",
       "id": "66301e98f440a0fc",
       "first_seen_at": "2026-12-08T02:51:23.881161+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937165+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522471+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2752,7 +2593,7 @@
       "price": "$10",
       "id": "9a1f9d00c9e315a6",
       "first_seen_at": "2026-12-08T02:51:23.881165+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937167+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522474+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2775,7 +2616,7 @@
       "price": "$10",
       "id": "4d96151e0402314a",
       "first_seen_at": "2026-12-08T02:51:23.881195+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937232+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522560+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2864,7 +2705,7 @@
       "price": null,
       "id": "3d368147334da708",
       "first_seen_at": "2026-12-09T12:25:11.360392+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937079+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522366+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2888,7 +2729,7 @@
       "price": "$20–$25",
       "id": "1fa5a2b02a0ac329",
       "first_seen_at": "2026-12-09T12:25:11.360588+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937170+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522478+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2912,7 +2753,7 @@
       "price": null,
       "id": "178041edfdeb6811",
       "first_seen_at": "2026-12-10T04:00:28.719935+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937085+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522373+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2934,7 +2775,7 @@
       "price": "$10",
       "id": "82e462cf4743bb51",
       "first_seen_at": "2026-12-10T04:00:28.720071+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937185+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522504+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2956,7 +2797,7 @@
       "price": "$15",
       "id": "7dce97a2ae784951",
       "first_seen_at": "2026-12-10T04:00:28.720073+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937187+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522506+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2978,7 +2819,7 @@
       "price": "$25",
       "id": "d6147fe90ba3ee07",
       "first_seen_at": "2026-12-10T04:00:28.720076+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937191+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522512+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3000,7 +2841,7 @@
       "price": "$25",
       "id": "39dfca8e07dc968e",
       "first_seen_at": "2026-12-10T04:00:28.720081+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937196+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522517+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3021,7 +2862,7 @@
       "price": "$35",
       "id": "d9d078b157db61ad",
       "first_seen_at": "2026-12-10T04:00:28.720083+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937197+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522519+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3043,7 +2884,7 @@
       "price": "$10",
       "id": "76e1e531e376707e",
       "first_seen_at": "2026-12-10T04:00:28.720084+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937198+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522521+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3065,7 +2906,7 @@
       "price": "$25",
       "id": "e7528e8e038c2c5e",
       "first_seen_at": "2026-12-10T04:00:28.720085+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937200+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522523+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3086,7 +2927,7 @@
       "price": "$35",
       "id": "c467f974728e4335",
       "first_seen_at": "2026-12-10T04:00:28.720086+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937201+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522525+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3107,7 +2948,7 @@
       "price": "$35",
       "id": "d1517316f8795508",
       "first_seen_at": "2026-12-10T04:00:28.720087+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937203+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522527+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3129,7 +2970,7 @@
       "price": "$10",
       "id": "44e0a631c7d84c50",
       "first_seen_at": "2026-12-10T04:00:28.720091+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937206+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522532+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3623,7 +3464,7 @@
       "price": null,
       "id": "88415a0438d00bd4",
       "first_seen_at": "2026-12-10T15:07:25.727826+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937119+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522424+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3643,7 +3484,7 @@
       "price": null,
       "id": "edded9525c205c09",
       "first_seen_at": "2026-12-10T15:07:25.727828+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937121+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522426+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3665,7 +3506,7 @@
       "price": null,
       "id": "e2e62f27c49b3d05",
       "first_seen_at": "2026-12-10T15:07:25.727829+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937122+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522427+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3686,7 +3527,7 @@
       "price": null,
       "id": "e6b2760d30dc7a64",
       "first_seen_at": "2026-12-10T15:07:25.727831+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937123+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522429+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3708,7 +3549,7 @@
       "price": "$25",
       "id": "9759970d34b9d1b0",
       "first_seen_at": "2026-12-10T15:07:25.727864+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937208+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522534+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3729,7 +3570,7 @@
       "price": "$35",
       "id": "eab9645dde83f1c4",
       "first_seen_at": "2026-12-10T15:07:25.727865+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937210+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522536+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3819,7 +3660,7 @@
       "price": "Free",
       "id": "a4a51e3ecb619bb7",
       "first_seen_at": "2026-12-11T06:28:16.034857+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937172+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522480+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3841,7 +3682,7 @@
       "price": "Free",
       "id": "922c2ec0f371331a",
       "first_seen_at": "2026-12-11T06:28:16.034859+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937174+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522483+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3863,7 +3704,7 @@
       "price": "Free",
       "id": "f980ff83678d93d5",
       "first_seen_at": "2026-12-11T06:28:16.034862+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937177+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522486+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3884,7 +3725,7 @@
       "price": "Free",
       "id": "1f32058dcbae55cc",
       "first_seen_at": "2026-12-11T16:08:27.710753+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937217+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522545+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3904,7 +3745,7 @@
       "price": "Free",
       "id": "44533b9c07a99390",
       "first_seen_at": "2026-12-11T16:08:27.710755+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937219+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522546+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3928,7 +3769,7 @@
       "price": "Free",
       "id": "7f5412f7e330eb0f",
       "first_seen_at": "2026-12-11T16:08:27.710757+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937221+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522548+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3951,7 +3792,7 @@
       "price": "Free",
       "id": "a42759ad3a30120c",
       "first_seen_at": "2026-12-11T16:08:27.710758+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937222+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522550+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3974,7 +3815,7 @@
       "price": "$5",
       "id": "dde3a8e6af04de7d",
       "first_seen_at": "2026-12-11T16:08:27.710760+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937224+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522552+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3995,7 +3836,7 @@
       "price": "Free",
       "id": "12b9e630d6a40529",
       "first_seen_at": "2026-12-11T16:08:27.710761+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937226+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522554+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4015,7 +3856,7 @@
       "price": "Free",
       "id": "36f0245504820811",
       "first_seen_at": "2026-12-11T16:08:27.710762+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937228+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522555+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4037,7 +3878,7 @@
       "price": "$15",
       "id": "8fefa054f15c380d",
       "first_seen_at": "2026-12-11T16:08:27.710764+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937229+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522557+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4059,7 +3900,7 @@
       "price": "$10",
       "id": "94f47eb7fddc084a",
       "first_seen_at": "2026-12-11T16:08:27.710765+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937216+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522543+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4083,7 +3924,7 @@
       "price": "Free",
       "id": "d340ba289dcbc7a1",
       "first_seen_at": "2026-12-11T16:08:27.710767+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937231+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522559+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4105,7 +3946,7 @@
       "price": "$25",
       "id": "537bf9457be41d51",
       "first_seen_at": "2026-12-11T16:08:27.710769+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937234+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522562+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4126,7 +3967,7 @@
       "price": "$35",
       "id": "1c73ecfb981d7766",
       "first_seen_at": "2026-12-11T16:08:27.710770+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937235+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522563+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4148,7 +3989,7 @@
       "price": "$25",
       "id": "3aafa824d6e08896",
       "first_seen_at": "2026-12-11T16:08:27.710772+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937237+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522565+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4169,7 +4010,7 @@
       "price": "$35",
       "id": "4fa98c50356a2b8f",
       "first_seen_at": "2026-12-11T16:08:27.710773+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937238+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522567+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4191,7 +4032,7 @@
       "price": "$10",
       "id": "c54e4551c68050bc",
       "first_seen_at": "2026-12-11T16:08:27.710774+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937240+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522569+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4213,7 +4054,7 @@
       "price": "$25",
       "id": "82874fe319af16d8",
       "first_seen_at": "2026-12-11T16:08:27.710775+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937241+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522571+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4236,7 +4077,7 @@
       "price": "Free",
       "id": "01456554a31b40ad",
       "first_seen_at": "2026-12-11T16:08:27.710776+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937242+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522572+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4260,7 +4101,7 @@
       "price": "Free",
       "id": "e8beaa462153024c",
       "first_seen_at": "2026-12-11T16:08:27.710777+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937244+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522574+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4281,7 +4122,7 @@
       "price": "$35",
       "id": "5184ca217f96058d",
       "first_seen_at": "2026-12-11T16:08:27.710778+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937245+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522576+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4302,7 +4143,7 @@
       "price": "$35",
       "id": "57744bd29ddd0b38",
       "first_seen_at": "2026-12-11T16:08:27.710779+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937246+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522577+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4324,7 +4165,7 @@
       "price": "$10",
       "id": "02a7f06fd3d4364c",
       "first_seen_at": "2026-12-11T16:08:27.710780+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937248+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522579+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4346,7 +4187,7 @@
       "price": "$25",
       "id": "80e225c3c43bd01c",
       "first_seen_at": "2026-12-11T16:08:27.710782+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937249+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522581+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4371,7 +4212,7 @@
       "price": null,
       "id": "9b122d693d49e9ee",
       "first_seen_at": "2026-12-12T06:25:49.991899+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937103+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522400+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4394,7 +4235,7 @@
       "price": null,
       "id": "eef250e89b7d6c25",
       "first_seen_at": "2026-12-12T06:25:49.991908+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937092+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522389+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4418,7 +4259,7 @@
       "price": null,
       "id": "69c00ec0285dae43",
       "first_seen_at": "2026-12-12T06:25:49.991918+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937089+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522381+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4439,7 +4280,7 @@
       "price": null,
       "id": "162e12051cc5b742",
       "first_seen_at": "2026-12-12T06:25:49.991936+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937125+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522431+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4462,7 +4303,7 @@
       "price": null,
       "id": "2464137dc566515c",
       "first_seen_at": "2026-12-12T06:25:49.991938+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937126+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522433+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4485,7 +4326,7 @@
       "price": null,
       "id": "63065e8b5f8efc6f",
       "first_seen_at": "2026-12-12T06:25:49.991939+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937128+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522435+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4508,7 +4349,7 @@
       "price": "$10",
       "id": "5e657270ecd7862a",
       "first_seen_at": "2026-12-12T06:25:49.991989+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937179+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522489+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4531,7 +4372,7 @@
       "price": "Free",
       "id": "aa9b34c555eba0be",
       "first_seen_at": "2026-12-12T06:25:49.991991+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937182+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522492+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4555,7 +4396,7 @@
       "price": "Free",
       "id": "535179d754df4b23",
       "first_seen_at": "2026-12-12T06:25:49.991993+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937184+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522495+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4578,7 +4419,120 @@
       "price": null,
       "id": "687a520e5b237c69",
       "first_seen_at": "2026-12-12T15:25:22.937130+00:00",
-      "last_seen_at": "2026-12-12T15:25:22.937130+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522436+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Beginner Salsa Dance Class",
+      "start": "2026-12-19T23:00:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/dfwyoungsocial/events/317243788/",
+      "end": null,
+      "venue": "DFW Young & Social",
+      "address": "2309 Springlake Rd, Suite 600, Farmers Branch, tx, Farmers Branch, tx",
+      "city": "Farmers Branch",
+      "description": "Fast-paced, flirty, and danceable to hundreds of Latin pop hits, Salsa is one of the most fun dances you can learn and you do not need a partner to get started.\n\nThis beginner class covers the essential footwork, timing, and lead and follow basics to get you moving and connecting with others right away. We rotate partners throughout, so everyone gets plenty of opportunities to dance and meet new people.\n\n**[Book or pay ahead on our website](https://www.dfwyas.com/all-events/beginner-salsa-dance-class-12-19-26)**\n\n- Price: $15 per class or 4 credits\n- Saturdays at 5:00 PM | Tuesdays at 8:00 PM\n- Credit Packs: $52 for 4 classes (16 credits) | $88 for 8 classes (32 credits) | $120 for 12 classes (48 credits) | 6-month expiration\n- Unlimited Dance Classes: $199 per month\n\nBrought to you by DFW Social Dance Studio, the dedicated dance arm of DFW Young & Social.\n\n**Good to know**\n\n- **Adults 18 and over.** Every DFW Young & Social event is 18+. There are no exceptions, including for guests you bring.\n- **Join our Discord.** Our entire community communicates on our [Discord server](https://discord.gg/7Egum6UvMe). That includes day of event chats, updates, and general camaraderie. We recommend you join and be part of the conversation, and ask any urgent questions there.\n- **Fees.** All transactions incur a 9% fee that covers processing costs, community growth, and assistance programs.\n- **Cancellations and refunds.** Full refund details are in our [terms and conditions](https://www.dfwyas.com/terms-and-conditions/).",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535787273/original.jpg",
+      "tags": [
+        "social",
+        "lesson",
+        "salsa"
+      ],
+      "price": null,
+      "id": "860752a69adf2f70",
+      "first_seen_at": "2026-12-13T05:07:42.522347+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522347+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Beginner Bachata Dance Class",
+      "start": "2026-12-19T22:00:00.000Z",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/dfwyoungsocial/events/317243727/",
+      "end": null,
+      "venue": "DFW Young & Social",
+      "address": "2309 Springlake Rd, Suite 600, Farmers Branch, tx, Farmers Branch, tx",
+      "city": "Farmers Branch",
+      "description": "Discover Bachata, a sensual and rhythmic partner dance with rich Dominican roots.\n\nThis beginner class covers the essential steps, timing, and lead and follow basics so you can start moving and connecting with others right away. No experience needed, just show up ready to dance.\n\n**[Book or pay ahead on our website](https://www.dfwyas.com/all-events/beginner-bachata-dance-class-12-19-26)**\n\n- Price: $15 per class or 4 credits\n- Saturdays at 4:00 PM\n- Credit Packs: $52 for 4 classes (16 credits) | $88 for 8 classes (32 credits) | $120 for 12 classes (48 credits) | 6-month expiration\n- Unlimited Dance Classes: $199 per month\n\nBrought to you by DFW Social Dance Studio, the dedicated dance arm of DFW Young & Social.\n\n**Good to know**\n\n- **Adults 18 and over.** Every DFW Young & Social event is 18+. There are no exceptions, including for guests you bring.\n- **Join our Discord.** Our entire community communicates on our [Discord server](https://discord.gg/7Egum6UvMe). That includes day of event chats, updates, and general camaraderie. We recommend you join and be part of the conversation, and ask any urgent questions there.\n- **Fees.** All transactions incur a 9% fee that covers processing costs, community growth, and assistance programs.\n- **Cancellations and refunds.** Full refund details are in our [terms and conditions](https://www.dfwyas.com/terms-and-conditions/).",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535787265/original.jpg",
+      "tags": [
+        "social",
+        "lesson",
+        "bachata"
+      ],
+      "price": null,
+      "id": "e551b4e25b82fea8",
+      "first_seen_at": "2026-12-13T05:07:42.522410+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522410+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Latin Night at Gigis",
+      "start": "2026-12-23T21:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/latin-night-at-gigis/2026-12-23/",
+      "end": "2026-12-24T02:00:00-06:00",
+      "venue": "Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States",
+      "address": "Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States",
+      "city": null,
+      "description": "Every Wednesday in Plano area. \nFREE Dance lesson at 9:15pm \nHappy hour all night \nKitchen is open until 1am \nMusic :salsa ,bachata ,merengue , reggaeton",
+      "image_url": null,
+      "tags": [
+        "social",
+        "lesson",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": "Free",
+      "id": "19fc218eb003fa6e",
+      "first_seen_at": "2026-12-13T05:07:42.522497+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522497+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Latin Thursdays at Massey Shots",
+      "start": "2026-12-24T21:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-24/",
+      "end": "2026-12-25T01:00:00-06:00",
+      "venue": "Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States",
+      "address": "Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States",
+      "city": null,
+      "description": "Turn up the heat every Thursday at Massey Shots 💃🏽🕺🏽\n✨ Happy Hour ‘til 9PM\n🍽 Kitchen open ‘til 1AM\n🎶 Latin vibes by DJ Salvatore\n💥 FREE Salsa Class at 9:30PM with Roberto Lay\nNo cover. All vibes. All night.\nGrab your crew, grab a drink, and let the rhythm take over\nThursday nights just got spicy.",
+      "image_url": null,
+      "tags": [
+        "social",
+        "lesson",
+        "salsa"
+      ],
+      "price": "Free",
+      "id": "80421c64d52390a6",
+      "first_seen_at": "2026-12-13T05:07:42.522500+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522500+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "Friday Latin at Al-Amir Arlington",
+      "start": "2026-12-25T22:00:00-06:00",
+      "source": "golatindance",
+      "source_url": "https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2026-12-25/",
+      "end": "2026-12-26T02:00:00-06:00",
+      "venue": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
+      "address": "Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States",
+      "city": null,
+      "description": "Party all night with different styles of music like Salsa, Bachata, Merengue, Reggaeton, Dance, Cumbia and more. \n*Drink specials all night.\n*Bottle of champagne for the birthday parties.\n*Bottle service specials.",
+      "image_url": null,
+      "tags": [
+        "social",
+        "salsa",
+        "bachata",
+        "merengue"
+      ],
+      "price": null,
+      "id": "272867a5096e47d7",
+      "first_seen_at": "2026-12-13T05:07:42.522503+00:00",
+      "last_seen_at": "2026-12-13T05:07:42.522503+00:00",
       "submitted_to_supabase": null
     }
   ]
