@@ -1,18 +1,22 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-13 08:13 AM CST**
+> Auto-generated. Last update: **2026-12-13 10:12 PM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 133 upcoming events tracked. **10 new** since last run.
+> 140 upcoming events tracked. **16 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
-   Al-Amir Arlington  
-   Fri, Dec 18, 2026 • all day  
-   `social` `salsa` `bachata` `merengue` _via danceus_
+- **[Beginner Salsa Dance Class](https://www.eventbrite.com/e/beginner-salsa-dance-class-tickets-2001990404191)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Tue, Dec 15, 2026 • all day  
+   `social` `lesson` `salsa` _via eventbrite_
+- **[SALSA DEL BARRIO](https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990856058)** **_Varies_**  
+   Coco’s · Dallas  
+   Sat, Dec 19, 2026 • all day  
+   `social` `lesson` `salsa` _via eventbrite_
 - **[Beginner Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243727/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Sat, Dec 19, 2026 • 4:00 PM  
@@ -21,6 +25,26 @@
    DFW Young & Social · Farmers Branch  
    Sat, Dec 19, 2026 • 5:00 PM  
    `social` `lesson` `salsa` _via meetup_
+- **[Noche Latina with Mudanza Movement](https://www.eventbrite.com/e/noche-latina-with-mudanza-movement-tickets-2006669289864)** **_Varies_**  
+   Halperin Park · Dallas  
+   Sun, Dec 20, 2026 • all day  
+   `social` `lesson` `salsa` _via eventbrite_
+- **[4:45-5:15 Cha Cha & Mambo Class](https://www.meetup.com/you-can-dance-dallas/events/317651279/)** **_Varies_**  
+   You Can Dance Dallas · Addison  
+   Sun, Dec 20, 2026 • 4:45 PM  
+   `social` `lesson` `cha-cha` _via meetup_
+- **[50 % off SUNDAY Salsa & BACHATA class in addison • we go eat & dance after](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317652599/)** **_Varies_**  
+   You Can Dance Dallas · Addison  
+   Sun, Dec 20, 2026 • 6:30 PM  
+   `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
+- **[6:30-8:00 Social Salsa & Bachata Class](https://www.meetup.com/you-can-dance-dallas/events/317652596/)** **_Varies_**  
+   You Can Dance Dallas · Addison  
+   Sun, Dec 20, 2026 • 6:30 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
+- **[David Herrera Amateur Latin / Ballroom dance team summer tryouts](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317653105/)** **_Varies_**  
+   You Can Dance Dallas  
+   Sun, Dec 20, 2026 • 7:45 PM  
+   `lesson` `festival` `salsa` `bachata` `cha-cha` _via meetup_
 - **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-23/)** **_Free_**  
    Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
    Wed, Dec 23, 2026 • 9:00 PM – 2:00 AM  
@@ -163,6 +187,10 @@
 
 ### Tuesday, December 15, 2026
 
+- **[Beginner Salsa Dance Class](https://www.eventbrite.com/e/beginner-salsa-dance-class-tickets-2001990404191)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Tue, Dec 15, 2026 • all day  
+   `social` `lesson` `salsa` _via eventbrite_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Tue, Dec 15, 2026 • 6:00 PM  
@@ -367,6 +395,10 @@
    The Crown Venue · Dallas  
    Sat, Dec 19, 2026 • all day  
    `social` `salsa` _via eventbrite_
+- **[SALSA DEL BARRIO](https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990856058)** **_Varies_**  
+   Coco’s · Dallas  
+   Sat, Dec 19, 2026 • all day  
+   `social` `lesson` `salsa` _via eventbrite_
 - **[DFW Young and Social Saturday Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dfw-young-and-social-saturday-bachata-classes/)** **_$15_**  
    Farmers Branch  
    Sat, Dec 19, 2026 • 3:00 PM – 5:00 PM  
@@ -438,6 +470,10 @@
 
 ### Sunday, December 20, 2026
 
+- **[Noche Latina with Mudanza Movement](https://www.eventbrite.com/e/noche-latina-with-mudanza-movement-tickets-2006669289864)** **_Varies_**  
+   Halperin Park · Dallas  
+   Sun, Dec 20, 2026 • all day  
+   `social` `lesson` `salsa` _via eventbrite_
 - **[Salsa Sunday at Lola&#8217;s Cuban Food](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/)** **_Free_**  
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Dec 20, 2026 • 3:00 PM – 6:00 PM  
@@ -454,6 +490,18 @@
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Dec 20, 2026 • 3:00 PM – 6:00 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
+- **[4:45-5:15 Cha Cha & Mambo Class](https://www.meetup.com/you-can-dance-dallas/events/317651279/)** **_Varies_**  
+   You Can Dance Dallas · Addison  
+   Sun, Dec 20, 2026 • 4:45 PM  
+   `social` `lesson` `cha-cha` _via meetup_
+- **[50 % off SUNDAY Salsa & BACHATA class in addison • we go eat & dance after](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317652599/)** **_Varies_**  
+   You Can Dance Dallas · Addison  
+   Sun, Dec 20, 2026 • 6:30 PM  
+   `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
+- **[6:30-8:00 Social Salsa & Bachata Class](https://www.meetup.com/you-can-dance-dallas/events/317652596/)** **_Varies_**  
+   You Can Dance Dallas · Addison  
+   Sun, Dec 20, 2026 • 6:30 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
 - **[FREE Beginner Salsa & Bachata | Kumbala Dance Studio](https://www.meetup.com/dallas-latin-dance-studio/events/317658079/)** **_Varies_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Dec 20, 2026 • 7:00 PM  
@@ -470,6 +518,10 @@
    Kumbala Dance Studio · Farmers Branch  
    Sun, Dec 20, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[David Herrera Amateur Latin / Ballroom dance team summer tryouts](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317653105/)** **_Varies_**  
+   You Can Dance Dallas  
+   Sun, Dec 20, 2026 • 7:45 PM  
+   `lesson` `festival` `salsa` `bachata` `cha-cha` _via meetup_
 - **[Sabroso Sundays at Al-Amir Addison](https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/)** **_$10_**  
    Al-Amir Addison  
    Sun, Dec 20, 2026 • 10:00 PM – 2:00 AM  
