@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T12:08:53.436626+00:00",
-  "count": 188,
+  "updated_at": "2026-12-16T21:35:30.477523+00:00",
+  "count": 189,
   "events": [
     {
       "title": "SALSA & BACHATA SUNDAYS",
@@ -1165,7 +1165,7 @@
       "price": null,
       "id": "f5acc86d76b7bc1d",
       "first_seen_at": "2026-11-14T18:43:08.739088+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363979+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477091+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1300,7 +1300,7 @@
       "price": null,
       "id": "f9a6a325f7b3b102",
       "first_seen_at": "2026-11-24T22:59:09.656199+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363976+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477087+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1346,7 +1346,7 @@
       "price": null,
       "id": "21ef7fe0abbb6a77",
       "first_seen_at": "2026-12-02T11:39:12.552456+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436230+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477137+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1367,7 +1367,7 @@
       "price": "Free",
       "id": "e6751d86d3db2185",
       "first_seen_at": "2026-12-03T15:41:03.266492+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436350+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477242+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1387,7 +1387,7 @@
       "price": "Free",
       "id": "86256963b0091aae",
       "first_seen_at": "2026-12-03T15:41:03.266493+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436351+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477244+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1441,7 +1441,7 @@
       "title": "Valentine's Day Salsa Dance Class",
       "start": "2027-02-14",
       "source": "eventbrite",
-      "source_url": "https://www.eventbrite.com/e/valentines-day-salsa-dance-class-tickets-2005948038582",
+      "source_url": "https://www.eventbrite.com/e/valentines-day-salsa-dance-class-tickets-2006755099523",
       "end": "2027-02-14",
       "venue": "DFW Young & Social",
       "address": "2309 Springlake Rd, Farmers Branch, TX, 75234",
@@ -1456,7 +1456,7 @@
       "price": null,
       "id": "13be1c707c551ad2",
       "first_seen_at": "2026-12-04T21:26:23.053102+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363991+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477101+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1479,7 +1479,7 @@
       "price": null,
       "id": "792e4fcf204e3f74",
       "first_seen_at": "2026-12-04T21:26:23.053109+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363988+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477104+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1501,7 +1501,7 @@
       "price": null,
       "id": "a299e66e21f12bfe",
       "first_seen_at": "2026-12-04T21:26:23.053115+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.364002+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477112+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1522,7 +1522,7 @@
       "price": "$15",
       "id": "3d74d54e0581c555",
       "first_seen_at": "2026-12-05T21:12:58.605770+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436353+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477245+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1544,7 +1544,7 @@
       "price": "$5",
       "id": "c7e1a9f5aa4ea34b",
       "first_seen_at": "2026-12-05T21:12:58.605771+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436355+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477247+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1639,7 +1639,7 @@
       "price": "Free",
       "id": "814d96a8880da514",
       "first_seen_at": "2026-12-06T08:37:32.858504+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436266+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477171+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1661,7 +1661,7 @@
       "price": "Free",
       "id": "a50f99818c7b4b3c",
       "first_seen_at": "2026-12-06T08:37:32.858508+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436269+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477174+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1684,7 +1684,7 @@
       "price": "$15–$18",
       "id": "cf86b0f14a148135",
       "first_seen_at": "2026-12-06T08:37:32.858511+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436272+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477177+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1705,7 +1705,7 @@
       "price": "$25",
       "id": "f76c3026fd4415ad",
       "first_seen_at": "2026-12-06T21:09:22.362702+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436356+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477248+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1725,7 +1725,7 @@
       "price": "Free",
       "id": "058e41abd77dbdff",
       "first_seen_at": "2026-12-06T21:09:22.362704+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436362+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477253+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1811,7 +1811,7 @@
       "price": "$17",
       "id": "e6083ffa2a81d39c",
       "first_seen_at": "2026-12-08T02:51:23.881150+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436275+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477181+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1834,7 +1834,7 @@
       "price": null,
       "id": "16261d91d4388002",
       "first_seen_at": "2026-12-08T02:51:23.881154+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436278+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477184+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1857,7 +1857,7 @@
       "price": "$5–$15",
       "id": "ab9148db7ef1805c",
       "first_seen_at": "2026-12-08T02:51:23.881158+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436281+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477186+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1881,7 +1881,7 @@
       "price": "Free",
       "id": "66301e98f440a0fc",
       "first_seen_at": "2026-12-08T02:51:23.881161+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436284+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477189+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1903,7 +1903,7 @@
       "price": "$10",
       "id": "9a1f9d00c9e315a6",
       "first_seen_at": "2026-12-08T02:51:23.881165+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436287+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477192+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1923,7 +1923,7 @@
       "price": "$10",
       "id": "4d96151e0402314a",
       "first_seen_at": "2026-12-08T02:51:23.881195+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436366+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477258+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -1943,7 +1943,7 @@
       "price": "Free",
       "id": "11a0b1f4ceb2d765",
       "first_seen_at": "2026-12-08T02:51:23.881197+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436365+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477256+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2036,7 +2036,7 @@
       "price": "$20–$25",
       "id": "1fa5a2b02a0ac329",
       "first_seen_at": "2026-12-09T12:25:11.360588+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436292+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477195+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2060,7 +2060,7 @@
       "price": null,
       "id": "178041edfdeb6811",
       "first_seen_at": "2026-12-10T04:00:28.719935+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436209+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477122+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2146,7 +2146,7 @@
       "price": "$35",
       "id": "d1517316f8795508",
       "first_seen_at": "2026-12-10T04:00:28.720087+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436348+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477240+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2168,7 +2168,7 @@
       "price": "$10",
       "id": "44e0a631c7d84c50",
       "first_seen_at": "2026-12-10T04:00:28.720091+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436385+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477276+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2513,7 +2513,7 @@
       "price": null,
       "id": "74d17c72f6ab7d87",
       "first_seen_at": "2026-12-10T15:07:25.727742+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363984+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477097+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2535,7 +2535,7 @@
       "price": null,
       "id": "88415a0438d00bd4",
       "first_seen_at": "2026-12-10T15:07:25.727826+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436246+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477151+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2555,7 +2555,7 @@
       "price": null,
       "id": "edded9525c205c09",
       "first_seen_at": "2026-12-10T15:07:25.727828+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436248+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477152+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2577,7 +2577,7 @@
       "price": null,
       "id": "e2e62f27c49b3d05",
       "first_seen_at": "2026-12-10T15:07:25.727829+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436250+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477154+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2598,7 +2598,7 @@
       "price": null,
       "id": "e6b2760d30dc7a64",
       "first_seen_at": "2026-12-10T15:07:25.727831+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436252+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477156+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2620,7 +2620,7 @@
       "price": "$25",
       "id": "9759970d34b9d1b0",
       "first_seen_at": "2026-12-10T15:07:25.727864+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436387+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477278+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2641,7 +2641,7 @@
       "price": "$35",
       "id": "eab9645dde83f1c4",
       "first_seen_at": "2026-12-10T15:07:25.727865+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436384+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477275+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2731,7 +2731,7 @@
       "price": "Free",
       "id": "a4a51e3ecb619bb7",
       "first_seen_at": "2026-12-11T06:28:16.034857+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436295+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477198+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2753,7 +2753,7 @@
       "price": "Free",
       "id": "922c2ec0f371331a",
       "first_seen_at": "2026-12-11T06:28:16.034859+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436298+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477201+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2775,7 +2775,7 @@
       "price": "Free",
       "id": "f980ff83678d93d5",
       "first_seen_at": "2026-12-11T06:28:16.034862+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436301+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477204+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2798,7 +2798,7 @@
       "price": "Free",
       "id": "a42759ad3a30120c",
       "first_seen_at": "2026-12-11T16:08:27.710758+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436382+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477273+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2821,7 +2821,7 @@
       "price": "$5",
       "id": "dde3a8e6af04de7d",
       "first_seen_at": "2026-12-11T16:08:27.710760+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436389+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477279+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2842,7 +2842,7 @@
       "price": "Free",
       "id": "12b9e630d6a40529",
       "first_seen_at": "2026-12-11T16:08:27.710761+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436391+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477281+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2862,7 +2862,7 @@
       "price": "Free",
       "id": "36f0245504820811",
       "first_seen_at": "2026-12-11T16:08:27.710762+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436392+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477282+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2884,7 +2884,7 @@
       "price": "$15",
       "id": "8fefa054f15c380d",
       "first_seen_at": "2026-12-11T16:08:27.710764+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436360+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477251+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2906,7 +2906,7 @@
       "price": "$10",
       "id": "94f47eb7fddc084a",
       "first_seen_at": "2026-12-11T16:08:27.710765+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436358+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477250+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2930,7 +2930,7 @@
       "price": "Free",
       "id": "d340ba289dcbc7a1",
       "first_seen_at": "2026-12-11T16:08:27.710767+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436394+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477284+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2952,7 +2952,7 @@
       "price": "$25",
       "id": "537bf9457be41d51",
       "first_seen_at": "2026-12-11T16:08:27.710769+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436363+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477255+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2973,7 +2973,7 @@
       "price": "$35",
       "id": "1c73ecfb981d7766",
       "first_seen_at": "2026-12-11T16:08:27.710770+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436396+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477286+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -2995,7 +2995,7 @@
       "price": "$25",
       "id": "3aafa824d6e08896",
       "first_seen_at": "2026-12-11T16:08:27.710772+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436398+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477287+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3016,7 +3016,7 @@
       "price": "$35",
       "id": "4fa98c50356a2b8f",
       "first_seen_at": "2026-12-11T16:08:27.710773+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436399+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477289+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3038,7 +3038,7 @@
       "price": "$10",
       "id": "c54e4551c68050bc",
       "first_seen_at": "2026-12-11T16:08:27.710774+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436401+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477291+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3060,7 +3060,7 @@
       "price": "$25",
       "id": "82874fe319af16d8",
       "first_seen_at": "2026-12-11T16:08:27.710775+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436402+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477292+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3083,7 +3083,7 @@
       "price": "Free",
       "id": "01456554a31b40ad",
       "first_seen_at": "2026-12-11T16:08:27.710776+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436404+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477294+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3103,7 +3103,7 @@
       "price": "Free",
       "id": "e8beaa462153024c",
       "first_seen_at": "2026-12-11T16:08:27.710777+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436372+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477263+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3124,7 +3124,7 @@
       "price": "$35",
       "id": "5184ca217f96058d",
       "first_seen_at": "2026-12-11T16:08:27.710778+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436368+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477260+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3145,7 +3145,7 @@
       "price": "$35",
       "id": "57744bd29ddd0b38",
       "first_seen_at": "2026-12-11T16:08:27.710779+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436406+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477295+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3167,7 +3167,7 @@
       "price": "$10",
       "id": "02a7f06fd3d4364c",
       "first_seen_at": "2026-12-11T16:08:27.710780+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436408+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477297+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3189,7 +3189,7 @@
       "price": "$25",
       "id": "80e225c3c43bd01c",
       "first_seen_at": "2026-12-11T16:08:27.710782+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436409+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477299+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3214,7 +3214,7 @@
       "price": null,
       "id": "9b122d693d49e9ee",
       "first_seen_at": "2026-12-12T06:25:49.991899+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436234+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477140+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3237,7 +3237,7 @@
       "price": null,
       "id": "eef250e89b7d6c25",
       "first_seen_at": "2026-12-12T06:25:49.991908+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436223+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477129+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3261,7 +3261,7 @@
       "price": null,
       "id": "69c00ec0285dae43",
       "first_seen_at": "2026-12-12T06:25:49.991918+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436215+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477125+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3282,7 +3282,7 @@
       "price": null,
       "id": "162e12051cc5b742",
       "first_seen_at": "2026-12-12T06:25:49.991936+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436253+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477158+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3305,7 +3305,7 @@
       "price": null,
       "id": "2464137dc566515c",
       "first_seen_at": "2026-12-12T06:25:49.991938+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436255+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477160+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3328,7 +3328,7 @@
       "price": null,
       "id": "63065e8b5f8efc6f",
       "first_seen_at": "2026-12-12T06:25:49.991939+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436256+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477161+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3351,7 +3351,7 @@
       "price": "$10",
       "id": "5e657270ecd7862a",
       "first_seen_at": "2026-12-12T06:25:49.991989+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436304+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477206+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3374,7 +3374,7 @@
       "price": "Free",
       "id": "aa9b34c555eba0be",
       "first_seen_at": "2026-12-12T06:25:49.991991+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436307+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477209+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3398,7 +3398,7 @@
       "price": "Free",
       "id": "535179d754df4b23",
       "first_seen_at": "2026-12-12T06:25:49.991993+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436310+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477212+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3421,7 +3421,7 @@
       "price": null,
       "id": "687a520e5b237c69",
       "first_seen_at": "2026-12-12T15:25:22.937130+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436258+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477163+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3443,7 +3443,7 @@
       "price": null,
       "id": "860752a69adf2f70",
       "first_seen_at": "2026-12-13T05:07:42.522347+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436183+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477116+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3465,7 +3465,7 @@
       "price": null,
       "id": "e551b4e25b82fea8",
       "first_seen_at": "2026-12-13T05:07:42.522410+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436244+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477149+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3489,7 +3489,7 @@
       "price": "Free",
       "id": "19fc218eb003fa6e",
       "first_seen_at": "2026-12-13T05:07:42.522497+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436313+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477219+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3511,7 +3511,7 @@
       "price": "Free",
       "id": "80421c64d52390a6",
       "first_seen_at": "2026-12-13T05:07:42.522500+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436329+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477222+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3534,7 +3534,7 @@
       "price": null,
       "id": "272867a5096e47d7",
       "first_seen_at": "2026-12-13T05:07:42.522503+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436332+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477225+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3555,7 +3555,7 @@
       "price": "Free",
       "id": "e105ec38eb79e1f4",
       "first_seen_at": "2026-12-13T14:13:25.283071+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436411+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477301+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3575,7 +3575,7 @@
       "price": "Free",
       "id": "fe383b47776a11e4",
       "first_seen_at": "2026-12-13T14:13:25.283073+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436413+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477302+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3597,7 +3597,7 @@
       "price": "$15",
       "id": "a5e7b264bb984621",
       "first_seen_at": "2026-12-13T14:13:25.283074+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436375+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477267+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3619,7 +3619,7 @@
       "price": "$10",
       "id": "8b97b0fabcde57bd",
       "first_seen_at": "2026-12-13T14:13:25.283076+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436373+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477265+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3641,7 +3641,7 @@
       "price": null,
       "id": "bab09f9e86350f2e",
       "first_seen_at": "2026-12-14T04:12:07.363950+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363950+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477059+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3685,7 +3685,7 @@
       "price": null,
       "id": "a3445634d1f1c68d",
       "first_seen_at": "2026-12-14T04:12:07.363995+00:00",
-      "last_seen_at": "2026-12-14T04:12:07.363995+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477107+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3709,7 +3709,7 @@
       "price": null,
       "id": "c36b5d99520c5565",
       "first_seen_at": "2026-12-14T04:12:07.364045+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436237+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477143+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3734,7 +3734,7 @@
       "price": null,
       "id": "76448770cc250870",
       "first_seen_at": "2026-12-14T04:12:07.364048+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436227+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477134+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3757,7 +3757,7 @@
       "price": null,
       "id": "2b566a4d99443c18",
       "first_seen_at": "2026-12-14T04:12:07.364051+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436219+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477131+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3779,7 +3779,7 @@
       "price": null,
       "id": "65ad7b3c4762a18f",
       "first_seen_at": "2026-12-14T04:12:07.364053+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436241+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477146+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3800,7 +3800,7 @@
       "price": null,
       "id": "ab912dd6aac7ce87",
       "first_seen_at": "2026-12-14T15:20:22.327563+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436260+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477165+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3821,7 +3821,7 @@
       "price": null,
       "id": "8472b2c260bd208a",
       "first_seen_at": "2026-12-14T15:20:22.327566+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436261+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477167+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3844,7 +3844,7 @@
       "price": null,
       "id": "5455c97f9f1458a5",
       "first_seen_at": "2026-12-14T15:20:22.327567+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436263+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477168+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3867,7 +3867,7 @@
       "price": "$5–$15",
       "id": "a247491d9ec8346c",
       "first_seen_at": "2026-12-14T15:20:22.327626+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436334+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477227+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3890,7 +3890,7 @@
       "price": "Free",
       "id": "36c8797644b62503",
       "first_seen_at": "2026-12-14T15:20:22.327629+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436337+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477230+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3914,7 +3914,7 @@
       "price": "Free",
       "id": "04760143f98a58da",
       "first_seen_at": "2026-12-14T15:20:22.327632+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436340+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477233+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3936,7 +3936,7 @@
       "price": "$10",
       "id": "c3b9fe09eb3247bb",
       "first_seen_at": "2026-12-14T15:20:22.327634+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436343+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477236+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3958,7 +3958,7 @@
       "price": "Free",
       "id": "c4ab84550f31171c",
       "first_seen_at": "2026-12-14T15:20:22.327637+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436346+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477239+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -3982,7 +3982,7 @@
       "price": "Free",
       "id": "280bd061d8a5cf45",
       "first_seen_at": "2026-12-14T15:20:22.327708+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436414+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477304+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4005,7 +4005,7 @@
       "price": "$10",
       "id": "fe757dea96d7f779",
       "first_seen_at": "2026-12-14T15:20:22.327710+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436416+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477305+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4027,7 +4027,7 @@
       "price": "$25",
       "id": "fe661d8c00d62dd8",
       "first_seen_at": "2026-12-14T15:20:22.327711+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436379+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477270+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4048,7 +4048,7 @@
       "price": "$35",
       "id": "80024f4a52ee3fb4",
       "first_seen_at": "2026-12-15T10:38:23.875400+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436418+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477307+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4070,7 +4070,7 @@
       "price": "$25",
       "id": "0499789f605268e3",
       "first_seen_at": "2026-12-15T10:38:23.875403+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436419+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477309+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4092,7 +4092,7 @@
       "price": null,
       "id": "abd6d5670a963814",
       "first_seen_at": "2026-12-16T06:24:04.944719+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436201+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477118+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4113,7 +4113,7 @@
       "price": "Free",
       "id": "4e9fdf8a91e5d3d7",
       "first_seen_at": "2026-12-16T12:08:53.436370+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436370+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477262+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4133,7 +4133,7 @@
       "price": "Free",
       "id": "82fe7fe133fe52a7",
       "first_seen_at": "2026-12-16T12:08:53.436377+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436377+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477268+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4153,7 +4153,7 @@
       "price": "Free",
       "id": "5ddd8a013e5a8f76",
       "first_seen_at": "2026-12-16T12:08:53.436380+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436380+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477272+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4174,7 +4174,7 @@
       "price": "$35",
       "id": "8cc9d7a0826d707a",
       "first_seen_at": "2026-12-16T12:08:53.436421+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436421+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477310+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4196,7 +4196,7 @@
       "price": "$10",
       "id": "745e81aedca02f23",
       "first_seen_at": "2026-12-16T12:08:53.436423+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436423+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477311+00:00",
       "submitted_to_supabase": null
     },
     {
@@ -4218,7 +4218,28 @@
       "price": "$25",
       "id": "5dbf5779fb65be3e",
       "first_seen_at": "2026-12-16T12:08:53.436424+00:00",
-      "last_seen_at": "2026-12-16T12:08:53.436424+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477313+00:00",
+      "submitted_to_supabase": null
+    },
+    {
+      "title": "The Salsa Romantica Social- Dallas",
+      "start": "2026-12-26",
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-salsa-romantica-social-dallas-tickets-2006906578601",
+      "end": "2026-12-27",
+      "venue": "Kumbala Dance Studio",
+      "address": "4801 Spring Valley Road, Farmers Branch, TX, 75244",
+      "city": "Farmers Branch",
+      "description": "A Salsa Romantica Social in Dallas Texas",
+      "image_url": "https://cdn.evbuc.com/images/1199881082/914359221393/1/original.20261216-032621",
+      "tags": [
+        "social",
+        "salsa"
+      ],
+      "price": null,
+      "id": "fed7af1a07e5af23",
+      "first_seen_at": "2026-12-16T21:35:30.477094+00:00",
+      "last_seen_at": "2026-12-16T21:35:30.477094+00:00",
       "submitted_to_supabase": null
     }
   ]

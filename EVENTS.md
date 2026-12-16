@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-16 06:08 AM CST**
+> Auto-generated. Last update: **2026-12-16 03:35 PM CST**
 > Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 126 upcoming events tracked. **9 new** since last run.
+> 127 upcoming events tracked. **8 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -17,6 +17,10 @@
    Stratos Bar & Grill · Dallas  
    Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
    `salsa` `bachata` _via salsavida_
+- **[The Salsa Romantica Social- Dallas](https://www.eventbrite.com/e/the-salsa-romantica-social-dallas-tickets-2006906578601)** **_Varies_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Sat, Dec 26, 2026 • all day  
+   `social` `salsa` _via eventbrite_
 - **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
    Gloria's Latin Cuisine · Addison  
    Sat, Dec 26, 2026 • 11:00 PM – 2:00 AM  
@@ -25,14 +29,6 @@
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Dec 27, 2026 • 3:00 PM – 6:00 PM  
    `salsa` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Mon, Dec 28, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Mon, Dec 28, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Tue, Dec 29, 2026 • 6:00 PM  
@@ -503,6 +499,10 @@
 
 ### Saturday, December 26, 2026
 
+- **[The Salsa Romantica Social- Dallas](https://www.eventbrite.com/e/the-salsa-romantica-social-dallas-tickets-2006906578601)** **_Varies_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Sat, Dec 26, 2026 • all day  
+   `social` `salsa` _via eventbrite_
 - **[DFW Young and Social Saturday Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dfw-young-and-social-saturday-bachata-classes/)** **_$15_**  
    DFW Young and Social Club · Farmers Branch  
    Sat, Dec 26, 2026 • 3:00 PM – 5:00 PM  
@@ -594,7 +594,7 @@
 
 ### Sunday, February 14, 2027
 
-- **[Valentine's Day Salsa Dance Class](https://www.eventbrite.com/e/valentines-day-salsa-dance-class-tickets-2005948038582)** **_Varies_**  
+- **[Valentine's Day Salsa Dance Class](https://www.eventbrite.com/e/valentines-day-salsa-dance-class-tickets-2006755099523)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Sun, Feb 14, 2027 • all day  
    `social` `lesson` `salsa` _via eventbrite_
