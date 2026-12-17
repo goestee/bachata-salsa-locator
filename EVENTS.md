@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-16 03:35 PM CST**
-> Sources: danceus, eventbrite, golatindance, instagram, meetup, salsavida
-> 127 upcoming events tracked. **8 new** since last run.
+> Auto-generated. Last update: **2026-12-17 12:57 AM CST**
+> Sources: danceus, eventbrite, golatindance, meetup, salsavida
+> 117 upcoming events tracked. **12 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -13,6 +13,10 @@
    DFW Young & Social · Farmers Branch  
    Tue, Dec 22, 2026 • 8:00 PM  
    `social` `lesson` `salsa` _via meetup_
+- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367537/)** **_Varies_**  
+   Stratos · Dallas  
+   Wed, Dec 23, 2026 • 8:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
    Stratos Bar & Grill · Dallas  
    Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
@@ -29,6 +33,10 @@
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Dec 27, 2026 • 3:00 PM – 6:00 PM  
    `salsa` _via salsavida_
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2026-12-27/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Dec 27, 2026 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Tue, Dec 29, 2026 • 6:00 PM  
@@ -41,70 +49,19 @@
    Kumbala Dance Studio · Farmers Branch  
    Tue, Dec 29, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Valentine's Day Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696290/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sun, Feb 14, 2027 • 6:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
+- **[Valentine's Day Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696294/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sun, Feb 14, 2027 • 7:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
 
 ---
 
 ## Upcoming
 
-
-### Wednesday, December 16, 2026
-
-- **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
-   Vidorra Dallas  
-   Wed, Dec 16, 2026 • all day  
-   `social` `lesson` `salsa` _via danceus_
-- **[Live Latin Night With Havana NRG at Sambuca360](https://www.danceus.org/event/165524211650016/live-latin-night-with-havana-nrg-at-sambuca-plano-tx/)** **_Varies_**  
-   Sambuca360 · Plano  
-   Wed, Dec 16, 2026 • all day  
-   `social` _via danceus_
-- **[Salseando and Bachateando Nights at El Botanero](https://www.danceus.org/event/16552421287400/salseando-and-bachateando-nights-at-el-botanero-dallas-tx/)** **_Varies_**  
-   El Botanero Bar · Dallas  
-   Wed, Dec 16, 2026 • all day  
-   `social` `salsa` `bachata` _via danceus_
-- **[Wednesday Salsa Social at Stratos](https://www.danceus.org/event/16552421361930/wednesday-salsa-social-at-stratos-dallas-tx/)** **_Varies_**  
-   Stratos Greek Taverna · Dallas  
-   Wed, Dec 16, 2026 • all day  
-   `social` `salsa` _via danceus_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Wed, Dec 16, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Wed, Dec 16, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Vidorra Cocina · Dallas-Fort Worth  
-   Wed, Dec 16, 2026 • 7:00 PM – 11:00 PM  
-   `salsa` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Dallas-Fort Worth  
-   Wed, Dec 16, 2026 • 7:00 PM – 11:00 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
-- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367536/)** **_Varies_**  
-   Stratos · Dallas  
-   Wed, Dec 16, 2026 • 8:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
-- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-16/)** **_Free_**  
-   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
-   Wed, Dec 16, 2026 • 9:00 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Every Wednesday Night at Gigi’s!](https://www.instagram.com/p/DfWOgvsMQ_9/)** **_Varies_**  
-   Gigi  
-   Wed, Dec 16, 2026 • 9:30 PM – 10:30 PM  
-   `salsa` `bachata` `lesson` `social` _via instagram_
-- **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Dec 16, 2026 • 9:30 PM – 2:00 AM  
-   `salsa` `bachata` _via salsavida_
-- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Dallas  
-   Wed, Dec 16, 2026 • 9:30 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
-- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Dec 16, 2026 • 9:30 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
 
 ### Thursday, December 17, 2026
 
@@ -446,6 +403,10 @@
    Vidorra Cocina · Dallas-Fort Worth  
    Wed, Dec 23, 2026 • 7:00 PM – 11:00 PM  
    `salsa` _via salsavida_
+- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367537/)** **_Varies_**  
+   Stratos · Dallas  
+   Wed, Dec 23, 2026 • 8:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-23/)** **_Free_**  
    Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
    Wed, Dec 23, 2026 • 9:00 PM – 2:00 AM  
@@ -546,6 +507,10 @@
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Dec 27, 2026 • 3:00 PM – 6:00 PM  
    `salsa` _via salsavida_
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2026-12-27/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Dec 27, 2026 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
 - **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Dec 27, 2026 • 7:00 PM – 9:00 PM  
@@ -594,14 +559,22 @@
 
 ### Sunday, February 14, 2027
 
-- **[Valentine's Day Salsa Dance Class](https://www.eventbrite.com/e/valentines-day-salsa-dance-class-tickets-2006755099523)** **_Varies_**  
+- **[Valentine's Day Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696297/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
-   Sun, Feb 14, 2027 • all day  
-   `social` `lesson` `salsa` _via eventbrite_
-- **[Valentine's Day Bachata Dance Class](https://www.eventbrite.com/e/valentines-day-bachata-dance-class-tickets-2005963763616)** **_Varies_**  
+   Sun, Feb 14, 2027 • 12:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
+- **[Valentine's Day Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696299/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
-   Sun, Feb 14, 2027 • all day  
-   `social` `lesson` `bachata` _via eventbrite_
+   Sun, Feb 14, 2027 • 1:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
+- **[Valentine's Day Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696290/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sun, Feb 14, 2027 • 6:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
+- **[Valentine's Day Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696294/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sun, Feb 14, 2027 • 7:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
 
 
 ---
