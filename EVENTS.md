@@ -1,18 +1,14 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-18 11:59 PM CST**
+> Auto-generated. Last update: **2026-12-19 11:32 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 127 upcoming events tracked. **12 new** since last run.
+> 113 upcoming events tracked. **12 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[FRIDAYS SALSA nite NOW @ EL PULPO Dallas ● annual cuban party ●Live music ●Class](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317867985/)** **_Varies_**  
-   El Pulpo Restaurant · Dallas  
-   Fri, Dec 18, 2026 • 9:15 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
    Merkado · Frisco  
    Thu, Dec 24, 2026 • all day  
@@ -25,6 +21,10 @@
    Hangout · Irving  
    Thu, Dec 24, 2026 • all day  
    `social` `lesson` `salsa` `bachata` _via danceus_
+- **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
+   Al-Amir Arlington  
+   Fri, Dec 25, 2026 • all day  
+   `social` `salsa` `bachata` `merengue` _via danceus_
 - **[7:30-9:00 Social Salsa & Bachata Class](https://www.meetup.com/you-can-dance-dallas/events/317719499/)** **_Varies_**  
    You Can Dance Dallas · Addison  
    Fri, Dec 25, 2026 • 7:30 PM  
@@ -62,69 +62,6 @@
 
 ## Upcoming
 
-
-### Friday, December 18, 2026
-
-- **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302110540)** **_Varies_**  
-   Rockler Woodworking and Hardware - Garland  
-   Fri, Dec 18, 2026 • all day  
-   `salsa` _via eventbrite_
-- **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
-   Al-Amir Arlington  
-   Fri, Dec 18, 2026 • all day  
-   `social` `salsa` `bachata` `merengue` _via danceus_
-- **[25 % off FRIDAY salsa & bachata class in Addison, We go eat & dance after](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317623752/)** **_Varies_**  
-   You Can Dance Dallas · Addison  
-   Fri, Dec 18, 2026 • 7:30 PM  
-   `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
-- **[7:30-9:00 Social Salsa & Bachata Class](https://www.meetup.com/you-can-dance-dallas/events/317623756/)** **_Varies_**  
-   You Can Dance Dallas · Addison  
-   Fri, Dec 18, 2026 • 7:30 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
-- **[Una Aventura Salsa Social at Studio 22 Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/una-aventura-salsa-social-at-studio-22-dallas/)** **_$15_**  
-   Studio 22 Dallas · Dallas-Fort Worth  
-   Fri, Dec 18, 2026 • 8:00 PM – 12:00 AM  
-   `social` `salsa` _via salsavida_
-- **[Una Aventura Salsa Social at Studio 22 Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/una-aventura-salsa-social-at-studio-22-dallas/)** **_$15_**  
-   Dallas-Fort Worth  
-   Fri, Dec 18, 2026 • 8:00 PM – 12:00 AM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
-- **[Una Aventura: Salsa Social](https://golatindance.com/event/una-aventura-salsa-social/2026-12-18/)** **_$15–$18_**  
-   Studio 22 Dallas, 14902 Preston Road #400, Dallas, TX, 75254, United States  
-   Fri, Dec 18, 2026 • 8:00 PM – 12:00 AM  
-   `social` `salsa` `bachata` `merengue` _via golatindance_
-- **[Pura Ft Worth Salsa and Bachata Social](https://golatindance.com/event/pura-ft-worth-salsa-and-bachata-social/2026-12-18/)** **_$17_**  
-   Dance Makers of Texas, 6125 SW Loop 820 Ste 140, Fort Worth, TX, 76132, United States  
-   Fri, Dec 18, 2026 • 8:30 PM – 1:00 AM  
-   `social` `lesson` `salsa` `bachata` _via golatindance_
-- **[FRIDAYS SALSA nite NOW @ EL PULPO Dallas ● annual cuban party ●Live music ●Class](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317867985/)** **_Varies_**  
-   El Pulpo Restaurant · Dallas  
-   Fri, Dec 18, 2026 • 9:15 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
-- **[Pura Fort Worth 3rd Friday Salsa &#038; Bachata Social](https://www.salsavida.com/event/texas/dallas-fort-worth/pura-fort-worth-3rd-friday-salsa-bachata-social/)** **_$5_**  
-   Dance Makers of Texas · Arlington  
-   Fri, Dec 18, 2026 • 9:30 PM – 3:00 AM  
-   `social` `salsa` `bachata` _via salsavida_
-- **[Pura Fort Worth 3rd Friday Salsa & Bachata Social](https://www.salsavida.com/event/texas/dallas-fort-worth/pura-fort-worth-3rd-friday-salsa-bachata-social/)** **_$5_**  
-   Arlington  
-   Fri, Dec 18, 2026 • 9:30 PM – 3:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
-- **[Pura Fort Worth 3rd Friday Salsa & Bachata Social](https://www.salsavida.com/event/texas/dallas-fort-worth/pura-fort-worth-3rd-friday-salsa-bachata-social/)** **_$5_**  
-   Dance Makers of Texas · Arlington  
-   Fri, Dec 18, 2026 • 9:30 PM – 3:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
-- **[SALSA NIGHTS @ LA Reserva in Euless ● WEEKLY GUESTS ● LIVE MUSIC● FOOD ETC](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317624697/)** **_Varies_**  
-   The Reserve · Euless  
-   Fri, Dec 18, 2026 • 9:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
-- **[Friday Latin at Al-Amir Arlington](https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2026-12-18/)** **_Varies_**  
-   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
-   Fri, Dec 18, 2026 • 10:00 PM – 2:00 AM  
-   `social` `salsa` `bachata` `merengue` _via golatindance_
-- **[Rumba Fridays @ Taboo Lounge Dallas](https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2026-12-18/)** **_$5–$15_**  
-   Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States  
-   Fri, Dec 18, 2026 • 10:00 PM – 2:00 AM  
-   `social` `salsa` `bachata` `merengue` _via golatindance_
 
 ### Saturday, December 19, 2026
 
@@ -434,6 +371,10 @@
 
 ### Friday, December 25, 2026
 
+- **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
+   Al-Amir Arlington  
+   Fri, Dec 25, 2026 • all day  
+   `social` `salsa` `bachata` `merengue` _via danceus_
 - **[7:30-9:00 Social Salsa & Bachata Class](https://www.meetup.com/you-can-dance-dallas/events/317719499/)** **_Varies_**  
    You Can Dance Dallas · Addison  
    Fri, Dec 25, 2026 • 7:30 PM  
@@ -564,7 +505,7 @@
 - **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
    Vidorra Cocina · Dallas-Fort Worth  
    Wed, Dec 30, 2026 • 7:00 PM – 11:00 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
+   `salsa` _via salsavida_
 - **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
    Stratos Bar & Grill · Dallas  
    Wed, Dec 30, 2026 • 9:30 PM – 2:00 AM  
