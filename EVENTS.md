@@ -1,26 +1,14 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-19 11:32 AM CST**
+> Auto-generated. Last update: **2026-12-19 11:58 PM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 113 upcoming events tracked. **12 new** since last run.
+> 118 upcoming events tracked. **9 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
-   Merkado · Frisco  
-   Thu, Dec 24, 2026 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Thu, Dec 24, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
-   Hangout · Irving  
-   Thu, Dec 24, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
 - **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
    Al-Amir Arlington  
    Fri, Dec 25, 2026 • all day  
@@ -29,14 +17,14 @@
    You Can Dance Dallas · Addison  
    Fri, Dec 25, 2026 • 7:30 PM  
    `social` `lesson` `salsa` `bachata` _via meetup_
-- **[Salsa Sunday Night at Hearsay Arlington](https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2026-12-27/)** **_Free_**  
-   Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States  
-   Sun, Dec 27, 2026 • 7:00 PM – 11:00 PM  
-   `social` `lesson` `salsa` _via golatindance_
-- **[Calentura Sundays @ Fuego Dance Co.](https://golatindance.com/event/calentura-sundays-fuego-dance-co/2026-12-27/)** **_$10_**  
-   Fuego Dance Company, 813 Main Street, Garland, TX, 75040, United States  
-   Sun, Dec 27, 2026 • 10:00 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via golatindance_
+- **[Beginner Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243737/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sat, Dec 26, 2026 • 4:00 PM  
+   `social` `lesson` `bachata` _via meetup_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243794/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sat, Dec 26, 2026 • 5:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 - **[Sabroso Sundays at Al-Amir](https://golatindance.com/event/sabroso-sundays-at-al-amir/2026-12-27/)** **_Free_**  
    Al-Amir Addison, 3885 Belt Line Road, Addison, TX, 75001, United States  
    Sun, Dec 27, 2026 • 10:00 PM – 2:00 AM  
@@ -45,18 +33,18 @@
    Rotate Social, 5454 Main st., Frisco, TX, United States  
    Tue, Dec 29, 2026 • 7:30 PM – 11:30 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Thu, Dec 31, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Thu, Dec 31, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-30/)** **_Free_**  
+   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
+   Wed, Dec 30, 2026 • 9:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
+- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-31/)** **_Free_**  
+   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
+   Thu, Dec 31, 2026 • 9:00 PM – 1:00 AM  
+   `social` `lesson` `salsa` _via golatindance_
+- **[Salsón - Salsa and bachata dance social](https://www.meetup.com/salsa-with-jo/events/317893787/)** **_Varies_**  
    Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 31, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
+   Fri, Jan 8, 2027 • 9:30 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
 
 ---
 
@@ -402,6 +390,14 @@
    DFW Young and Social Club · Farmers Branch  
    Sat, Dec 26, 2026 • 3:00 PM – 5:00 PM  
    `social` `lesson` `bachata` _via salsavida_
+- **[Beginner Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243737/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sat, Dec 26, 2026 • 4:00 PM  
+   `social` `lesson` `bachata` _via meetup_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317243794/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sat, Dec 26, 2026 • 5:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 - **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
    Alpha Midway Dance Studio · Dallas  
    Sat, Dec 26, 2026 • 7:00 PM – 9:00 PM  
@@ -506,6 +502,10 @@
    Vidorra Cocina · Dallas-Fort Worth  
    Wed, Dec 30, 2026 • 7:00 PM – 11:00 PM  
    `salsa` _via salsavida_
+- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-30/)** **_Free_**  
+   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
+   Wed, Dec 30, 2026 • 9:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 - **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
    Stratos Bar & Grill · Dallas  
    Wed, Dec 30, 2026 • 9:30 PM – 2:00 AM  
@@ -537,6 +537,17 @@
    Kumbala Dance Studio · Farmers Branch  
    Thu, Dec 31, 2026 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-31/)** **_Free_**  
+   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
+   Thu, Dec 31, 2026 • 9:00 PM – 1:00 AM  
+   `social` `lesson` `salsa` _via golatindance_
+
+### Friday, January 8, 2027
+
+- **[Salsón - Salsa and bachata dance social](https://www.meetup.com/salsa-with-jo/events/317893787/)** **_Varies_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Fri, Jan 8, 2027 • 9:30 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
 
 ### Sunday, February 14, 2027
 
