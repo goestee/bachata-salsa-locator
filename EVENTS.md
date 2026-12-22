@@ -1,14 +1,18 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-21 03:32 PM CST**
+> Auto-generated. Last update: **2026-12-22 01:22 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 95 upcoming events tracked. **12 new** since last run.
+> 92 upcoming events tracked. **13 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
+- **[Taco Tuesday Meetup Christmas Party @ El Ranchito!](https://www.meetup.com/dfw-karaoke/events/317915422/)** **_Varies_**  
+   El Ranchito · Arlington  
+   Tue, Dec 22, 2026 • 6:00 PM  
+   `social` `salsa` _via meetup_
 - **[Son y Sabor – Salsa and Bachata at Victoria’s Restaurant](https://www.danceus.org/event/16552421309308/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-farmers-branch-tx/)** **_Varies_**  
    Victoria’s Restaurant · Farmers Branch  
    Sun, Dec 27, 2026 • all day  
@@ -63,25 +67,6 @@
 ## Upcoming
 
 
-### Monday, December 21, 2026
-
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Mon, Dec 21, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Mon, Dec 21, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Mon, Dec 21, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Mon, Dec 21, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-
 ### Tuesday, December 22, 2026
 
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
@@ -92,6 +77,10 @@
    DCD The Academy · Carrollton  
    Tue, Dec 22, 2026 • 6:00 PM  
    `lesson` `bachata` _via salsavida_
+- **[Taco Tuesday Meetup Christmas Party @ El Ranchito!](https://www.meetup.com/dfw-karaoke/events/317915422/)** **_Varies_**  
+   El Ranchito · Arlington  
+   Tue, Dec 22, 2026 • 6:00 PM  
+   `social` `salsa` _via meetup_
 - **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
    Dallas  
    Tue, Dec 22, 2026 • 7:00 PM – 9:00 PM  
