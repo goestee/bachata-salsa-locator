@@ -1,54 +1,22 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-22 01:53 PM CST**
+> Auto-generated. Last update: **2026-12-23 12:58 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 96 upcoming events tracked. **12 new** since last run.
+> 87 upcoming events tracked. **4 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[Taco Tuesday Meetup Christmas Party @ El Ranchito!](https://www.meetup.com/dfw-karaoke/events/317915422/)** **_Varies_**  
-   El Ranchito · Arlington  
-   Tue, Dec 22, 2026 • 6:00 PM  
-   `social` `salsa` _via meetup_
-- **[Tuesday Meetup Christmas Party @ El Ranchito!](https://www.meetup.com/dfw-karaoke/events/317915422/)** **_Varies_**  
-   El Ranchito · Arlington  
-   Tue, Dec 22, 2026 • 6:00 PM  
-   `social` `salsa` _via meetup_
 - **[SALSA DEL BARRIO](https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990857061)** **_Varies_**  
    Coco’s · Dallas  
    Sat, Dec 26, 2026 • all day  
    `social` `lesson` `salsa` _via eventbrite_
-- **[Son y Sabor – Salsa and Bachata at Victoria’s Restaurant](https://www.danceus.org/event/16552421309308/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-farmers-branch-tx/)** **_Varies_**  
-   Victoria’s Restaurant · Farmers Branch  
-   Sun, Dec 27, 2026 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Salsa Sundays at The Statler](https://www.danceus.org/event/16552421262550/salsa-sundays-at-the-statler-dallas-tx/)** **_Varies_**  
-   The Statler · Dallas  
-   Sun, Dec 27, 2026 • all day  
-   `lesson` `salsa` _via danceus_
-- **[Sabroso Sunday at Al-Amir Addison](https://www.danceus.org/event/16552421219990/sabroso-sunday-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Sun, Dec 27, 2026 • all day  
-   `social` `salsa` `bachata` `merengue` _via danceus_
-- **[Salsa Sunday at Lola&#8217;s Cuban Food](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/)** **_Free_**  
-   Lola's Cuban Food · Dallas-Fort Worth  
-   Sun, Jan 3, 2027 • 3:00 PM – 6:00 PM  
-   `salsa` _via salsavida_
-- **[Salsa Sunday at Lola’s Cuban Food](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-sunday-at-lolas-cuban-food/)** **_Free_**  
-   Lola's Cuban Food · Dallas-Fort Worth  
-   Sun, Jan 3, 2027 • 3:00 PM – 6:00 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Sun, Jan 3, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Sabroso Sundays at Al-Amir Addison](https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/)** **_$10_**  
-   Al-Amir Addison  
-   Sun, Jan 3, 2027 • 10:00 PM – 2:00 AM  
-   `social` _via salsavida_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242858/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Tue, Dec 29, 2026 • 8:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Mon, Jan 4, 2027 • 6:00 PM  
@@ -62,49 +30,6 @@
 
 ## Upcoming
 
-
-### Tuesday, December 22, 2026
-
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Tue, Dec 22, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Tue, Dec 22, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Taco Tuesday Meetup Christmas Party @ El Ranchito!](https://www.meetup.com/dfw-karaoke/events/317915422/)** **_Varies_**  
-   El Ranchito · Arlington  
-   Tue, Dec 22, 2026 • 6:00 PM  
-   `social` `salsa` _via meetup_
-- **[Tuesday Meetup Christmas Party @ El Ranchito!](https://www.meetup.com/dfw-karaoke/events/317915422/)** **_Varies_**  
-   El Ranchito · Arlington  
-   Tue, Dec 22, 2026 • 6:00 PM  
-   `social` `salsa` _via meetup_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Dallas  
-   Tue, Dec 22, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Farmers Branch  
-   Tue, Dec 22, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Tue, Dec 22, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Tue, Dec 22, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Caliente Night at Rotate Social](https://golatindance.com/event/caliente-night-at-rotate-social/2026-12-22/)** **_Free_**  
-   Rotate Social, 5454 Main st., Frisco, TX, United States  
-   Tue, Dec 22, 2026 • 7:30 PM – 11:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242854/)** **_Varies_**  
-   DFW Young & Social · Farmers Branch  
-   Tue, Dec 22, 2026 • 8:00 PM  
-   `social` `lesson` `salsa` _via meetup_
 
 ### Wednesday, December 23, 2026
 
@@ -358,6 +283,10 @@
    Rotate Social, 5454 Main st., Frisco, TX, United States  
    Tue, Dec 29, 2026 • 7:30 PM – 11:30 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242858/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Tue, Dec 29, 2026 • 8:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 
 ### Wednesday, December 30, 2026
 
