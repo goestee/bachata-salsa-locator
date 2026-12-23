@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-23 12:58 AM CST**
+> Auto-generated. Last update: **2026-12-23 01:31 PM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 87 upcoming events tracked. **4 new** since last run.
+> 90 upcoming events tracked. **7 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -24,6 +24,18 @@
 - **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
    Kumbala Dance Studio · Farmers Branch  
    Mon, Jan 4, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Tue, Jan 5, 2027 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
+   Alpha Midway Dance Studio · Dallas  
+   Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
 
 ---
@@ -396,6 +408,21 @@
 - **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
    Kumbala Dance Studio · Farmers Branch  
    Mon, Jan 4, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+
+### Tuesday, January 5, 2027
+
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Tue, Jan 5, 2027 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
+   Alpha Midway Dance Studio · Dallas  
+   Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
 
 ### Friday, January 8, 2027
