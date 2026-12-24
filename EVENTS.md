@@ -1,30 +1,22 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-23 01:31 PM CST**
+> Auto-generated. Last update: **2026-12-24 01:06 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 90 upcoming events tracked. **7 new** since last run.
+> 78 upcoming events tracked. **5 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[SALSA DEL BARRIO](https://www.eventbrite.com/e/salsa-del-barrio-tickets-1983990857061)** **_Varies_**  
-   Coco’s · Dallas  
-   Sat, Dec 26, 2026 • all day  
-   `social` `lesson` `salsa` _via eventbrite_
 - **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242858/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Tue, Dec 29, 2026 • 8:00 PM  
    `social` `lesson` `salsa` _via meetup_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Mon, Jan 4, 2027 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Mon, Jan 4, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
+- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367538/)** **_Varies_**  
+   Stratos · Dallas  
+   Wed, Dec 30, 2026 • 8:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Tue, Jan 5, 2027 • 6:00 PM  
@@ -42,61 +34,6 @@
 
 ## Upcoming
 
-
-### Wednesday, December 23, 2026
-
-- **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
-   Vidorra Dallas  
-   Wed, Dec 23, 2026 • all day  
-   `social` `lesson` `salsa` _via danceus_
-- **[Live Latin Night With Havana NRG at Sambuca360](https://www.danceus.org/event/165524211650016/live-latin-night-with-havana-nrg-at-sambuca-plano-tx/)** **_Varies_**  
-   Sambuca360 · Plano  
-   Wed, Dec 23, 2026 • all day  
-   `social` _via danceus_
-- **[Salseando and Bachateando Nights at El Botanero](https://www.danceus.org/event/16552421287400/salseando-and-bachateando-nights-at-el-botanero-dallas-tx/)** **_Varies_**  
-   El Botanero Bar · Dallas  
-   Wed, Dec 23, 2026 • all day  
-   `social` `salsa` `bachata` _via danceus_
-- **[Wednesday Salsa Social at Stratos](https://www.danceus.org/event/16552421361930/wednesday-salsa-social-at-stratos-dallas-tx/)** **_Varies_**  
-   Stratos Greek Taverna · Dallas  
-   Wed, Dec 23, 2026 • all day  
-   `social` `salsa` _via danceus_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   Carrollton  
-   Wed, Dec 23, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Wed, Dec 23, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Dallas-Fort Worth  
-   Wed, Dec 23, 2026 • 7:00 PM – 11:00 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Vidorra Cocina · Dallas-Fort Worth  
-   Wed, Dec 23, 2026 • 7:00 PM – 11:00 PM  
-   `salsa` _via salsavida_
-- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367537/)** **_Varies_**  
-   Stratos · Dallas  
-   Wed, Dec 23, 2026 • 8:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
-- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-23/)** **_Free_**  
-   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
-   Wed, Dec 23, 2026 • 9:00 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Dallas  
-   Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
-- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
-- **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Dec 23, 2026 • 9:30 PM – 2:00 AM  
-   `salsa` `bachata` _via salsavida_
 
 ### Thursday, December 24, 2026
 
@@ -310,6 +247,10 @@
    Vidorra Cocina · Dallas-Fort Worth  
    Wed, Dec 30, 2026 • 7:00 PM – 11:00 PM  
    `salsa` _via salsavida_
+- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367538/)** **_Varies_**  
+   Stratos · Dallas  
+   Wed, Dec 30, 2026 • 8:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2026-12-30/)** **_Free_**  
    Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
    Wed, Dec 30, 2026 • 9:00 PM – 2:00 AM  
