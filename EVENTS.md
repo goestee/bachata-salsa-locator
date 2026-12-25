@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-24 01:29 PM CST**
+> Auto-generated. Last update: **2026-12-25 01:29 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 87 upcoming events tracked. **13 new** since last run.
+> 80 upcoming events tracked. **10 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -35,18 +35,6 @@
    `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
-   Tue, Jan 5, 2027 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
    Wed, Jan 6, 2027 • 6:00 PM  
    `lesson` `bachata` _via salsavida_
 - **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
@@ -66,37 +54,6 @@
 
 ## Upcoming
 
-
-### Thursday, December 24, 2026
-
-- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
-   Merkado · Frisco  
-   Thu, Dec 24, 2026 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Thu, Dec 24, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
-   Hangout · Irving  
-   Thu, Dec 24, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Thu, Dec 24, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Thu, Dec 24, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 24, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-24/)** **_Free_**  
-   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
-   Thu, Dec 24, 2026 • 9:00 PM – 1:00 AM  
-   `social` `lesson` `salsa` _via golatindance_
 
 ### Friday, December 25, 2026
 
@@ -446,13 +403,13 @@
 
 ### Sunday, February 14, 2027
 
+- **[Valentine's Day Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696297/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Sun, Feb 14, 2027 • 12:00 PM  
+   `social` `lesson` `salsa` `bachata` _via meetup_
 - **[Valentine's Day Bachata Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696299/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Sun, Feb 14, 2027 • 1:00 PM  
-   `social` `lesson` `salsa` `bachata` _via meetup_
-- **[Valentine's Day Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696306/)** **_Varies_**  
-   DFW Young & Social · Farmers Branch  
-   Sun, Feb 14, 2027 • 4:00 PM  
    `social` `lesson` `salsa` `bachata` _via meetup_
 - **[Valentine's Day Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317696290/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
