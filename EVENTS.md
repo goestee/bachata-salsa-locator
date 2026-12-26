@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-26 01:03 AM CST**
+> Auto-generated. Last update: **2026-12-26 11:59 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 81 upcoming events tracked. **6 new** since last run.
+> 82 upcoming events tracked. **7 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -21,6 +21,10 @@
    Hangout · Irving  
    Thu, Dec 31, 2026 • all day  
    `social` `lesson` `salsa` `bachata` _via danceus_
+- **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
+   Al-Amir Arlington  
+   Fri, Jan 1, 2027 • all day  
+   `social` `salsa` `bachata` `merengue` _via danceus_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Thu, Jan 7, 2027 • 6:00 PM  
@@ -275,6 +279,10 @@
 
 ### Friday, January 1, 2027
 
+- **[Friday Latin at Al-Amir Arlington](https://www.danceus.org/event/16552421382740/friday-latin-at-al-amir-arlington-arlington-tx/)** **_Varies_**  
+   Al-Amir Arlington  
+   Fri, Jan 1, 2027 • all day  
+   `social` `salsa` `bachata` `merengue` _via danceus_
 - **[Latin Night](https://www.meetup.com/salsa-with-jo/events/317806849/)** **_Varies_**  
    El Taco H · Denton  
    Fri, Jan 1, 2027 • 10:00 PM  
