@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-27 12:56 AM CST**
+> Auto-generated. Last update: **2026-12-27 12:25 PM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 72 upcoming events tracked. **3 new** since last run.
+> 77 upcoming events tracked. **8 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -21,6 +21,26 @@
    DFW Young & Social · Farmers Branch  
    Sat, Jan 2, 2027 • 5:00 PM  
    `social` `lesson` `salsa` _via meetup_
+- **[DFW Young and Social Saturday Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dfw-young-and-social-saturday-bachata-classes/)** **_$15_**  
+   DFW Young and Social Club · Farmers Branch  
+   Sat, Jan 9, 2027 • 3:00 PM – 5:00 PM  
+   `social` `lesson` `bachata` _via salsavida_
+- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
+   Alpha Midway Dance Studio · Dallas  
+   Sat, Jan 9, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[Sábados con la Rumba – A Otro Nivel at Luna Azul](https://www.salsavida.com/event/texas/dallas-fort-worth/sabados-con-la-rumba-a-otro-nivel-at-luna-azul/)** **_Free_**  
+   Luna Azul Night Club · Fort Worth  
+   Sat, Jan 9, 2027 • 9:00 PM – 1:00 AM  
+   `social` `salsa` _via salsavida_
+- **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Gloria's Latin Cuisine · Addison  
+   Sat, Jan 9, 2027 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
+- **[Gloria’s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Gloria's Latin Cuisine · Addison  
+   Sat, Jan 9, 2027 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
 
 ---
 
@@ -337,6 +357,29 @@
    Kumbala Dance Studio · Farmers Branch  
    Fri, Jan 8, 2027 • 9:30 PM  
    `social` `lesson` `salsa` `bachata` _via meetup_
+
+### Saturday, January 9, 2027
+
+- **[DFW Young and Social Saturday Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dfw-young-and-social-saturday-bachata-classes/)** **_$15_**  
+   DFW Young and Social Club · Farmers Branch  
+   Sat, Jan 9, 2027 • 3:00 PM – 5:00 PM  
+   `social` `lesson` `bachata` _via salsavida_
+- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
+   Alpha Midway Dance Studio · Dallas  
+   Sat, Jan 9, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[Sábados con la Rumba – A Otro Nivel at Luna Azul](https://www.salsavida.com/event/texas/dallas-fort-worth/sabados-con-la-rumba-a-otro-nivel-at-luna-azul/)** **_Free_**  
+   Luna Azul Night Club · Fort Worth  
+   Sat, Jan 9, 2027 • 9:00 PM – 1:00 AM  
+   `social` `salsa` _via salsavida_
+- **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Gloria's Latin Cuisine · Addison  
+   Sat, Jan 9, 2027 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
+- **[Gloria’s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
+   Gloria's Latin Cuisine · Addison  
+   Sat, Jan 9, 2027 • 11:00 PM – 2:00 AM  
+   `social` _via salsavida_
 
 ### Sunday, February 14, 2027
 
