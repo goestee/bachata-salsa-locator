@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-28 05:16 PM CST**
+> Auto-generated. Last update: **2026-12-29 01:58 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 69 upcoming events tracked. **7 new** since last run.
+> 67 upcoming events tracked. **7 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -42,17 +42,6 @@
 
 ## Upcoming
 
-
-### Monday, December 28, 2026
-
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Mon, Dec 28, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Mon, Dec 28, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
 
 ### Tuesday, December 29, 2026
 
