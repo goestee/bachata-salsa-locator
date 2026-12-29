@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-29 01:58 AM CST**
+> Auto-generated. Last update: **2026-12-29 02:42 PM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 67 upcoming events tracked. **7 new** since last run.
+> 69 upcoming events tracked. **7 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -21,14 +21,6 @@
    Al-Amir Addison  
    Sun, Jan 3, 2027 • all day  
    `social` `salsa` `bachata` `merengue` _via danceus_
-- **[50 % off SUNDAY Salsa & BACHATA class in addison • we go eat & dance after](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317830151/)** **_Varies_**  
-   You Can Dance Dallas · Addison  
-   Sun, Jan 3, 2027 • 6:30 PM  
-   `social` `workshop` `lesson` `festival` `salsa` `bachata` _via meetup_
-- **[David Herrera Amateur Latin / Ballroom dance team summer tryouts](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317830608/)** **_Varies_**  
-   You Can Dance Dallas  
-   Sun, Jan 3, 2027 • 7:45 PM  
-   `lesson` `festival` `salsa` `bachata` `cha-cha` _via meetup_
 - **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Jan 10, 2027 • 7:00 PM – 9:00 PM  
@@ -37,6 +29,14 @@
    Al-Amir Addison  
    Sun, Jan 10, 2027 • 10:00 PM – 2:00 AM  
    `social` _via salsavida_
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Mon, Jan 11, 2027 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Mon, Jan 11, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
 
 ---
 
@@ -333,6 +333,17 @@
    Al-Amir Addison  
    Sun, Jan 10, 2027 • 10:00 PM – 2:00 AM  
    `social` _via salsavida_
+
+### Monday, January 11, 2027
+
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Mon, Jan 11, 2027 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Mon, Jan 11, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
 
 ### Sunday, February 14, 2027
 
