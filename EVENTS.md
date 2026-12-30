@@ -1,34 +1,18 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-29 02:42 PM CST**
+> Auto-generated. Last update: **2026-12-30 01:42 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 69 upcoming events tracked. **7 new** since last run.
+> 65 upcoming events tracked. **4 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
-- **[Son y Sabor – Salsa and Bachata at Victoria’s Restaurant](https://www.danceus.org/event/16552421309308/son-y-sabor-salsa-and-bachata-at-victorias-restaurant-farmers-branch-tx/)** **_Varies_**  
-   Victoria’s Restaurant · Farmers Branch  
-   Sun, Jan 3, 2027 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Salsa Sundays at The Statler](https://www.danceus.org/event/16552421262550/salsa-sundays-at-the-statler-dallas-tx/)** **_Varies_**  
-   The Statler · Dallas  
-   Sun, Jan 3, 2027 • all day  
-   `lesson` `salsa` _via danceus_
-- **[Sabroso Sunday at Al-Amir Addison](https://www.danceus.org/event/16552421219990/sabroso-sunday-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Sun, Jan 3, 2027 • all day  
-   `social` `salsa` `bachata` `merengue` _via danceus_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Sun, Jan 10, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Sabroso Sundays at Al-Amir Addison](https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/)** **_$10_**  
-   Al-Amir Addison  
-   Sun, Jan 10, 2027 • 10:00 PM – 2:00 AM  
-   `social` _via salsavida_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242862/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Tue, Jan 5, 2027 • 8:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Mon, Jan 11, 2027 • 6:00 PM  
@@ -37,38 +21,15 @@
    Kumbala Dance Studio · Farmers Branch  
    Mon, Jan 11, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Brooklyn's Afterglow: The Rhythm Room — January Edition ✨](https://www.meetup.com/pura-vida-afro-latin-dance-meetup-group/events/318014551/)** **_Varies_**  
+   Brooklyn's · Fort Worth  
+   Tue, Jan 19, 2027 • 7:00 PM  
+   `social` `lesson` `bachata` `merengue` _via meetup_
 
 ---
 
 ## Upcoming
 
-
-### Tuesday, December 29, 2026
-
-- **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302116558)** **_Varies_**  
-   Rockler Woodworking and Hardware - Garland  
-   Tue, Dec 29, 2026 • all day  
-   `salsa` _via eventbrite_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Tue, Dec 29, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Tue, Dec 29, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Tue, Dec 29, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Caliente Night at Rotate Social](https://golatindance.com/event/caliente-night-at-rotate-social/2026-12-29/)** **_Free_**  
-   Rotate Social, 5454 Main st., Frisco, TX, United States  
-   Tue, Dec 29, 2026 • 7:30 PM – 11:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242858/)** **_Varies_**  
-   DFW Young & Social · Farmers Branch  
-   Tue, Dec 29, 2026 • 8:00 PM  
-   `social` `lesson` `salsa` _via meetup_
 
 ### Wednesday, December 30, 2026
 
@@ -258,6 +219,10 @@
    Kumbala Dance Studio · Farmers Branch  
    Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242862/)** **_Varies_**  
+   DFW Young & Social · Farmers Branch  
+   Tue, Jan 5, 2027 • 8:00 PM  
+   `social` `lesson` `salsa` _via meetup_
 
 ### Wednesday, January 6, 2027
 
@@ -344,6 +309,13 @@
    Kumbala Dance Studio · Farmers Branch  
    Mon, Jan 11, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+
+### Tuesday, January 19, 2027
+
+- **[Brooklyn's Afterglow: The Rhythm Room — January Edition ✨](https://www.meetup.com/pura-vida-afro-latin-dance-meetup-group/events/318014551/)** **_Varies_**  
+   Brooklyn's · Fort Worth  
+   Tue, Jan 19, 2027 • 7:00 PM  
+   `social` `lesson` `bachata` `merengue` _via meetup_
 
 ### Sunday, February 14, 2027
 
