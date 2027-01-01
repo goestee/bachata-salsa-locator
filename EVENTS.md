@@ -1,8 +1,8 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2027-01-01 01:56 AM CST**
+> Auto-generated. Last update: **2027-01-01 02:44 PM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 83 upcoming events tracked. **34 new** since last run.
+> 89 upcoming events tracked. **38 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
@@ -73,18 +73,22 @@
    Stratos Greek Taverna · Dallas  
    Wed, Jan 6, 2027 • all day  
    `social` `salsa` _via danceus_
-- **[STRATOS WED SALSA NITE ● DJ WANDER & RAFAEL ANGEL BAND LIVE ● NO COVER ● CLASS](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317367539/)** **_Varies_**  
-   Stratos · Dallas  
-   Wed, Jan 6, 2027 • 8:30 PM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
 - **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2027-01-06/)** **_Free_**  
    Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
    Wed, Jan 6, 2027 • 9:00 PM – 2:00 AM  
    `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
-- **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302129597)** **_Varies_**  
-   Rockler Woodworking and Hardware - Garland  
+- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
+   Merkado · Frisco  
    Thu, Jan 7, 2027 • all day  
-   `salsa` _via eventbrite_
+   `salsa` `bachata` _via danceus_
+- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
+   Al-Amir Addison  
+   Thu, Jan 7, 2027 • all day  
+   `social` `lesson` `salsa` `bachata` _via danceus_
+- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
+   Hangout · Irving  
+   Thu, Jan 7, 2027 • all day  
+   `social` `lesson` `salsa` `bachata` _via danceus_
 - **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2027-01-07/)** **_Free_**  
    Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
    Thu, Jan 7, 2027 • 9:00 PM – 1:00 AM  
@@ -105,10 +109,6 @@
    El TACO H, 213 E Hickory St, Denton, TX, 76201, US  
    Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
    `social` `salsa` `bachata` `merengue` _via golatindance_
-- **[Latin Saturday at Mexican Bar Company](https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2027-01-09/)** **_Free_**  
-   Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States  
-   Sat, Jan 9, 2027 • 10:00 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 
 ---
 
@@ -323,6 +323,18 @@
    Rockler Woodworking and Hardware - Garland  
    Thu, Jan 7, 2027 • all day  
    `salsa` _via eventbrite_
+- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
+   Merkado · Frisco  
+   Thu, Jan 7, 2027 • all day  
+   `salsa` `bachata` _via danceus_
+- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
+   Al-Amir Addison  
+   Thu, Jan 7, 2027 • all day  
+   `social` `lesson` `salsa` `bachata` _via danceus_
+- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
+   Hangout · Irving  
+   Thu, Jan 7, 2027 • all day  
+   `social` `lesson` `salsa` `bachata` _via danceus_
 - **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
    DCD The Academy · Carrollton  
    Thu, Jan 7, 2027 • 6:00 PM  
@@ -465,6 +477,21 @@
    Stratos Bar & Grill · Dallas  
    Wed, Jan 13, 2027 • 8:30 PM – 2:00 AM  
    `social` `lesson` `salsa` `bachata` _via salsavida_
+
+### Thursday, January 14, 2027
+
+- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
+   DCD The Academy · Carrollton  
+   Thu, Jan 14, 2027 • 6:00 PM  
+   `lesson` `bachata` _via salsavida_
+- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
+   Alpha Midway Dance Studio · Dallas  
+   Thu, Jan 14, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
+- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
+   Kumbala Dance Studio · Farmers Branch  
+   Thu, Jan 14, 2027 • 7:00 PM – 9:00 PM  
+   `lesson` `salsa` `bachata` _via salsavida_
 
 ### Tuesday, January 19, 2027
 
