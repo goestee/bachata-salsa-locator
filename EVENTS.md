@@ -1,14 +1,62 @@
 # DFW Bachata & Salsa Events
 
-> Auto-generated. Last update: **2026-12-31 02:29 PM CST**
+> Auto-generated. Last update: **2027-01-01 01:56 AM CST**
 > Sources: danceus, eventbrite, golatindance, meetup, salsavida
-> 68 upcoming events tracked. **13 new** since last run.
+> 83 upcoming events tracked. **34 new** since last run.
 > All times shown in **Central** (DFW local).
 
 ---
 
 ## New since last run
 
+- **[Friday Latin at Al-Amir Arlington](https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2027-01-01/)** **_Varies_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Fri, Jan 1, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Echale Salsita Dallas](https://golatindance.com/event/echale-salsita-dallas-2/2027-01-01/)** **_$17–$25_**  
+   2600 North Stemmons Fwy #188, 2600 North Stemmons Fwy #188, Dallas, TX, 75207, United States  
+   Fri, Jan 1, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `festival` `salsa` `bachata` _via golatindance_
+- **[Rumba Fridays @ Taboo Lounge Dallas](https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2027-01-01/)** **_$5–$15_**  
+   Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States  
+   Fri, Jan 1, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Dallas Can Dance Saturday Social](https://golatindance.com/event/dcd-mas-bachata-every-1st-saturday-of-the-month-90-bachata/2027-01-02/)** **_$20–$25_**  
+   Dallas Can Dance – The Academy, 2650 Midway Rd #130, Carrollton, TX, 75006, United States  
+   Sat, Jan 2, 2027 • 9:00 PM – 3:00 AM  
+   `social` `lesson` `salsa` `bachata` `kizomba` _via golatindance_
+- **[Latin Saturday at Mexican Bar Company](https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2027-01-02/)** **_Free_**  
+   Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States  
+   Sat, Jan 2, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
+- **[Sabados de Gazadera at Al-Amir Arlington](https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2027-01-02/)** **_$10_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Sat, Jan 2, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` _via golatindance_
+- **[Rumba Tropical en Reys's Sports Bar](https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2027-01-02/)** **_Free_**  
+   Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States  
+   Sat, Jan 2, 2027 • 10:00 PM – 2:00 AM  
+   `salsa` `bachata` `merengue` _via golatindance_
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2027-01-03/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Jan 3, 2027 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
+- **[Salsa Sunday Night at Hearsay Arlington](https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2027-01-03/)** **_Free_**  
+   Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States  
+   Sun, Jan 3, 2027 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` _via golatindance_
+- **[Calentura Sundays @ Fuego Dance Co.](https://golatindance.com/event/calentura-sundays-fuego-dance-co/2027-01-03/)** **_$10_**  
+   Fuego Dance Company, 813 Main Street, Garland, TX, 75040, United States  
+   Sun, Jan 3, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via golatindance_
+- **[Sabroso Sundays at Al-Amir](https://golatindance.com/event/sabroso-sundays-at-al-amir/2027-01-03/)** **_Free_**  
+   Al-Amir Addison, 3885 Belt Line Road, Addison, TX, 75001, United States  
+   Sun, Jan 3, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Caliente Night at Rotate Social](https://golatindance.com/event/caliente-night-at-rotate-social/2027-01-05/)** **_Free_**  
+   Rotate Social, 5454 Main st., Frisco, TX, United States  
+   Tue, Jan 5, 2027 • 7:30 PM – 11:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 - **[Salsa Wednesday at Vidorra by DJ Wander](https://www.danceus.org/event/16552421281638/salsa-wednesday-at-vidorra-by-dj-wander-dallas-tx/)** **_Varies_**  
    Vidorra Dallas  
    Wed, Jan 6, 2027 • all day  
@@ -29,82 +77,43 @@
    Stratos · Dallas  
    Wed, Jan 6, 2027 • 8:30 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
+- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2027-01-06/)** **_Free_**  
+   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
+   Wed, Jan 6, 2027 • 9:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 - **[Wood Turned Chips & Salsa Bowl](https://www.eventbrite.com/e/wood-turned-chips-salsa-bowl-tickets-2003302129597)** **_Varies_**  
    Rockler Woodworking and Hardware - Garland  
    Thu, Jan 7, 2027 • all day  
    `salsa` _via eventbrite_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Tue, Jan 12, 2027 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Tue, Jan 12, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Tue, Jan 12, 2027 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Wed, Jan 13, 2027 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[Salsa Wednesdays at Vidorra Dallas](https://www.salsavida.com/event/texas/dallas-fort-worth/salsa-wednesdays-at-vidorra-dallas/)** **_Free_**  
-   Vidorra Cocina · Dallas-Fort Worth  
-   Wed, Jan 13, 2027 • 7:00 PM – 11:00 PM  
-   `salsa` _via salsavida_
-- **[Wednesday Salsa &#038; Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Jan 13, 2027 • 8:30 PM – 2:00 AM  
-   `salsa` `bachata` _via salsavida_
-- **[Wednesday Salsa & Bachata at Stratos](https://www.salsavida.com/event/texas/dallas-fort-worth/wednesday-salsa-bachata-at-stratos/)** **_Free_**  
-   Stratos Bar & Grill · Dallas  
-   Wed, Jan 13, 2027 • 8:30 PM – 2:00 AM  
-   `social` `lesson` `salsa` `bachata` _via salsavida_
+- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2027-01-07/)** **_Free_**  
+   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
+   Thu, Jan 7, 2027 • 9:00 PM – 1:00 AM  
+   `social` `lesson` `salsa` _via golatindance_
+- **[Salson Social](https://golatindance.com/event/salson-social/2027-01-08/)** **_$15–$18_**  
+   Kumbala Dance Studio, 4340 Spring Valley Road, Suite 4340, Farmers Branch, TX, 75244, United States  
+   Fri, Jan 8, 2027 • 9:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via golatindance_
+- **[Friday Latin at Al-Amir Arlington](https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2027-01-08/)** **_Varies_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Rumba Fridays @ Taboo Lounge Dallas](https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2027-01-08/)** **_$5–$15_**  
+   Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States  
+   Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Latin Night](https://golatindance.com/event/latin-night-2/2027-01-08/)** **_Free_**  
+   El TACO H, 213 E Hickory St, Denton, TX, 76201, US  
+   Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Latin Saturday at Mexican Bar Company](https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2027-01-09/)** **_Free_**  
+   Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States  
+   Sat, Jan 9, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 
 ---
 
 ## Upcoming
 
-
-### Thursday, December 31, 2026
-
-- **[Annual New Year Latin Party- DFW Official Celebration 2027](https://www.eventbrite.com/e/annual-new-year-latin-party-dfw-official-celebration-2027-tickets-2004408322249)** **_Varies_**  
-   Dallas Event Center in Farmers Branch  
-   Thu, Dec 31, 2026 • all day  
-   `social` `lesson` `salsa` _via eventbrite_
-- **[Noche Latina: New Year's Eve Edition](https://www.eventbrite.com/e/noche-latina-new-years-eve-edition-tickets-2005924447019)** **_Varies_**  
-   Halperin Park · Dallas  
-   Thu, Dec 31, 2026 • all day  
-   `lesson` `salsa` `bachata` `merengue` _via eventbrite_
-- **[Salsa Bachata Thursdays at Merkado](https://www.danceus.org/event/16552421341028/salsa-bachata-thursdays-at-merkado-frisco-tx/)** **_Varies_**  
-   Merkado · Frisco  
-   Thu, Dec 31, 2026 • all day  
-   `salsa` `bachata` _via danceus_
-- **[Kumbala Thursday’s at Al-Amir Addison](https://www.danceus.org/event/165524211032924/kumbala-thursdays-at-al-amir-addison-addison-tx/)** **_Varies_**  
-   Al-Amir Addison  
-   Thu, Dec 31, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[Latin Night at Hangout](https://www.danceus.org/event/165524211220724/latin-night-at-hangout-irving-tx/)** **_Varies_**  
-   Hangout · Irving  
-   Thu, Dec 31, 2026 • all day  
-   `social` `lesson` `salsa` `bachata` _via danceus_
-- **[DCD Bachata Group Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/dcd-bachata-group-classes/)** **_$35_**  
-   DCD The Academy · Carrollton  
-   Thu, Dec 31, 2026 • 6:00 PM  
-   `lesson` `bachata` _via salsavida_
-- **[SalsaBySal Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/salsabysal-bachata-classes/)** **_$10_**  
-   Alpha Midway Dance Studio · Dallas  
-   Thu, Dec 31, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
-   Kumbala Dance Studio · Farmers Branch  
-   Thu, Dec 31, 2026 • 7:00 PM – 9:00 PM  
-   `lesson` `salsa` `bachata` _via salsavida_
-- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2026-12-31/)** **_Free_**  
-   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
-   Thu, Dec 31, 2026 • 9:00 PM – 1:00 AM  
-   `social` `lesson` `salsa` _via golatindance_
 
 ### Friday, January 1, 2027
 
@@ -116,6 +125,18 @@
    El Taco H · Denton  
    Fri, Jan 1, 2027 • 10:00 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
+- **[Friday Latin at Al-Amir Arlington](https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2027-01-01/)** **_Varies_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Fri, Jan 1, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Echale Salsita Dallas](https://golatindance.com/event/echale-salsita-dallas-2/2027-01-01/)** **_$17–$25_**  
+   2600 North Stemmons Fwy #188, 2600 North Stemmons Fwy #188, Dallas, TX, 75207, United States  
+   Fri, Jan 1, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `festival` `salsa` `bachata` _via golatindance_
+- **[Rumba Fridays @ Taboo Lounge Dallas](https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2027-01-01/)** **_$5–$15_**  
+   Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States  
+   Fri, Jan 1, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
 
 ### Saturday, January 2, 2027
 
@@ -139,6 +160,22 @@
    Luna Azul Night Club · Fort Worth  
    Sat, Jan 2, 2027 • 9:00 PM – 1:00 AM  
    `social` `salsa` _via salsavida_
+- **[Dallas Can Dance Saturday Social](https://golatindance.com/event/dcd-mas-bachata-every-1st-saturday-of-the-month-90-bachata/2027-01-02/)** **_$20–$25_**  
+   Dallas Can Dance – The Academy, 2650 Midway Rd #130, Carrollton, TX, 75006, United States  
+   Sat, Jan 2, 2027 • 9:00 PM – 3:00 AM  
+   `social` `lesson` `salsa` `bachata` `kizomba` _via golatindance_
+- **[Latin Saturday at Mexican Bar Company](https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2027-01-02/)** **_Free_**  
+   Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States  
+   Sat, Jan 2, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
+- **[Sabados de Gazadera at Al-Amir Arlington](https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2027-01-02/)** **_$10_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Sat, Jan 2, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` _via golatindance_
+- **[Rumba Tropical en Reys's Sports Bar](https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2027-01-02/)** **_Free_**  
+   Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States  
+   Sat, Jan 2, 2027 • 10:00 PM – 2:00 AM  
+   `salsa` `bachata` `merengue` _via golatindance_
 - **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
    Gloria's Latin Cuisine · Addison  
    Sat, Jan 2, 2027 • 11:00 PM – 2:00 AM  
@@ -170,6 +207,10 @@
    Lola's Cuban Food · Dallas-Fort Worth  
    Sun, Jan 3, 2027 • 3:00 PM – 6:00 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via salsavida_
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2027-01-03/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Jan 3, 2027 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
 - **[50 % off SUNDAY Salsa & BACHATA class in addison • we go eat & dance after](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317830151/)** **_Varies_**  
    You Can Dance Dallas · Addison  
    Sun, Jan 3, 2027 • 6:30 PM  
@@ -178,6 +219,10 @@
    Kumbala Dance Studio · Farmers Branch  
    Sun, Jan 3, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Salsa Sunday Night at Hearsay Arlington](https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2027-01-03/)** **_Free_**  
+   Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States  
+   Sun, Jan 3, 2027 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` _via golatindance_
 - **[David Herrera Amateur Latin / Ballroom dance team summer tryouts](https://www.meetup.com/the-best-dfw-dance-classes-events-with-david-herrera-ent/events/317830608/)** **_Varies_**  
    You Can Dance Dallas  
    Sun, Jan 3, 2027 • 7:45 PM  
@@ -186,6 +231,14 @@
    Al-Amir Addison  
    Sun, Jan 3, 2027 • 10:00 PM – 2:00 AM  
    `social` _via salsavida_
+- **[Calentura Sundays @ Fuego Dance Co.](https://golatindance.com/event/calentura-sundays-fuego-dance-co/2027-01-03/)** **_$10_**  
+   Fuego Dance Company, 813 Main Street, Garland, TX, 75040, United States  
+   Sun, Jan 3, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via golatindance_
+- **[Sabroso Sundays at Al-Amir](https://golatindance.com/event/sabroso-sundays-at-al-amir/2027-01-03/)** **_Free_**  
+   Al-Amir Addison, 3885 Belt Line Road, Addison, TX, 75001, United States  
+   Sun, Jan 3, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
 
 ### Monday, January 4, 2027
 
@@ -212,6 +265,10 @@
    Kumbala Dance Studio · Farmers Branch  
    Tue, Jan 5, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Caliente Night at Rotate Social](https://golatindance.com/event/caliente-night-at-rotate-social/2027-01-05/)** **_Free_**  
+   Rotate Social, 5454 Main st., Frisco, TX, United States  
+   Tue, Jan 5, 2027 • 7:30 PM – 11:30 PM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 - **[Beginner Salsa Dance Class](https://www.meetup.com/dfwyoungsocial/events/317242862/)** **_Varies_**  
    DFW Young & Social · Farmers Branch  
    Tue, Jan 5, 2027 • 8:00 PM  
@@ -255,6 +312,10 @@
    Stratos · Dallas  
    Wed, Jan 6, 2027 • 8:30 PM  
    `social` `lesson` `salsa` `bachata` `merengue` _via meetup_
+- **[Latin Night at Gigis](https://golatindance.com/event/latin-night-at-gigis/2027-01-06/)** **_Free_**  
+   Gigis, 7300 Lone Star Drive C150, Plano, TX, 75024, United States  
+   Wed, Jan 6, 2027 • 9:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
 
 ### Thursday, January 7, 2027
 
@@ -274,13 +335,33 @@
    Kumbala Dance Studio · Farmers Branch  
    Thu, Jan 7, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Latin Thursdays at Massey Shots](https://golatindance.com/event/latin-thursdays-at-massey-shots/2027-01-07/)** **_Free_**  
+   Massey Shots, 8908 Ohio Dr #104, Plano, TX, 75024, United States  
+   Thu, Jan 7, 2027 • 9:00 PM – 1:00 AM  
+   `social` `lesson` `salsa` _via golatindance_
 
 ### Friday, January 8, 2027
 
+- **[Salson Social](https://golatindance.com/event/salson-social/2027-01-08/)** **_$15–$18_**  
+   Kumbala Dance Studio, 4340 Spring Valley Road, Suite 4340, Farmers Branch, TX, 75244, United States  
+   Fri, Jan 8, 2027 • 9:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via golatindance_
 - **[Salsón - Salsa and bachata dance social](https://www.meetup.com/salsa-with-jo/events/317893787/)** **_Varies_**  
    Kumbala Dance Studio · Farmers Branch  
    Fri, Jan 8, 2027 • 9:30 PM  
    `social` `lesson` `salsa` `bachata` _via meetup_
+- **[Friday Latin at Al-Amir Arlington](https://golatindance.com/event/friday-rumba-nights-at-al-amir-arlington/2027-01-08/)** **_Varies_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Rumba Fridays @ Taboo Lounge Dallas](https://golatindance.com/event/rumba-fridays-taboo-lounge-dallas/2027-01-08/)** **_$5–$15_**  
+   Taboo Dallas, 1418 N Riverfront, Dallas, TX, 75207, United States  
+   Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
+- **[Latin Night](https://golatindance.com/event/latin-night-2/2027-01-08/)** **_Free_**  
+   El TACO H, 213 E Hickory St, Denton, TX, 76201, US  
+   Fri, Jan 8, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` `merengue` _via golatindance_
 
 ### Saturday, January 9, 2027
 
@@ -296,6 +377,18 @@
    Luna Azul Night Club · Fort Worth  
    Sat, Jan 9, 2027 • 9:00 PM – 1:00 AM  
    `social` `salsa` _via salsavida_
+- **[Latin Saturday at Mexican Bar Company](https://golatindance.com/event/latin-saturday-at-mexican-bar-company/2027-01-09/)** **_Free_**  
+   Mexican Bar Company, 6121 West Park Blvd Ste RS-10, Plano, TX, 75093, United States  
+   Sat, Jan 9, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` `merengue` _via golatindance_
+- **[Sabados de Gazadera at Al-Amir Arlington](https://golatindance.com/event/sabados-de-gazadera-at-al-amir-arlington/2027-01-09/)** **_$10_**  
+   Al-Amir Arlington, 701 106th St, Arlington, TX, 76011, United States  
+   Sat, Jan 9, 2027 • 10:00 PM – 2:00 AM  
+   `social` `salsa` `bachata` _via golatindance_
+- **[Rumba Tropical en Reys's Sports Bar](https://golatindance.com/event/rumba-tropical-en-reyss-sports-bar/2027-01-09/)** **_Free_**  
+   Reys Sports Bar, 2836 N Oconnor Rd, Irving, TX, United States  
+   Sat, Jan 9, 2027 • 10:00 PM – 2:00 AM  
+   `salsa` `bachata` `merengue` _via golatindance_
 - **[Gloria&#8217;s Nightlife](https://www.salsavida.com/event/texas/dallas-fort-worth/glorias-nightlife/)** **_Free_**  
    Gloria's Latin Cuisine · Addison  
    Sat, Jan 9, 2027 • 11:00 PM – 2:00 AM  
@@ -307,14 +400,26 @@
 
 ### Sunday, January 10, 2027
 
+- **[Salsa Sunday at La Chingona](https://golatindance.com/event/salsa-sunday-at-la-chingona/2027-01-10/)** **_Free_**  
+   La Chingona, 2800 Bledsoe St #100, Fort Worth, TX, 76107, United States  
+   Sun, Jan 10, 2027 • 3:00 PM – 6:00 PM  
+   `lesson` `salsa` `bachata` _via golatindance_
 - **[Kumbala Salsa and Bachata Classes](https://www.salsavida.com/event/texas/dallas-fort-worth/kumbala-bachata-classes/)** **_$25_**  
    Kumbala Dance Studio · Farmers Branch  
    Sun, Jan 10, 2027 • 7:00 PM – 9:00 PM  
    `lesson` `salsa` `bachata` _via salsavida_
+- **[Salsa Sunday Night at Hearsay Arlington](https://golatindance.com/event/salsa-sunday-night-at-hearsay-arlington/2027-01-10/)** **_Free_**  
+   Hearsay Arlington, 1711 E Randoll Mill Rd, Arlington, TX, 76011, United States  
+   Sun, Jan 10, 2027 • 7:00 PM – 11:00 PM  
+   `social` `lesson` `salsa` _via golatindance_
 - **[Sabroso Sundays at Al-Amir Addison](https://www.salsavida.com/event/texas/dallas-fort-worth/sabroso-sundays-at-al-amir-addison/)** **_$10_**  
    Al-Amir Addison  
    Sun, Jan 10, 2027 • 10:00 PM – 2:00 AM  
    `social` _via salsavida_
+- **[Calentura Sundays @ Fuego Dance Co.](https://golatindance.com/event/calentura-sundays-fuego-dance-co/2027-01-10/)** **_$10_**  
+   Fuego Dance Company, 813 Main Street, Garland, TX, 75040, United States  
+   Sun, Jan 10, 2027 • 10:00 PM – 2:00 AM  
+   `social` `lesson` `salsa` `bachata` _via golatindance_
 
 ### Monday, January 11, 2027
 
